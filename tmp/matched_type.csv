@@ -1,0 +1,3 @@
+id;sequence;name;style;description;iconurl;avatar;scheme;fieldscreenscheme;issuetype
+3;3;Task;;A task that needs to be done.;/images/icons/issuetypes/task.png;11118;;;
+5;0;Sub-task;jira_subtask;The sub-task of the issue;/images/icons/issuetypes/subtask_alternate.png;11116;;;

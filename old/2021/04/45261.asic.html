@@ -1,0 +1,1709 @@
+<HTML>
+<HEAD>
+<TITLE>asic</TITLE>
+<STYLE TYPE="text/css" MEDIA="all">
+<!--
+  BODY { background: white; color: black;
+         font-family: Arial,Helvetica; font-size:12; }
+  h1 { font-family: Trebuchet MS,Arial,Helvetica; font-size:30;
+       color:#404040; }
+  h2 { font-family: Trebuchet MS,Arial,Helvetica; font-size:22;
+       color:#404040; }
+  h3 { font-family: Trebuchet MS,Arial,Helvetica; font-size:16;
+       color:#404040; }
+  .td_arrow_left { padding:0px; background: #ffffff; text-align: right;
+                   font-size:12; }
+  .td_arrow_right { padding:0px; background: #ffffff; text-align: left;
+                    font-size:12; }
+  .td_code { font-family:Courier New,Courier; padding: 3px; }
+  .td_desc { padding: 3px; }
+  .td_sym_center { background: #e0e0f0; padding: 3px; }
+  .td_port_name { font-family:Courier New,Courier; background: #e0e0f0;
+                  text-align: right; font-weight:bold;
+                  padding: 3px; width:200px; }
+  .td_pblock_left { font-family:Courier New,Courier; background: #e0e0f0;
+                    padding: 0px; text-align: left; }
+  .td_pblock_right { font-family:Courier New,Courier;
+                     background: #e0e0f0;
+                     padding: 0px; text-align: right; }
+  .td_bit { background: #ffffff; color:#404040;
+            font-size:10; width: 70px;
+            font-family:Courier New,Courier; padding: 3px;
+            text-align:center; }
+  .td_field { background: #e0e0f0; padding: 3px; text-align:center;
+              border: solid 1px black; }
+  .td_unused { background: #a0a0a0; padding: 3px; text-align:center;  }
+  th { font-weight:bold; color:#ffffff; background: #202080;
+       padding:3px; }
+  .tr_even { background: #f0eff0; }
+  .tr_odd { background: #e0e0f0; }
+-->
+</STYLE>
+</HEAD>
+<BODY>
+<h1 class="heading">asic</h1>
+<h3>None</h3>
+<h3><a name="sect_1_0">1. Memory map summary</a></h3>
+<table cellpadding=2 cellspacing=0 border=0>
+<tr>
+<th>HW address</th>
+<th>Type</th>
+<th>Name</th>
+<th>HDL prefix</th>
+<th>C prefix</th>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x0000-0x003f</td>
+<td>BLOCK</td>
+<td><A href="#confstat">confstat</a></td>
+<td class="td_code">confstat</td>
+<td class="td_code">confstat</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0000</td>
+<td>REG</td>
+<td><A href="#confstat.ctrl_general">confstat.ctrl_general</a></td>
+<td class="td_code">confstat_ctrl_general</td>
+<td class="td_code">confstat.ctrl_general</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x0004</td>
+<td>REG</td>
+<td><A href="#confstat.ctrl_decoder1">confstat.ctrl_decoder1</a></td>
+<td class="td_code">confstat_ctrl_decoder1</td>
+<td class="td_code">confstat.ctrl_decoder1</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0008</td>
+<td>REG</td>
+<td><A href="#confstat.ctrl_decoder2">confstat.ctrl_decoder2</a></td>
+<td class="td_code">confstat_ctrl_decoder2</td>
+<td class="td_code">confstat.ctrl_decoder2</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x000c</td>
+<td>REG</td>
+<td><A href="#confstat.ctrl_bias_adc1">confstat.ctrl_bias_adc1</a></td>
+<td class="td_code">confstat_ctrl_bias_adc1</td>
+<td class="td_code">confstat.ctrl_bias_adc1</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0010</td>
+<td>REG</td>
+<td><A href="#confstat.ctrl_bias_adc2">confstat.ctrl_bias_adc2</a></td>
+<td class="td_code">confstat_ctrl_bias_adc2</td>
+<td class="td_code">confstat.ctrl_bias_adc2</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x0014</td>
+<td>REG</td>
+<td><A href="#confstat.atb_ctrl">confstat.atb_ctrl</a></td>
+<td class="td_code">confstat_atb_ctrl</td>
+<td class="td_code">confstat.atb_ctrl</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0018</td>
+<td>REG</td>
+<td><A href="#confstat.set_adc_counters">confstat.set_adc_counters</a></td>
+<td class="td_code">confstat_set_adc_counters</td>
+<td class="td_code">confstat.set_adc_counters</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x001c</td>
+<td>REG</td>
+<td><A href="#confstat.set_time_base">confstat.set_time_base</a></td>
+<td class="td_code">confstat_set_time_base</td>
+<td class="td_code">confstat.set_time_base</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0020</td>
+<td>REG</td>
+<td><A href="#confstat.settings_lvds">confstat.settings_lvds</a></td>
+<td class="td_code">confstat_settings_lvds</td>
+<td class="td_code">confstat.settings_lvds</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x0024</td>
+<td>REG</td>
+<td><A href="#confstat.settings_amplifier">confstat.settings_amplifier</a></td>
+<td class="td_code">confstat_settings_amplifier</td>
+<td class="td_code">confstat.settings_amplifier</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0028</td>
+<td>REG</td>
+<td><A href="#confstat.io_conf">confstat.io_conf</a></td>
+<td class="td_code">confstat_io_conf</td>
+<td class="td_code">confstat.io_conf</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x0034</td>
+<td>REG</td>
+<td><A href="#confstat.readout_crc_low">confstat.readout_crc_low</a></td>
+<td class="td_code">confstat_readout_crc_low</td>
+<td class="td_code">confstat.readout_crc_low</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0038</td>
+<td>REG</td>
+<td><A href="#confstat.readout_crc_high">confstat.readout_crc_high</a></td>
+<td class="td_code">confstat_readout_crc_high</td>
+<td class="td_code">confstat.readout_crc_high</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x003c</td>
+<td>REG</td>
+<td><A href="#confstat.testctl">confstat.testctl</a></td>
+<td class="td_code">confstat_testctl</td>
+<td class="td_code">confstat.testctl</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0fc0-0x0fdf</td>
+<td>BLOCK</td>
+<td><A href="#cpu">cpu</a></td>
+<td class="td_code">cpu</td>
+<td class="td_code">cpu</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x0fc0</td>
+<td>REG</td>
+<td><A href="#cpu.row_addr">cpu.row_addr</a></td>
+<td class="td_code">cpu_row_addr</td>
+<td class="td_code">cpu.row_addr</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0fc4</td>
+<td>REG</td>
+<td><A href="#cpu.r0">cpu.r0</a></td>
+<td class="td_code">cpu_r0</td>
+<td class="td_code">cpu.r0</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x0fc8</td>
+<td>REG</td>
+<td><A href="#cpu.r1">cpu.r1</a></td>
+<td class="td_code">cpu_r1</td>
+<td class="td_code">cpu.r1</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0fcc</td>
+<td>REG</td>
+<td><A href="#cpu.jmp_ctrl">cpu.jmp_ctrl</a></td>
+<td class="td_code">cpu_jmp_ctrl</td>
+<td class="td_code">cpu.jmp_ctrl</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x0fd0</td>
+<td>REG</td>
+<td><A href="#cpu.ctrl1">cpu.ctrl1</a></td>
+<td class="td_code">cpu_ctrl1</td>
+<td class="td_code">cpu.ctrl1</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0fd4</td>
+<td>REG</td>
+<td><A href="#cpu.ctrl2">cpu.ctrl2</a></td>
+<td class="td_code">cpu_ctrl2</td>
+<td class="td_code">cpu.ctrl2</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x0fd8</td>
+<td>REG</td>
+<td><A href="#cpu.ctrl3">cpu.ctrl3</a></td>
+<td class="td_code">cpu_ctrl3</td>
+<td class="td_code">cpu.ctrl3</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x0fdc</td>
+<td>REG</td>
+<td><A href="#cpu.ctrl4">cpu.ctrl4</a></td>
+<td class="td_code">cpu_ctrl4</td>
+<td class="td_code">cpu.ctrl4</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code">0x1000-0x17ff</td>
+<td>BLOCK</td>
+<td><A href="#ram">ram</a></td>
+<td class="td_code">ram</td>
+<td class="td_code">ram</td>
+</tr>
+<tr class="tr_even">
+<td class="td_code">0x1000-0x17ff</td>
+<td>MEMORY</td>
+<td><A href="#ram.program">ram.program</a></td>
+<td class="td_code">ram_program</td>
+<td class="td_code">ram.program</td>
+</tr>
+<tr class="tr_odd">
+<td class="td_code"> +0x1000</td>
+<td>REG</td>
+<td><A href="#ram.program.data">ram.program.data</a></td>
+<td class="td_code">ram_program_data</td>
+<td class="td_code">ram.program.data</td>
+</tr>
+</table>
+
+<h3><a name="sect_3_0">2. Register description</a></h3>
+<a name="confstat.ctrl_general"></a>
+<h3><a name="sect_3_1">2.1. confstat.ctrl_general</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_ctrl_general</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x0</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.ctrl_general</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x0</td></tr>
+</table>
+<p>
+General Control Register
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="1">latch_pulse_width</td>
+ <td class="td_field" colspan="1">controller_enable</td>
+</tr>
+</table>
+<ul>
+<li><b>
+controller_enable
+</b>[<i>rw</i>]: controller enable, active high
+<li><b>
+latch_pulse_width
+</b>[<i>rw</i>]: SPI MISO always driving. When 0, MISO is HiZ when SPI SS is inactive (high)
+</ul>
+<a name="confstat.ctrl_decoder1"></a>
+<h3><a name="sect_3_2">2.2. confstat.ctrl_decoder1</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_ctrl_decoder1</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x4</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.ctrl_decoder1</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x4</td></tr>
+</table>
+<p>
+Decoder Control Register 1
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="2">sel_nslew[1:0]</td>
+ <td class="td_field" colspan="2">sel_pslew[1:0]</td>
+ <td class="td_field" colspan="2">tx2_nslew[1:0]</td>
+ <td class="td_field" colspan="2">tx2_pslew[1:0]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="2">tx1_nslew[1:0]</td>
+ <td class="td_field" colspan="2">tx1_pslew[1:0]</td>
+ <td class="td_field" colspan="2">rst_nslew[1:0]</td>
+ <td class="td_field" colspan="2">rst_pslew[1:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+rst_pslew
+</b>[<i>rw</i>]: adjust RST rising edge
+<li><b>
+rst_nslew
+</b>[<i>rw</i>]: adjust RST falling edge
+<li><b>
+tx1_pslew
+</b>[<i>rw</i>]: adjust TX1 rising edge
+<li><b>
+tx1_nslew
+</b>[<i>rw</i>]: adjust TX1 falling edge
+<li><b>
+tx2_pslew
+</b>[<i>rw</i>]: adjust TX2 rising edge
+<li><b>
+tx2_nslew
+</b>[<i>rw</i>]: adjust TX2 falling edge
+<li><b>
+sel_pslew
+</b>[<i>rw</i>]: adjust SEL rising edge
+<li><b>
+sel_nslew
+</b>[<i>rw</i>]: adjust SEL falling edge
+</ul>
+<a name="confstat.ctrl_decoder2"></a>
+<h3><a name="sect_3_3">2.3. confstat.ctrl_decoder2</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_ctrl_decoder2</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x8</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.ctrl_decoder2</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x8</td></tr>
+</table>
+<p>
+Decoder Control Register 2
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="2">bs_dec_kpr_adj[1:0]</td>
+ <td class="td_field" colspan="2">sen_nslew[1:0]</td>
+ <td class="td_field" colspan="2">sen_pslew[1:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+sen_pslew
+</b>[<i>rw</i>]: adjust SEN rising edge
+<li><b>
+sen_nslew
+</b>[<i>rw</i>]: adjust SEN falling edge
+<li><b>
+bs_dec_kpr_adj
+</b>[<i>rw</i>]: adjust the bias of the clamper in the decoder
+</ul>
+<a name="confstat.ctrl_bias_adc1"></a>
+<h3><a name="sect_3_4">2.4. confstat.ctrl_bias_adc1</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_ctrl_bias_adc1</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0xc</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.ctrl_bias_adc1</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0xc</td></tr>
+</table>
+<p>
+Bias ADC Control Register 1
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="3">bs_amp_nc_adj[2:0]</td>
+ <td class="td_field" colspan="2">bs_amp_pb_adj[2:1]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">bs_amp_pb_adj[0:0]</td>
+ <td class="td_field" colspan="4">bs_adc_adj[3:0]</td>
+ <td class="td_field" colspan="3">bs_adc_cap_adj[2:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+bs_adc_cap_adj
+</b>[<i>rw</i>]: adjust the main ADC current source
+<li><b>
+bs_adc_adj
+</b>[<i>rw</i>]: adjust the ADC's current
+<li><b>
+bs_amp_pb_adj
+</b>[<i>rw</i>]: adjust the amplifier's PMOS current
+<li><b>
+bs_amp_nc_adj
+</b>[<i>rw</i>]: adjust the amplifier's NMOS current
+</ul>
+<a name="confstat.ctrl_bias_adc2"></a>
+<h3><a name="sect_3_5">2.5. confstat.ctrl_bias_adc2</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_ctrl_bias_adc2</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x10</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.ctrl_bias_adc2</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x10</td></tr>
+</table>
+<p>
+Bias ADC Control Register 2
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="2">bs_col_i_adj[1:0]</td>
+ <td class="td_field" colspan="4">bs_ramp_adj[3:0]</td>
+ <td class="td_field" colspan="1">bs_ramp_res_srt</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="6">bs_col_adj[5:0]</td>
+ <td class="td_field" colspan="2">bs_col_kpr_adj[1:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+bs_col_kpr_adj
+</b>[<i>rw</i>]: adjust the column clamper bias voltage
+<li><b>
+bs_col_adj
+</b>[<i>rw</i>]: adjust the column bias
+<li><b>
+bs_ramp_res_srt
+</b>[<i>rw</i>]: adjust the ramp current source's bias
+<li><b>
+bs_ramp_adj
+</b>[<i>rw</i>]: adjust the ramp current
+<li><b>
+bs_col_i_adj
+</b>[<i>rw</i>]: Bias ADC Control Register 2
+</ul>
+<a name="confstat.atb_ctrl"></a>
+<h3><a name="sect_3_6">2.6. confstat.atb_ctrl</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_atb_ctrl</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x14</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.atb_ctrl</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x14</td></tr>
+</table>
+<p>
+ATB Control Register
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="5">atb_sel[4:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+atb_sel
+</b>[<i>rw</i>]: ATB selector
+</ul>
+<a name="confstat.set_adc_counters"></a>
+<h3><a name="sect_3_7">2.7. confstat.set_adc_counters</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_set_adc_counters</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x18</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.set_adc_counters</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x18</td></tr>
+</table>
+<p>
+ADC Counters Set Register
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="7">cnt_sel_val[14:8]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">cnt_sel_val[7:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+cnt_sel_val
+</b>[<i>rw</i>]: set counter value
+</ul>
+<a name="confstat.set_time_base"></a>
+<h3><a name="sect_3_8">2.8. confstat.set_time_base</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_set_time_base</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x1c</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.set_time_base</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x1c</td></tr>
+</table>
+<p>
+Time Base Settings
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="3">prescaler_fator[2:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+prescaler_fator
+</b>[<i>rw</i>]: prescaler divider (division factor = 7 + field value)
+</ul>
+<a name="confstat.settings_lvds"></a>
+<h3><a name="sect_3_9">2.9. confstat.settings_lvds</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_settings_lvds</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x20</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.settings_lvds</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x20</td></tr>
+</table>
+<p>
+LVDS Settings
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="2">tx_conf_offset[2:1]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">tx_conf_offset[0:0]</td>
+ <td class="td_field" colspan="3">tx_conf_vdiff[2:0]</td>
+ <td class="td_field" colspan="3">rx_conf_icomp[2:0]</td>
+ <td class="td_field" colspan="1">lvds_rx_term_en</td>
+</tr>
+</table>
+<ul>
+<li><b>
+lvds_rx_term_en
+</b>[<i>rw</i>]: LVDS Settings
+<li><b>
+rx_conf_icomp
+</b>[<i>rw</i>]: LVDS Settings
+<li><b>
+tx_conf_vdiff
+</b>[<i>rw</i>]: LVDS Settings
+<li><b>
+tx_conf_offset
+</b>[<i>rw</i>]: LVDS Settings
+</ul>
+<a name="confstat.settings_amplifier"></a>
+<h3><a name="sect_3_10">2.10. confstat.settings_amplifier</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_settings_amplifier</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x24</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.settings_amplifier</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x24</td></tr>
+</table>
+<p>
+Amplifier Settings
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="3">amp_gain[2:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+amp_gain
+</b>[<i>rw</i>]: amplifier gain
+</ul>
+<a name="confstat.io_conf"></a>
+<h3><a name="sect_3_11">2.11. confstat.io_conf</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_io_conf</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x28</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.io_conf</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x28</td></tr>
+</table>
+<p>
+I/O Configuration
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="1">spi_miso_ao</td>
+ <td class="td_field" colspan="1">spi_miso_drv_on</td>
+ <td class="td_field" colspan="1">dig_out_drv_str</td>
+ <td class="td_field" colspan="1">spi_miso_pull_up_down</td>
+ <td class="td_field" colspan="1">spi_clk_schm_on</td>
+ <td class="td_field" colspan="1">spi_clk_pull_up_down</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">dig_out_pull_up_down</td>
+ <td class="td_field" colspan="1">spk_miso_pull_on</td>
+ <td class="td_field" colspan="1">spi_clk_pull_on</td>
+ <td class="td_field" colspan="1">spi_ss_pull_on</td>
+ <td class="td_field" colspan="1">dig_out_pull_on</td>
+ <td class="td_field" colspan="1">rx_en_pull_On</td>
+ <td class="td_field" colspan="1">reset_n_pull_on</td>
+ <td class="td_field" colspan="1">por_pull_on</td>
+</tr>
+</table>
+<ul>
+<li><b>
+por_pull_on
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+reset_n_pull_on
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+rx_en_pull_On
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+dig_out_pull_on
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+spi_ss_pull_on
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+spi_clk_pull_on
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+spk_miso_pull_on
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+dig_out_pull_up_down
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+spi_clk_pull_up_down
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+spi_clk_schm_on
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+spi_miso_pull_up_down
+</b>[<i>rw</i>]: I/O Configuration
+<li><b>
+dig_out_drv_str
+</b>[<i>rw</i>]: dig_out drv_on
+<li><b>
+spi_miso_drv_on
+</b>[<i>rw</i>]: spi miso drv_on
+<li><b>
+spi_miso_ao
+</b>[<i>rw</i>]: spi miso always on
+</ul>
+<a name="confstat.readout_crc_low"></a>
+<h3><a name="sect_3_12">2.12. confstat.readout_crc_low</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_readout_crc_low</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x34</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.readout_crc_low</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x34</td></tr>
+</table>
+<p>
+Readout CRC (bits 15:0)
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">readout_crc_low[15:8]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">readout_crc_low[7:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+readout_crc_low
+</b>[<i>ro</i>]: Readout CRC (bits 15:0)
+</ul>
+<a name="confstat.readout_crc_high"></a>
+<h3><a name="sect_3_13">2.13. confstat.readout_crc_high</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_readout_crc_high</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x38</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.readout_crc_high</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x38</td></tr>
+</table>
+<p>
+Readout CRC (bits 31:16)
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">readout_crc_high[15:8]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">readout_crc_high[7:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+readout_crc_high
+</b>[<i>ro</i>]: Readout CRC (bits 31:16)
+</ul>
+<a name="confstat.testctl"></a>
+<h3><a name="sect_3_14">2.14. confstat.testctl</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">confstat_testctl</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x3c</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">confstat.testctl</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x3c</td></tr>
+</table>
+<p>
+digital test controls for production testing
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">testctl[15:8]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">testctl[7:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+testctl
+</b>[<i>rw</i>]: digital test controls for production testing
+</ul>
+<a name="cpu.row_addr"></a>
+<h3><a name="sect_3_15">2.15. cpu.row_addr</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">cpu_row_addr</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0xfc0</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">cpu.row_addr</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x0</td></tr>
+</table>
+<p>
+row address
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="5">value[12:8]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">value[7:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+value
+</b>[<i>rw</i>]: row address
+</ul>
+<a name="cpu.r0"></a>
+<h3><a name="sect_3_16">2.16. cpu.r0</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">cpu_r0</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0xfc4</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">cpu.r0</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x4</td></tr>
+</table>
+<p>
+R0 register
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="5">value[12:8]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">value[7:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+value
+</b>[<i>rw</i>]: R0 register
+</ul>
+<a name="cpu.r1"></a>
+<h3><a name="sect_3_17">2.17. cpu.r1</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">cpu_r1</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0xfc8</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">cpu.r1</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x8</td></tr>
+</table>
+<p>
+R1 register
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="5">value[12:8]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">value[7:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+value
+</b>[<i>rw</i>]: R1 register
+</ul>
+<a name="cpu.jmp_ctrl"></a>
+<h3><a name="sect_3_18">2.18. cpu.jmp_ctrl</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">cpu_jmp_ctrl</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0xfcc</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">cpu.jmp_ctrl</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0xc</td></tr>
+</table>
+<p>
+Conditional Jump Condition Source Select
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="6">select1[5:0]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_unused" colspan="1">-</td>
+ <td class="td_field" colspan="6">select0[5:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+select0
+</b>[<i>rw</i>]: set control_data[select0] as jump_condition
+<li><b>
+select1
+</b>[<i>rw</i>]: set control_data[select1] as jump_condition
+</ul>
+<a name="cpu.ctrl1"></a>
+<h3><a name="sect_3_19">2.19. cpu.ctrl1</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">cpu_ctrl1</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0xfd0</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">cpu.ctrl1</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x10</td></tr>
+</table>
+<p>
+Control Register (1 of 4)
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">amp_vgs2</td>
+ <td class="td_field" colspan="1">amp_vgs1</td>
+ <td class="td_field" colspan="1">amp_clmnsmp2</td>
+ <td class="td_field" colspan="1">amp_clmnsmp1</td>
+ <td class="td_field" colspan="1">amp_bssmpl</td>
+ <td class="td_field" colspan="1">clbs_bson</td>
+ <td class="td_field" colspan="1">clbs_colshort</td>
+ <td class="td_field" colspan="1">clbs_bssmpl</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">clmx_selodd</td>
+ <td class="td_field" colspan="1">clmx_seleven</td>
+ <td class="td_field" colspan="1">tx2</td>
+ <td class="td_field" colspan="1">tx1</td>
+ <td class="td_field" colspan="1">sen</td>
+ <td class="td_field" colspan="1">rst</td>
+ <td class="td_field" colspan="1">rst_sup</td>
+ <td class="td_field" colspan="1">sel</td>
+</tr>
+</table>
+<ul>
+<li><b>
+sel
+</b>[<i>rw</i>]: decoder SEL (pixel select - connect to column)
+<li><b>
+rst_sup
+</b>[<i>rw</i>]: decoder RST_SUP
+<li><b>
+rst
+</b>[<i>rw</i>]: decoder RST (pixel reset)
+<li><b>
+sen
+</b>[<i>rw</i>]: decoder SEN (pixel connect low gain capacitor)
+<li><b>
+tx1
+</b>[<i>rw</i>]: decoder TX1 (even pixel connect photodiode to floating diffusion)
+<li><b>
+tx2
+</b>[<i>rw</i>]: decoder TX2 (odd pixel connect photodiode to floating diffusion)
+<li><b>
+clmx_seleven
+</b>[<i>rw</i>]: connect even column to the amplifiers
+<li><b>
+clmx_selodd
+</b>[<i>rw</i>]: connect off columns to the amplifiers
+<li><b>
+clbs_bssmpl
+</b>[<i>rw</i>]: column bias sample
+<li><b>
+clbs_colshort
+</b>[<i>rw</i>]: column short
+<li><b>
+clbs_bson
+</b>[<i>rw</i>]: column bias on
+<li><b>
+amp_bssmpl
+</b>[<i>rw</i>]: amplifier bias sample
+<li><b>
+amp_clmnsmp1
+</b>[<i>rw</i>]: connect low gain amp input to selected column
+<li><b>
+amp_clmnsmp2
+</b>[<i>rw</i>]: connect high gain amp input to selected column
+<li><b>
+amp_vgs1
+</b>[<i>rw</i>]: low gain amp short gain capacitor
+<li><b>
+amp_vgs2
+</b>[<i>rw</i>]: high gain amp short gain capacitor
+</ul>
+<a name="cpu.ctrl2"></a>
+<h3><a name="sect_3_20">2.20. cpu.ctrl2</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">cpu_ctrl2</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0xfd4</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">cpu.ctrl2</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x14</td></tr>
+</table>
+<p>
+Control Register (2 of 4)
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">nc31</td>
+ <td class="td_field" colspan="1">cnt_clk_on</td>
+ <td class="td_field" colspan="1">cnt_samp</td>
+ <td class="td_field" colspan="1">cmp_outpch</td>
+ <td class="td_field" colspan="1">cmp_rampen</td>
+ <td class="td_field" colspan="1">cmp_ramprst</td>
+ <td class="td_field" colspan="1">cmp_insmpgnd2</td>
+ <td class="td_field" colspan="1">cmp_insmpgnd1</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">cmp_insmpamp2</td>
+ <td class="td_field" colspan="1">cmp_insmpamp1</td>
+ <td class="td_field" colspan="1">cmp_caprst2</td>
+ <td class="td_field" colspan="1">cmp_caprst1</td>
+ <td class="td_field" colspan="1">amp_outshrt2</td>
+ <td class="td_field" colspan="1">amp_outshrt1</td>
+ <td class="td_field" colspan="1">amp_outsmp2</td>
+ <td class="td_field" colspan="1">amp_outsmp1</td>
+</tr>
+</table>
+<ul>
+<li><b>
+amp_outsmp1
+</b>[<i>rw</i>]: high gain amp output switch
+<li><b>
+amp_outsmp2
+</b>[<i>rw</i>]: high gain amp output switch
+<li><b>
+amp_outshrt1
+</b>[<i>rw</i>]: low gain amp output short
+<li><b>
+amp_outshrt2
+</b>[<i>rw</i>]: high gain amp output short
+<li><b>
+cmp_caprst1
+</b>[<i>rw</i>]: low gain comparator input cap reset
+<li><b>
+cmp_caprst2
+</b>[<i>rw</i>]: high gain comparator input cap reset
+<li><b>
+cmp_insmpamp1
+</b>[<i>rw</i>]: low gain cap connect to amplifier
+<li><b>
+cmp_insmpamp2
+</b>[<i>rw</i>]: high gain cap connect to amplifier
+<li><b>
+cmp_insmpgnd1
+</b>[<i>rw</i>]: low gain comparator input cap connect to ground
+<li><b>
+cmp_insmpgnd2
+</b>[<i>rw</i>]: high gain comparator input cap connect to ground
+<li><b>
+cmp_ramprst
+</b>[<i>rw</i>]: comparator ramp reset
+<li><b>
+cmp_rampen
+</b>[<i>rw</i>]: comparator ramp enable
+<li><b>
+cmp_outpch
+</b>[<i>rw</i>]: comparator output precharge
+<li><b>
+cnt_samp
+</b>[<i>rw</i>]: ADC counters sample to readout
+<li><b>
+cnt_clk_on
+</b>[<i>rw</i>]: ADC counters clock on
+<li><b>
+nc31
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+</ul>
+<a name="cpu.ctrl3"></a>
+<h3><a name="sect_3_21">2.21. cpu.ctrl3</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">cpu_ctrl3</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0xfd8</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">cpu.ctrl3</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x18</td></tr>
+</table>
+<p>
+Control Register (3 of 4)
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">amp_colinjon</td>
+ <td class="td_field" colspan="1">vtst_inj_en</td>
+ <td class="td_field" colspan="1">lvds_tx_en</td>
+ <td class="td_field" colspan="1">decoder_en</td>
+ <td class="td_field" colspan="1">vtst_sel_sup1</td>
+ <td class="td_field" colspan="1">vtst_sel_sup0</td>
+ <td class="td_field" colspan="1">bs_eb_col_bs_onl</td>
+ <td class="td_field" colspan="1">bs_dec_kpr_en</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">bs_col_kpr_en</td>
+ <td class="td_field" colspan="1">bs_ramp_pd</td>
+ <td class="td_field" colspan="1">bs_ramp_en</td>
+ <td class="td_field" colspan="1">bs_adc_en</td>
+ <td class="td_field" colspan="1">nc35</td>
+ <td class="td_field" colspan="1">nc34</td>
+ <td class="td_field" colspan="1">nc33</td>
+ <td class="td_field" colspan="1">nc32</td>
+</tr>
+</table>
+<ul>
+<li><b>
+nc32
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc33
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc34
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc35
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+bs_adc_en
+</b>[<i>rw</i>]: ADC bias enable
+<li><b>
+bs_ramp_en
+</b>[<i>rw</i>]: ramp bias enable
+<li><b>
+bs_ramp_pd
+</b>[<i>rw</i>]: ramp power down
+<li><b>
+bs_col_kpr_en
+</b>[<i>rw</i>]: Control Register (3 of 4)
+<li><b>
+bs_dec_kpr_en
+</b>[<i>rw</i>]: Control Register (3 of 4)
+<li><b>
+bs_eb_col_bs_onl
+</b>[<i>rw</i>]: Control Register (3 of 4)
+<li><b>
+vtst_sel_sup0
+</b>[<i>rw</i>]: Control Register (3 of 4)
+<li><b>
+vtst_sel_sup1
+</b>[<i>rw</i>]: Control Register (3 of 4)
+<li><b>
+decoder_en
+</b>[<i>rw</i>]: decoder enable
+<li><b>
+lvds_tx_en
+</b>[<i>rw</i>]: LVDS transmitter enable – act immediately (not waiting for timer expired)
+<li><b>
+vtst_inj_en
+</b>[<i>rw</i>]: Control Register (3 of 4)
+<li><b>
+amp_colinjon
+</b>[<i>rw</i>]: connect amplifier inputs to injection voltage
+</ul>
+<a name="cpu.ctrl4"></a>
+<h3><a name="sect_3_22">2.22. cpu.ctrl4</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">cpu_ctrl4</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0xfdc</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">cpu.ctrl4</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x1c</td></tr>
+</table>
+<p>
+Control Register (4 of 4)
+</p>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">rd_en</td>
+ <td class="td_field" colspan="1">tx_en</td>
+ <td class="td_field" colspan="1">time_dilation</td>
+ <td class="td_field" colspan="1">payload_en</td>
+ <td class="td_field" colspan="1">nc59</td>
+ <td class="td_field" colspan="1">nc58</td>
+ <td class="td_field" colspan="1">nc57</td>
+ <td class="td_field" colspan="1">nc56</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="1">nc55</td>
+ <td class="td_field" colspan="1">nc54</td>
+ <td class="td_field" colspan="1">nc53</td>
+ <td class="td_field" colspan="1">nc52</td>
+ <td class="td_field" colspan="1">nc51</td>
+ <td class="td_field" colspan="1">nc50</td>
+ <td class="td_field" colspan="1">nc49</td>
+ <td class="td_field" colspan="1">test_init</td>
+</tr>
+</table>
+<ul>
+<li><b>
+test_init
+</b>[<i>rw</i>]: readout test mode initialization – loads pseudorandom values into the ADC CDS registers, seeded by cnt_set_val
+<li><b>
+nc49
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc50
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc51
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc52
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc53
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc54
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc55
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc56
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc57
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc58
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+nc59
+</b>[<i>rw</i>]: not used (may be used as jump condition)
+<li><b>
+payload_en
+</b>[<i>rw</i>]: enable readout payload output; when 0, data is not output from the framer, even if data is converted and read out; takes effect at next readout (rd_en↑)
+<li><b>
+time_dilation
+</b>[<i>rw</i>]: tx_en
+<li><b>
+tx_en
+</b>[<i>rw</i>]: transmitter (8B10B encoders) enable; when 0, outputs /R/ symbols
+<li><b>
+rd_en
+</b>[<i>rw</i>]: readout enable; when 0 the readout block is reset, when 1, at every clock a pair of pixels is read from the ADCs
+</ul>
+<a name="ram.program.data"></a>
+<h3><a name="sect_3_23">2.23. ram.program.data</a></h3>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr><td><b>HW prefix:</b></td><td class="td_code">ram_program_data</td></tr>
+<tr><td><b>HW address:</b></td><td class="td_code">0x1000</td></tr>
+<tr><td><b>C prefix:</b></td><td class="td_code">ram.program.data</td></tr>
+<tr><td><b>C block offset:</b></td><td class="td_code">0x0</td></tr>
+</table>
+<table cellpadding=0 cellspacing=0 border=0>
+<tr>
+ <td class="td_bit" colspan="1">15</td>
+ <td class="td_bit" colspan="1">14</td>
+ <td class="td_bit" colspan="1">13</td>
+ <td class="td_bit" colspan="1">12</td>
+ <td class="td_bit" colspan="1">11</td>
+ <td class="td_bit" colspan="1">10</td>
+ <td class="td_bit" colspan="1">9</td>
+ <td class="td_bit" colspan="1">8</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">data[15:8]</td>
+</tr>
+<tr>
+ <td class="td_bit" colspan="1">7</td>
+ <td class="td_bit" colspan="1">6</td>
+ <td class="td_bit" colspan="1">5</td>
+ <td class="td_bit" colspan="1">4</td>
+ <td class="td_bit" colspan="1">3</td>
+ <td class="td_bit" colspan="1">2</td>
+ <td class="td_bit" colspan="1">1</td>
+ <td class="td_bit" colspan="1">0</td>
+</tr>
+<tr>
+ <td class="td_field" colspan="8">data[7:0]</td>
+</tr>
+</table>
+<ul>
+<li><b>
+data
+</b>[<i>rw</i>]: 
+</ul>
+
+
+</BODY>
+</HTML>

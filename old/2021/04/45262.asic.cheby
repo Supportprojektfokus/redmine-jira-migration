@@ -1,0 +1,654 @@
+# ASIC Memory map
+#
+# Ref: UC-2500-EX036-03 AV Ultrasat Imager Digital Design Specification v1
+#
+# The ASIC addresses 16-bit words with granularity 1.  E.g.: address 0 maps a
+# 16-bit word, address 1 maps another 16-bit word.  This is different from byte
+# addressing in AXI.
+#
+# cheby further restricts each register address to be 32-bit aligned.  E.g.:
+# the registers following the one at address 0 cannot start before address 4.
+# Address 2 is not allowed (as 0 maps 4 bytes, 0 to 3).
+#
+# Note: the cheby parser rules do not affect the AXI bridges.  The FPGA AXI UART
+# to AXI bridge and AXI to SPI allows non-32 bit aligned address access as it is
+# using AXI write strobe (e.g. address 0, wstrb "1100" writes @0 and @1, while
+# address 0, wrstrb "0011" writes @2 and @3).
+#
+# There are therefore two ways to write this cheby file.  The one adopted here
+# is to use size 4 address space to map each 16-bit ASIC register.  This allows
+# easy translation of the memory maps in the digital specification document.
+# The disadvantage is that we are wasting half the address space.
+#
+# The alternative way, that doesn't waste any address space, would be to pack
+# two 16-bit ASIC registers to one cheby register entry.  The disadvantage is
+# that naming of registers and fields in the registers is not straightforward
+# and should be carefully chosen, in a non-subjective way (there should be no
+# ambiguity between the specification and this file, by any reader).
+
+memory-map:
+  name: asic
+  bus: axi4-lite-32
+  x-hdl:
+    reg-prefix: True
+    iogroup: "tile"
+    pipeline: none
+
+  children:
+  - block:
+      name: confstat
+      description: Configuration and Status
+
+      children:
+      - reg:
+          name: ctrl_general
+          description: General Control Register
+          address: 0x000
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: controller_enable
+              description: controller enable, active high
+              range: 0
+
+          - field:
+              name: latch_pulse_width
+              description: SPI MISO always driving. When 0, MISO is HiZ when SPI SS is inactive (high)
+              range: 1
+
+      - reg:
+          name: ctrl_decoder1
+          description: Decoder Control Register 1
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: rst_pslew
+              description: adjust RST rising edge
+              range: 1-0
+          - field:
+              name: rst_nslew
+              description: adjust RST falling edge
+              range: 3-2
+          - field:
+              name: tx1_pslew
+              description: adjust TX1 rising edge
+              range: 5-4
+          - field:
+              name: tx1_nslew
+              description: adjust TX1 falling edge
+              range: 7-6
+          - field:
+              name: tx2_pslew
+              description: adjust TX2 rising edge
+              range: 9-8
+          - field:
+              name: tx2_nslew
+              description: adjust TX2 falling edge
+              range: 11-10
+          - field:
+              name: sel_pslew
+              description: adjust SEL rising edge
+              range: 13-12
+          - field:
+              name: sel_nslew
+              description: adjust SEL falling edge
+              range: 15-14
+
+      - reg:
+          name: ctrl_decoder2
+          description: Decoder Control Register 2
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: sen_pslew
+              description: adjust SEN rising edge
+              range: 1-0
+          - field:
+              name: sen_nslew
+              description: adjust SEN falling edge
+              range: 3-2
+          - field:
+              name: bs_dec_kpr_adj
+              description: adjust the bias of the clamper in the decoder
+              range: 5-4
+
+      - reg:
+          name: ctrl_bias_adc1
+          description: Bias ADC Control Register 1
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: bs_adc_cap_adj
+              description: adjust the main ADC current source
+              range: 2-0
+          - field:
+              name: bs_adc_adj
+              description: adjust the ADC's current
+              range: 6-3
+          - field:
+              name: bs_amp_pb_adj
+              description: adjust the amplifier's PMOS current
+              range: 9-7
+          - field:
+              name: bs_amp_nc_adj
+              description: adjust the amplifier's NMOS current
+              range: 12-10
+
+      - reg:
+          name: ctrl_bias_adc2
+          description: Bias ADC Control Register 2
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: bs_col_kpr_adj
+              description: adjust the column clamper bias voltage
+              range: 1-0
+          - field:
+              name: bs_col_adj
+              description: adjust the column bias
+              range: 7-2
+          - field:
+              name: bs_ramp_res_srt
+              description: adjust the ramp current source's bias
+              range: 8
+          - field:
+              name: bs_ramp_adj
+              description: adjust the ramp current
+              range: 12-9
+          - field:
+              name: bs_col_i_adj
+              description:
+              range: 14-13
+
+      - reg:
+          name: atb_ctrl
+          description: ATB Control Register
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: atb_sel
+              description: ATB selector
+              range: 4-0
+
+      - reg:
+          name: set_adc_counters
+          description: ADC Counters Set Register
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: cnt_sel_val
+              description: set counter value
+              range: 14-0
+
+      - reg:
+          name: set_time_base
+          description: Time Base Settings
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: prescaler_fator
+              description: prescaler divider (division factor = 7 + field value)
+              range: 2-0
+              preset: 0x4
+
+      - reg:
+          name: settings_lvds
+          description: LVDS Settings
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: lvds_rx_term_en
+              range: 0
+          - field:
+              name: rx_conf_icomp
+              range: 3-1
+          - field:
+              name: tx_conf_vdiff
+              range: 6-4
+          - field:
+              name: tx_conf_offset
+              range: 9-7
+
+      - reg:
+          name: settings_amplifier
+          description: Amplifier Settings
+          width: 16
+          access: rw
+
+          children:
+            - field:
+                name: amp_gain
+                description: amplifier gain
+                range: 2-0
+
+      - reg:
+          name: io_conf
+          description: I/O Configuration
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: por_pull_on
+              range: 0
+          - field:
+              name: reset_n_pull_on
+              range: 1
+          - field:
+              name: rx_en_pull_On
+              range: 2
+          - field:
+              name: dig_out_pull_on
+              range: 3
+          - field:
+              name: spi_ss_pull_on
+              range: 4
+          - field:
+              name: spi_clk_pull_on
+              range: 5
+          - field:
+              name: spk_miso_pull_on
+              range: 6
+          - field:
+              name: dig_out_pull_up_down
+              range: 7
+          - field:
+              name: spi_clk_pull_up_down
+              range: 8
+          - field:
+              name: spi_clk_schm_on
+              range: 9
+          - field:
+              name: spi_miso_pull_up_down
+              range: 10
+          - field:
+              name: dig_out_drv_str
+              description: dig_out drv_on
+              range: 11
+          - field:
+              name: spi_miso_drv_on
+              description: spi miso drv_on
+              range: 12
+          - field:
+              name: spi_miso_ao
+              description: spi miso always on
+              range: 13
+
+      - reg:
+          name: readout_crc_low
+          description: Readout CRC (bits 15:0)
+          address: 0x34
+          width: 16
+          access: ro
+
+      - reg:
+          name: readout_crc_high
+          description: Readout CRC (bits 31:16)
+          width: 16
+          access: ro
+
+      - reg:
+          name: testctl
+          description: digital test controls for production testing
+          width: 16
+          access: rw
+
+  - block:
+      name: cpu
+      description: CPU Registers
+      address: 0xfc0
+      children:
+      - reg:
+          name: row_addr
+          description: row address
+          access: rw
+          width: 16
+          children:
+            - field:
+                name: value
+                range: 12-0
+      - reg:
+          name: r0
+          description: R0 register
+          access: rw
+          width: 16
+          children:
+            - field:
+                name: value
+                range: 12-0
+      - reg:
+          name: r1
+          description: R1 register
+          access: rw
+          width: 16
+          children:
+            - field:
+                name: value
+                range: 12-0
+      - reg:
+          name: jmp_ctrl
+          description: Conditional Jump Condition Source Select
+          access: rw
+          width: 16
+          children:
+          - field:
+              name: select0
+              description: set control_data[select0] as jump_condition
+              range: 5-0
+          - field:
+              name: select1
+              description: set control_data[select1] as jump_condition
+              range: 13-8
+      - reg:
+          name: ctrl1
+          description: Control Register (1 of 4)
+          width: 16
+          access: rw
+          children:
+            - field:
+                name: sel
+                range: 0
+                description: decoder SEL (pixel select - connect to column)
+            - field:
+                name: rst_sup
+                range: 1
+                description: decoder RST_SUP
+            - field:
+                name: rst
+                range: 2
+                description: decoder RST (pixel reset)
+            - field:
+                name: sen
+                range: 3
+                description: decoder SEN (pixel connect low gain capacitor)
+            - field:
+                name: tx1
+                range: 4
+                description: decoder TX1 (even pixel connect photodiode to floating diffusion)
+            - field:
+                name: tx2
+                range: 5
+                description: decoder TX2 (odd pixel connect photodiode to floating diffusion)
+            - field:
+                name: clmx_seleven
+                range: 6
+                description: connect even column to the amplifiers
+            - field:
+                name: clmx_selodd
+                description: connect off columns to the amplifiers
+                range: 7
+            - field:
+                name: clbs_bssmpl
+                description: column bias sample
+                range: 8
+            - field:
+                name: clbs_colshort
+                description: column short
+                range: 9
+            - field:
+                name: clbs_bson
+                description: column bias on
+                range: 10
+            - field:
+                name: amp_bssmpl
+                description: amplifier bias sample
+                range: 11
+            - field:
+                name: amp_clmnsmp1
+                description: connect low gain amp input to selected column
+                range: 12
+            - field:
+                name: amp_clmnsmp2
+                description: connect high gain amp input to selected column
+                range: 13
+            - field:
+                name: amp_vgs1
+                description: low gain amp short gain capacitor
+                range: 14
+            - field:
+                name: amp_vgs2
+                description: high gain amp short gain capacitor
+                range: 15
+      - reg:
+          name: ctrl2
+          description: Control Register (2 of 4)
+          width: 16
+          access: rw
+          children:
+            - field:
+                name: amp_outsmp1
+                description: high gain amp output switch
+                range: 0
+            - field:
+                name: amp_outsmp2
+                description: high gain amp output switch
+                range: 1
+            - field:
+                name: amp_outshrt1
+                description: low gain amp output short
+                range: 2
+            - field:
+                name: amp_outshrt2
+                description: high gain amp output short
+                range: 3
+            - field:
+                name: cmp_caprst1
+                description: low gain comparator input cap reset
+                range: 4
+            - field:
+                name: cmp_caprst2
+                description: high gain comparator input cap reset
+                range: 5
+            - field:
+                name: cmp_insmpamp1
+                description: low gain cap connect to amplifier
+                range: 6
+            - field:
+                name: cmp_insmpamp2
+                description: high gain cap connect to amplifier
+                range: 7
+            - field:
+                name: cmp_insmpgnd1
+                description: low gain comparator input cap connect to ground
+                range: 8
+            - field:
+                name: cmp_insmpgnd2
+                description: high gain comparator input cap connect to ground
+                range: 9
+            - field:
+                name: cmp_ramprst
+                description: comparator ramp reset
+                range: 10
+            - field:
+                name: cmp_rampen
+                description: comparator ramp enable
+                range: 11
+            - field:
+                name: cmp_outpch
+                description: comparator output precharge
+                range: 12
+            - field:
+                name: cnt_samp
+                description: ADC counters sample to readout
+                range: 13
+            - field:
+                name: cnt_clk_on
+                description: ADC counters clock on
+                range: 14
+            - field:
+                name: nc31
+                description: not used (may be used as jump condition)
+                range: 15
+      - reg:
+          name: ctrl3
+          description: Control Register (3 of 4)
+          width: 16
+          access: rw
+          children:
+            - field:
+                name: nc32
+                description: not used (may be used as jump condition)
+                range: 0
+            - field:
+                name: nc33
+                description: not used (may be used as jump condition)
+                range: 1
+            - field:
+                name: nc34
+                description: not used (may be used as jump condition)
+                range: 2
+            - field:
+                name: nc35
+                description: not used (may be used as jump condition)
+                range: 3
+            - field:
+                name: bs_adc_en
+                description: ADC bias enable
+                range: 4
+            - field:
+                name: bs_ramp_en
+                description: ramp bias enable
+                range: 5
+            - field:
+                name: bs_ramp_pd
+                description: ramp power down
+                range: 6
+            - field:
+                name: bs_col_kpr_en
+                description:
+                range: 7
+            - field:
+                name: bs_dec_kpr_en
+                description:
+                range: 8
+            - field:
+                name: bs_eb_col_bs_onl
+                description:
+                range: 9
+            - field:
+                name: vtst_sel_sup0
+                description:
+                range: 10
+            - field:
+                name: vtst_sel_sup1
+                description:
+                range: 11
+            - field:
+                name: decoder_en
+                description: decoder enable
+                range: 12
+            - field:
+                name: lvds_tx_en
+                description: LVDS transmitter enable – act immediately (not waiting for timer expired)
+                range: 13
+            - field:
+                name: vtst_inj_en
+                description:
+                range: 14
+            - field:
+                name: amp_colinjon
+                description: connect amplifier inputs to injection voltage
+                range: 15
+      - reg:
+          name: ctrl4
+          description: Control Register (4 of 4)
+          width: 16
+          access: rw
+          children:
+            - field:
+                name: test_init
+                description: readout test mode initialization – loads pseudorandom values into the ADC CDS registers, seeded by cnt_set_val
+                range: 0
+            - field:
+                name: nc49
+                description: not used (may be used as jump condition)
+                range: 1
+            - field:
+                name: nc50
+                description: not used (may be used as jump condition)
+                range: 2
+            - field:
+                name: nc51
+                description: not used (may be used as jump condition)
+                range: 3
+            - field:
+                name: nc52
+                description: not used (may be used as jump condition)
+                range: 4
+            - field:
+                name: nc53
+                description: not used (may be used as jump condition)
+                range: 5
+            - field:
+                name: nc54
+                description: not used (may be used as jump condition)
+                range: 6
+            - field:
+                name: nc55
+                description: not used (may be used as jump condition)
+                range: 7
+            - field:
+                name: nc56
+                description: not used (may be used as jump condition)
+                range: 8
+            - field:
+                name: nc57
+                description: not used (may be used as jump condition)
+                range: 9
+            - field:
+                name: nc58
+                description: not used (may be used as jump condition)
+                range: 10
+            - field:
+                name: nc59
+                description: not used (may be used as jump condition)
+                range: 11
+            - field:
+                name: payload_en
+                description: enable readout payload output; when 0, data is not output from the framer, even if data is converted and read out; takes effect at next readout (rd_en↑)
+                range: 12
+            - field:
+                name: time_dilation
+                description: tx_en
+                range: 13
+            - field:
+                name: tx_en
+                description: transmitter (8B10B encoders) enable; when 0, outputs /R/ symbols
+                range: 14
+            - field:
+                name: rd_en
+                description: readout enable; when 0 the readout block is reset, when 1, at every clock a pair of pixels is read from the ADCs
+                range: 15
+
+  - block:
+      name: ram
+      address: 0x1000
+
+      children:
+      - memory:
+          name: program
+          description: CPU Program Memory
+          memsize: 1024
+          children:
+            - reg:
+                name: data
+                access: rw
+                width: 16

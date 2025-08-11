@@ -1,0 +1,57 @@
+Time	ID	Text
+21:25:06 17.02.2022	   0	Test of LOT#T030117 Wafer#7 DUT#000001 started
+21:25:07 17.02.2022	1200	VDD_GND_Shorts started
+21:25:28 17.02.2022	1200	VDD_GND_Shorts finished
+21:25:28 17.02.2022	2000	IDDQ started
+21:25:44 17.02.2022	2000	IDDQ finished
+21:25:44 17.02.2022	3100	SPI_lo started
+21:25:52 17.02.2022	3100	SPI_lo finished
+21:25:52 17.02.2022	3200	SPI_hi started
+21:25:59 17.02.2022	3200	SPI_hi finished
+21:25:59 17.02.2022	4100	SPI_lo_Vl_VO started
+21:26:07 17.02.2022	4100	SPI_lo_Vl_VO finished
+21:26:07 17.02.2022	4200	SPI_hi_VI_VO started
+21:26:14 17.02.2022	4200	SPI_hi_VI_VO finished
+21:26:14 17.02.2022	5100	DigIO_Leak started
+21:26:23 17.02.2022	5100	DigIO_Leak finished
+21:26:23 17.02.2022	6100	LVDSO_lo started
+21:26:39 17.02.2022	6100	LVDSO_lo finished
+21:26:39 17.02.2022	6200	LVDSO_hi started
+21:26:55 17.02.2022	6200	LVDSO_hi finished
+21:26:55 17.02.2022	6300	PRBS_lo started
+21:27:04 17.02.2022	6300	PRBS_lo finished
+21:27:04 17.02.2022	6400	PRBS_hi started
+21:27:09 17.02.2022	6400	PRBS_hi finished
+21:27:09 17.02.2022	7100	LVDSI_lo started
+21:27:14 17.02.2022	7100	LVDSI_lo finished
+21:27:14 17.02.2022	7200	LVDSI_hi started
+21:27:19 17.02.2022	7200	LVDSI_hi finished
+21:27:19 17.02.2022	8100	Readout lo started
+21:28:24 17.02.2022	8100	Readout lo finished
+21:28:24 17.02.2022	8200	Readout hi started
+21:29:26 17.02.2022	8200	Readout hi finished
+21:29:26 17.02.2022	9000	Readout hi started
+21:29:50 17.02.2022	9900	CPU_hi finished
+21:29:50 17.02.2022	10100	Timer_lo started
+21:30:40 17.02.2022	10100	Timer_lo finished
+21:30:41 17.02.2022	10200	Timer_hi started
+21:31:28 17.02.2022	10200	Timer_hi finished
+21:31:28 17.02.2022	11000	CurrentCalib started
+21:31:54 17.02.2022	11000	CurrentCalib finished
+21:31:54 17.02.2022	12100	Dir_Inj_lo started
+21:32:08 17.02.2022	12100	Dir_Inj_lo finished
+21:32:08 17.02.2022	12200	Dir_Inj_hi started
+21:32:16 17.02.2022	12200	Dir_Inj_hi finished
+21:32:16 17.02.2022	12300	Dir_Inj_Lin started
+21:33:38 17.02.2022	12300	Dir_Inj_Lin finished
+21:33:39 17.02.2022	13100	Pix_Inj_lo started
+21:33:59 17.02.2022	13100	Pix_Inj_lo finished
+21:33:59 17.02.2022	13200	Pix_Inj_hi started
+21:34:14 17.02.2022	13200	Pix_Inj_hi finished
+21:34:14 17.02.2022	13300	Pix_Inj_Lin started
+21:37:36 17.02.2022	13300	Pix_Inj_Lin finished
+21:37:36 17.02.2022	14100	ImgProj_dark started
+21:38:15 17.02.2022	14100	ImgProj_dark finished
+21:38:16 17.02.2022	14200	ImgProj_bright started
+21:38:51 17.02.2022	14200	ImgProj_bright finished
+21:38:51 17.02.2022	14200	Test of LOT#T030117 Wafer#7 DUT#000001 finished - Pass: 0

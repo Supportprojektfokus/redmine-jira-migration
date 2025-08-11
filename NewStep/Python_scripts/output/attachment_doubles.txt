@@ -1,0 +1,109 @@
+Analyse der Doubletten pro Ticket
+==================================================
+Erstellt am: 07.03.2025 21:48:54
+==================================================
+
+
+Ticket-Key: ULTRASAT-81
+Gefundene Doubletten:
+  - Datei 'Paths 1,2,3,3b and 6.png' kommt 2 mal vor
+  - Datei 'Paths 1 to 6.png' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-138
+Gefundene Doubletten:
+  - Datei 'image002.jpg' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-153
+Gefundene Doubletten:
+  - Datei 'mailYossi_200604.pdf' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-183
+Gefundene Doubletten:
+  - Datei 'dark_current_with_cooloff time.PNG' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-213
+Gefundene Doubletten:
+  - Datei 'IMG-20200910-WA0001.jpg' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-314
+Gefundene Doubletten:
+  - Datei 'flexure-original-design-mode-2-video.mp4' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-457
+Gefundene Doubletten:
+  - Datei 'Solar_cycle_25_prediction_NOAA_pillars.jpg' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-459
+Gefundene Doubletten:
+  - Datei 'ultrasat_single_tiles_required.xlsx' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-496
+Gefundene Doubletten:
+  - Datei 'DMPL_approval_status.PNG' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-573
+Gefundene Doubletten:
+  - Datei 'IMG_6211.jpg' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-826
+Gefundene Doubletten:
+  - Datei 'VDDA_noise_to_LSB.jpg' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-919
+Gefundene Doubletten:
+  - Datei 'PTC_exp_hr LOT_T112181_W05_D05 low.png' kommt 2 mal vor
+  - Datei 'PTC_int_hr LOT_T030117_W07_D01 highLinearity.png' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-921
+Gefundene Doubletten:
+  - Datei 'sta_box_3d.png' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-944
+Gefundene Doubletten:
+  - Datei 'beam_nonuniformity.pdf' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-956
+Gefundene Doubletten:
+  - Datei 'Screenshot from 2022-08-03 12-15-44.png' kommt 4 mal vor
+
+Ticket-Key: ULTRASAT-969
+Gefundene Doubletten:
+  - Datei 'IMG_20220329_145929.jpg' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-999
+Gefundene Doubletten:
+  - Datei 'Makro-Symmar-5.6-120-0.5x.pdf' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-1169
+Gefundene Doubletten:
+  - Datei 'withlights.png' kommt 2 mal vor
+  - Datei 'withoutlights.png' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-1201
+Gefundene Doubletten:
+  - Datei 'dark_box_dimensions.PNG' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-1382
+Gefundene Doubletten:
+  - Datei 'image001.png' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-1714
+Gefundene Doubletten:
+  - Datei '20230719_085552.jpg' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-1977
+Gefundene Doubletten:
+  - Datei 'Figure_18.png' kommt 4 mal vor
+
+Ticket-Key: ULTRASAT-2033
+Gefundene Doubletten:
+  - Datei 'ZES_quick_analysis_LT112181_W6_D5_ZES_2024-03-25_16-27-16_frames_stat.pdf' kommt 2 mal vor
+
+Ticket-Key: ULTRASAT-2185
+Gefundene Doubletten:
+  - Datei 'slau550ab.pdf' kommt 2 mal vor
+
+Zusammenfassung:
+--------------------
+Anzahl Tickets mit Doubletten: 24
+Gesamtanzahl duplizierter Dateien: 31

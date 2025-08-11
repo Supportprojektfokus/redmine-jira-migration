@@ -1,0 +1,27 @@
+# German strings go here for Rails i18n
+
+de:
+
+  label_test_case_management    : "Management"
+  label_test_case_execution     : "Ausführung"
+  label_test_case_report        : "Auswertung"
+  label_test_suites             : "Testverzeichnis"
+  label_execution_suite         : "Ausführungverzeichnis"
+  label_environment             : "Testumgebung"
+  label_version                 : "Version"
+  label_execution_info          : "Ausführungshinweise"
+  label_description             : "Beschreibung"
+  label_history                 : "Verlauf"
+  label_id                      : "Nr"
+  label_name                    : "Name"
+  label_date                    : "Datum"
+  label_result                  : "Resultat"
+  label_comments                : "Kommentare"
+  label_comment                 : "Kommentar"
+  label_executor                : "Ausführender"
+  label_not_available           : "Nicht verfügbar"
+  label_report                  : "Auswertung"
+  label_full_report             : "Vollständiger Bericht"
+  label_test_case_specification : "Testfallspezifikation"
+  label_button_save             : "Speichern"
+  label_test_case               : "Testfall"

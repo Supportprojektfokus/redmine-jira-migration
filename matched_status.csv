@@ -1,0 +1,4 @@
+id;sequence;name;description;iconurl;statuscategory;new_id
+10001;8;To Do;;/images/icons/statuses/open.png;2;1
+10702;28;Rejected;;/images/icons/status_generic.gif;3;2
+10803;33;Done;;/;3;3

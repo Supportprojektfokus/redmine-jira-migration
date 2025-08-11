@@ -1,0 +1,96 @@
+version: '3.7'
+
+services:
+  redmine1:
+    image: redmine:4.2
+    ports:
+      - "3000:3000"
+    environment:
+      REDMINE_DB_MYSQL: db1
+      REDMINE_DB_DATABASE: redmine1
+      REDMINE_DB_USERNAME: redmine
+      REDMINE_DB_PASSWORD: admin
+      REDMINE_SECRET_KEY_BASE: /8N3tJmtpzBsz80KzQlHTGGu2CXL+5piX2XwPqVGl1M=
+    depends_on:
+      - db1
+    volumes:
+      - "./redmine1-data:/usr/src/redmine/files"
+      - "./redmine1-plugins:/usr/src/redmine/plugins"
+      - "./redmine1-themes:/usr/src/redmine/public/themes"
+
+  db1:
+    image: mysql:5.7
+    command: --default-authentication-plugin=mysql_native_password --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: admin
+      MYSQL_DATABASE: redmine1
+      MYSQL_USER: redmine
+      MYSQL_PASSWORD: admin
+    volumes:
+      - mysql1-data:/var/lib/mysql
+    ports:
+      - "3310:3306"
+
+  redmine2:
+    image: redmine:4.2
+    ports:
+      - "3001:3000"
+    environment:
+      REDMINE_DB_MYSQL: db2
+      REDMINE_DB_DATABASE: redmine2
+      REDMINE_DB_USERNAME: redmine
+      REDMINE_DB_PASSWORD: admin
+      REDMINE_SECRET_KEY_BASE: /8N3tJmtpzBsz80KzQlHTGGu2CXL+5piX2XwPqVGl1M=
+    depends_on:
+      - db2
+    volumes:
+      - "./redmine2-data:/usr/src/redmine/files"
+      - "./redmine2-plugins:/usr/src/redmine/plugins"
+      - "./redmine2-themes:/usr/src/redmine/public/themes"
+
+  db2:
+    image: mysql:5.7
+    command: --default-authentication-plugin=mysql_native_password --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: admin
+      MYSQL_DATABASE: redmine2
+      MYSQL_USER: redmine
+      MYSQL_PASSWORD: admin
+    volumes:
+      - mysql2-data:/var/lib/mysql
+    ports:
+      - "3308:3306"
+
+  phpmyadmin1:
+    image: phpmyadmin/phpmyadmin
+    environment:
+      PMA_HOST: db1
+      PMA_PORT: 3306
+      PMA_USER: root
+      PMA_PASSWORD: admin
+    ports:
+      - "9090:80"
+    depends_on:
+      - db1
+
+  phpmyadmin2:
+    image: phpmyadmin/phpmyadmin
+    environment:
+      PMA_HOST: db2
+      PMA_PORT: 3306
+      PMA_USER: root
+      PMA_PASSWORD: admin
+    ports:
+      - "9091:80"
+    depends_on:
+      - db2
+
+volumes:
+  mysql1-data:
+  mysql2-data:
+  redmine1-data:
+  redmine2-data:
+  redmine1-plugins:
+  redmine2-plugins:
+  redmine1-themes:
+  redmine2-themes:

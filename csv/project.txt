@@ -1,0 +1,295 @@
+    <Project id="13606" name="AT12" url="" lead="admin" description="" key="AT" counter="0" assigneetype="3" avatar="12303" originalkey="AT" projecttype="software"/>
+    <Project id="13523" name="AGIPD4M Development" url="" lead="tlaurus" description="" key="AGIPD4MD" counter="62" assigneetype="3" avatar="12303" originalkey="AGIPD4MD" projecttype="software"/>
+    <Project id="13611" name="ADMTST" lead="admin" key="ADMTST" counter="1" assigneetype="3" avatar="12303" originalkey="ADMTST" projecttype="business"/>
+    <Project id="12800" name="dCache" url="https://dcache.org" lead="tigran" description="" key="DCACHE" counter="9" assigneetype="3" avatar="14002" originalkey="DCACHE" projecttype="software"/>
+    <Project id="12205" name="FLASHForward electron beamline" url="" lead="libov" description="" key="FEB" counter="1" assigneetype="3" avatar="12303" originalkey="FEB" projecttype="business"/>
+    <Project id="10909" name="FS-PETRA" url="" lead="schroer" description="" key="FSPETRA" counter="1" assigneetype="3" avatar="10011" originalkey="FSPETRA" projecttype="software"/>
+    <Project id="12302" name="Mechanics Parts for Percival &amp; DSSC" url="" lead="okrent" description="" key="MPFPD" counter="2" assigneetype="2" avatar="10201" originalkey="MPFPD" projecttype="business"/>
+    <Project id="13419" name="ax-iom" url="" lead="staufert" description="" key="AXIOM" counter="0" assigneetype="3" avatar="12303" originalkey="AXIOM" projecttype="business"/>
+    <Project id="12301" name="Website migration www.desy.de" url="" lead="bvenne" description="" key="DR" counter="4" assigneetype="3" avatar="12506" originalkey="DR" projecttype="software"/>
+    <Project id="12006" name="B2MMS" url="" lead="knitteld" description="" key="BMMS" counter="6" assigneetype="3" avatar="10011" originalkey="BMMS" projecttype="software"/>
+    <Project id="13516" name="AGIPD4M" url="" lead="tlaurus" description="" key="AGIPD4M" counter="3" assigneetype="3" avatar="12303" originalkey="AGIPD4M" projecttype="business"/>
+    <Project id="12206" name="LAMBDA Hardware" url="" lead="fpithan" description="" key="LAMBDAHARD" counter="8" assigneetype="3" avatar="12303" originalkey="LAMBDAHARD" projecttype="business"/>
+    <Project id="11204" name="OnDA" url="" lead="vmariani" description="" key="ONDA" counter="9" assigneetype="2" avatar="10011" originalkey="ONDA" projecttype="software"/>
+    <Project id="11002" name="DESYcloud" url="" lead="qbucholz" description="" key="DCL" counter="21" assigneetype="3" avatar="10011" originalkey="DCL" projecttype="software"/>
+    <Project id="10707" name="zzz_CMI archive (FD171)" url="http://www.rsc.org/conferencesandevents/rscconferences/fd/fd171" lead="jkuepper" description="Faraday Discussions 171 – Emerging Photon Technologies for Chemical Dynamics" key="FDEPTCD" counter="0" assigneetype="2" avatar="10011" originalkey="FDEPTCD" projecttype="software"/>
+    <Project id="10903" name="Daniel Horke (personal)" url="" lead="horked" description="" key="DHP" counter="8" assigneetype="3" avatar="10011" originalkey="DHP" projecttype="software"/>
+    <Project id="10905" name="Nexus Builder" url="" lead="karsten" description="" key="NXB" counter="83" assigneetype="3" avatar="10011" originalkey="NXB" projecttype="software"/>
+    <Project id="11911" name="MCS - Tine" url="http://tine.desy.de" lead="duval" description="" key="TINE" counter="38" assigneetype="3" avatar="12126" originalkey="TINE" projecttype="software"/>
+    <Project id="13409" name="BKR Prozeduren" url="" lead="bieler" description="" key="BKRP" counter="1" assigneetype="3" avatar="12303" originalkey="BKRP" projecttype="business"/>
+    <Project id="13538" name="Tech2Med- Konzeptphase" url="" lead="sjaehm" description="" key="TECH2MED" counter="34" assigneetype="2" avatar="14187" originalkey="TECH2MED" projecttype="business"/>
+    <Project id="11000" name="FS-PS" url="" lead="laasch" description="" key="FSPS" counter="0" assigneetype="3" avatar="10011" originalkey="FSPS" projecttype="software"/>
+    <Project id="13622" name="AG Gorkhover" url="" lead="taisgork" description="" key="AGTG" counter="0" assigneetype="3" avatar="12303" originalkey="AGTG" projecttype="business"/>
+    <Project id="10500" name="Infrastructure" url="" lead="jstarek" description="" key="INF" counter="5" assigneetype="2" avatar="10011" originalkey="INF" projecttype="software"/>
+    <Project id="10808" name="ilcsoft-internal" url="" lead="gaede" description="" key="ILCSOFTINT" counter="13" assigneetype="2" avatar="10011" originalkey="ILCSOFTINT" projecttype="software"/>
+    <Project id="12700" name="Pump-probe setup at P64" url="" lead="naumom" description="" key="PSAP" counter="4" assigneetype="3" avatar="12303" originalkey="PSAP" projecttype="business"/>
+    <Project id="11200" name="DESY Micro TCA.4 User tool kit" url="" lead="admin" description="" key="MTCAU" counter="0" assigneetype="3" avatar="10011" originalkey="MTCAU" projecttype="software"/>
+    <Project id="10601" name="Confidential" url="" lead="aplin_temp" description="" key="CON" counter="0" assigneetype="2" avatar="10011" originalkey="CON" projecttype="software"/>
+    <Project id="12401" name="Openstack" url="" lead="stebujak" description="" key="OP" counter="0" assigneetype="2" avatar="12303" originalkey="OP" projecttype="business"/>
+    <Project id="13418" name="SAP@DESY" url="" lead="edonhaus" description="" key="SAPDESY" counter="2" assigneetype="3" avatar="12303" originalkey="SAPDESY" projecttype="software"/>
+    <Project id="11100" name="Carolin Seuring (Personal)" url="" lead="cseuring" description="" key="CSP" counter="7" assigneetype="2" avatar="10011" originalkey="CSP" projecttype="software"/>
+    <Project id="12000" name="WP90 (CAS Group)" url="" lead="santosh" description="" key="WPCAS" counter="0" assigneetype="3" avatar="10011" originalkey="WPCAS" projecttype="software"/>
+    <Project id="13625" name="FSBMX" url="" lead="meents" description="" key="FSBMX" counter="0" assigneetype="3" avatar="12303" originalkey="FSBMX" projecttype="business"/>
+    <Project id="10713" name="zzz_CMI archive (ILP thin-disk laser)" url="" lead="jkuepper" description="Intracavity alignment thin-disk laser project with Günter Huber &amp; Christian Kränkel from UHH ILP" key="ICATDL" counter="20" assigneetype="3" avatar="10011" originalkey="ICATDL" projecttype="software"/>
+    <Project id="11102" name="GO project" url="" lead="apfel" description="" key="GO" counter="55" assigneetype="3" avatar="10011" originalkey="GO" projecttype="software"/>
+    <Project id="12500" name="HIBEF AGIPD GA 1M" url="" lead="aschkan" description="" key="HANGME" counter="14" assigneetype="3" avatar="12303" originalkey="HANGME" projecttype="software"/>
+    <Project id="13549" name="HIP Modalities " url="" lead="pheuser" description="" key="HM" counter="82" assigneetype="3" avatar="14194" originalkey="HM" projecttype="software"/>
+    <Project id="12001" name="FS-LA Electronics and Software" url="" lead="mohrchri" description="" key="FSLAE" counter="3" assigneetype="3" avatar="10011" originalkey="FSLAE" projecttype="software"/>
+    <Project id="10705" name="zzz_CMI archive (Cryo-cooled molecular beams)" url="" lead="jkuepper" description="" key="CRYOBEAM" counter="0" assigneetype="3" avatar="10011" originalkey="CRYOBEAM" projecttype="software"/>
+    <Project id="13103" name="IT-NOC" url="" lead="msteder" description="" key="ITNOC" counter="4" assigneetype="3" avatar="12303" originalkey="ITNOC" projecttype="business"/>
+    <Project id="13501" name="Kryo-ALPS2" url="" lead="okorth" description="" key="KRYOALPS2" counter="14" assigneetype="3" avatar="12303" originalkey="KRYOALPS2" projecttype="software"/>
+    <Project id="13522" name="Belle II Proofreading" url="" lead="mattb" description="" key="B2PROOF" counter="2" assigneetype="3" avatar="12303" originalkey="B2PROOF" projecttype="business"/>
+    <Project id="10708" name="OCS alignment and orientation" url="" lead="jkuepper" description="" key="OAO" counter="0" assigneetype="3" avatar="10011" originalkey="OAO" projecttype="software"/>
+    <Project id="13544" name="Firmware@MSK" url="" lead="kschulz" description="" key="FIR" counter="1" assigneetype="2" avatar="12303" originalkey="FIR" projecttype="software"/>
+    <Project id="11001" name="zzz_CMI archive (FRAGHOLO)" url="" lead="jkuepper" description="" key="FRAG" counter="0" assigneetype="3" avatar="10011" originalkey="FRAG" projecttype="software"/>
+    <Project id="10717" name="Dynamics of amino acid conformers" url="" lead="admin" description="" key="AMINO" counter="0" assigneetype="3" avatar="10011" originalkey="AMINO" projecttype="software"/>
+    <Project id="11914" name="dCache Project Management" url="" lead="yasars" description="" key="DPM" counter="8" assigneetype="3" avatar="10011" originalkey="DPM" projecttype="software"/>
+    <Project id="11603" name="Whizard" url="" lead="reuter" description="" key="WHIZ" counter="60" assigneetype="3" avatar="10011" originalkey="WHIZ" projecttype="software"/>
+    <Project id="11302" name="DSM" url="" lead="smichalk" description="" key="DSM" counter="12" assigneetype="2" avatar="10011" originalkey="DSM" projecttype="software"/>
+    <Project id="10802" name="zzz_CMI archive (FLASH MFPADs 2014)" url="" lead="jkuepper" description="" key="FLASHPAD" counter="0" assigneetype="3" avatar="10011" originalkey="FLASHPAD" projecttype="software"/>
+    <Project id="11202" name="LUX" url="" lead="dornmai" description="" key="LUX" counter="4" assigneetype="3" avatar="10011" originalkey="LUX" projecttype="software"/>
+    <Project id="10908" name="zzz_CMI archive (tip-VMI)" url="" lead="strippel" description="" key="TIP" counter="0" assigneetype="2" avatar="10011" originalkey="TIP" projecttype="software"/>
+    <Project id="10714" name="InfrastructureProjectManagement" url="" lead="admin" description="" key="IPM" counter="2" assigneetype="3" avatar="10011" originalkey="IPM" projecttype="software"/>
+    <Project id="10904" name="LSDMA" url="" lead="kuhnm" description="" key="LSDMA" counter="105" assigneetype="3" avatar="11004" originalkey="LSDMA" projecttype="software"/>
+    <Project id="10706" name="DESY-FS Scientific Board" url="" lead="jkuepper" description="" key="FSB" counter="1" assigneetype="3" avatar="10011" originalkey="FSB" projecttype="software"/>
+    <Project id="11103" name="FS-LA Trial" url="" lead="lwinkel" description="Goal of this project is testing JIRA." key="FSLATRIAL" counter="2" assigneetype="3" avatar="10011" originalkey="FSLATRIAL" projecttype="software"/>
+    <Project id="11003" name="SPEED-PoC" url="" lead="kuhnm" description="" key="SPPOC" counter="14" assigneetype="3" avatar="10011" originalkey="SPPOC" projecttype="software"/>
+    <Project id="11900" name="RegistryTest" url="" lead="knitteld" description="" key="REGTST" counter="5" assigneetype="3" avatar="10209" originalkey="REGTST" projecttype="software"/>
+    <Project id="11201" name="XFEL Parts Tracking" url="" lead="mermisch" description="" key="XWPRFS" counter="27" assigneetype="3" avatar="10011" originalkey="XWPRFS" projecttype="software"/>
+    <Project id="11912" name="MCS - Magnet Controls" url="" lead="walla" description="" key="MMC" counter="15" assigneetype="3" avatar="12133" originalkey="MMC" projecttype="software"/>
+    <Project id="13405" name="Personalmarketing 2019" url="" lead="ssaadat" description="" key="PER" counter="0" assigneetype="3" avatar="12303" originalkey="PER" projecttype="business"/>
+    <Project id="12007" name="HZG-P03" url="" lead="khokhria" description="" key="HZGP" counter="1" assigneetype="3" avatar="10011" originalkey="HZGP" projecttype="software"/>
+    <Project id="11006" name="LG Personal" url="" lead="gumprlar" description="" key="LGP" counter="22" assigneetype="2" avatar="10011" originalkey="LGP" projecttype="software"/>
+    <Project id="13000" name="FS-PE Beamline P02.1" url="" lead="wharmby" description="" key="BLP021" counter="0" assigneetype="2" avatar="12303" originalkey="BLP021" projecttype="software"/>
+    <Project id="13556" name="MDI Scrum Prj" url="" lead="fulensch" description="" key="MSP" counter="5" assigneetype="3" avatar="12303" originalkey="MSP" projecttype="software"/>
+    <Project id="10906" name="Developments for SFX" url="http://www.sfx-consortium.org" lead="lchavas" description="Detailed list of the required developments for the SFX implementation at the European XFEL." key="DFS" counter="46" assigneetype="3" avatar="11008" originalkey="DFS" projecttype="software"/>
+    <Project id="11907" name="AGIPD" url="" lead="tlaurus" description="" key="AG" counter="31" assigneetype="3" avatar="12108" originalkey="AG" projecttype="software"/>
+    <Project id="13416" name="XFEL Operation SW Dev Test" url="" lead="wichmann" description="" key="XFELOPT2" counter="3" assigneetype="3" avatar="13736" originalkey="XFELOPT2" projecttype="software"/>
+    <Project id="12903" name="Oracle APEX Application Development Scrum" url="" lead="apfel" description="" key="OAADS" counter="6" assigneetype="3" avatar="12303" originalkey="OAADS" projecttype="software"/>
+    <Project id="10806" name="CMI Coherent laser system" url="" lead="brombh" description="" key="LASER" counter="25" assigneetype="2" avatar="10011" originalkey="COHERENT" projecttype="software"/>
+    <Project id="13528" name="FS Events_Conferences" url="" lead="kreuzede" description="" key="FSEVENT" counter="2" assigneetype="3" avatar="12303" originalkey="FSEVENT" projecttype="business"/>
+    <Project id="13534" name="CSSBCRYO Facility Management" url="" lead="cseuring" description="" key="FM" counter="30" assigneetype="3" avatar="12309" originalkey="FM" projecttype="business"/>
+    <Project id="13565" name=" MSK-IPC" url="" lead="stein" description="" key="MSKIP" counter="43" assigneetype="3" avatar="12303" originalkey="MSKIP" projecttype="software"/>
+    <Project id="13632" name="Next Groupware" url="" lead="djahnke" description="" key="NXTG" counter="0" assigneetype="3" avatar="12303" originalkey="NXTG" projecttype="business"/>
+    <Project id="11604" name="AlexanderFrankePersonal" url="" lead="afrankadmin" description="" key="AL" counter="2" assigneetype="3" avatar="10011" originalkey="AL" projecttype="software"/>
+    <Project id="12905" name="Belle II Service Tasks" url="" lead="tkuhr" description="" key="BIIST" counter="44" assigneetype="3" avatar="13205" originalkey="BIIST" projecttype="business"/>
+    <Project id="11600" name="CMI data acquisition suite (CMIDAQ)" url="" lead="brombh" description="" key="CMIDAQ" counter="104" assigneetype="2" avatar="10011" originalkey="CMIDAQ" projecttype="software"/>
+    <Project id="12906" name="UCOTEST (ProjMgm)" lead="mermisch" key="UCOTST" counter="10" assigneetype="3" avatar="12303" originalkey="UCOTST" projecttype="business">
+        <description><![CDATA[<h3>Welcome to the administration of your demonstration project!</h3>
+ <p>This is where you can view and change how the project is configured. Use the tabs on the left to navigate to different project settings.</p>]]></description>
+    </Project>
+    <Project id="13527" name="CSSB CryoEM facility" url="" lead="cazeycor" description="" key="CSSBCRYO" counter="252" assigneetype="2" avatar="12303" originalkey="CSSBCRYO" projecttype="business"/>
+    <Project id="10804" name="FLASH Optical Pipeline November 2014" url="" lead="kirian" description="" key="FLOP" counter="6" assigneetype="3" avatar="10011" originalkey="FLOP" projecttype="software"/>
+    <Project id="11300" name="MPS Interlock Software" url="" lead="admin" description="" key="MPS" counter="5" assigneetype="3" avatar="11500" originalkey="MPS" projecttype="software"/>
+    <Project id="10710" name="Nozzles and Sample Delivery" url="" lead="kbeyerle" description="This project reports the tasks pending regarding fixing and upgrading hardware or software used in the nozzle and sample delivery CXI-CFEL labs" key="NSD" counter="77" assigneetype="3" avatar="10201" originalkey="NSD" projecttype="software"/>
+    <Project id="11605" name="CFEL-UX Timing" url="" lead="oshtuk" description="" key="UXT" counter="1" assigneetype="3" avatar="10011" originalkey="UXT" projecttype="software"/>
+    <Project id="13604" name="ZM1 Aufgaben" url="" lead="cmartens" description="" key="ZM1A" counter="13" assigneetype="3" avatar="10201" originalkey="ZM1A" projecttype="software"/>
+    <Project id="11803" name="xFitter" url="" lead="glazov" description="" key="XFIT" counter="1" assigneetype="3" avatar="10011" originalkey="XFIT" projecttype="software"/>
+    <Project id="13543" name="ALPS DET" url="" lead="isleif" description="" key="ALPS" counter="152" assigneetype="3" avatar="14182" originalkey="ALPS" projecttype="software"/>
+    <Project id="13104" name="CFEL Win10 Adoptions" url="" lead="gerhat" description="" key="CWA" counter="5" assigneetype="3" avatar="10210" originalkey="CWA" projecttype="software"/>
+    <Project id="12210" name="Seeding@FLASH" url="http://sflash.desy.de" lead="jboede" description="Project coordination space for seeding developments at FLASH" key="SEED" counter="83" assigneetype="3" avatar="12410" originalkey="SEED" projecttype="software"/>
+    <Project id="11806" name="PiLC" url="" lead="wintersb" description="" key="PILC" counter="16" assigneetype="3" avatar="10011" originalkey="PILC" projecttype="software"/>
+    <Project id="11500" name="IT Zimbra" url="" lead="djahnke" description="" key="ZIM" counter="56" assigneetype="2" avatar="11706" originalkey="ZIM" projecttype="software"/>
+    <Project id="13533" name="CSSBCRYO User Training" url="" lead="cseuring" description="" key="UT" counter="7" assigneetype="3" avatar="14179" originalkey="UT" projecttype="business"/>
+    <Project id="12904" name="Oracle APEX Application Development Kanban" url="" lead="apfel" description="" key="OAADK" counter="3" assigneetype="3" avatar="12303" originalkey="OAADK" projecttype="software"/>
+    <Project id="11607" name="P06 Beam Times" url="" lead="schropp" description="" key="PBT" counter="1" assigneetype="3" avatar="10011" originalkey="PBT" projecttype="software"/>
+    <Project id="13506" name="KryoFlash2020" url="" lead="jpenning" description="" key="KRYOF" counter="3" assigneetype="3" avatar="12303" originalkey="KRYOF" projecttype="software"/>
+    <Project id="13417" name="XFEL Operation Process Management Test" url="" lead="wichmann" description="" key="XFELOPT3" counter="3" assigneetype="3" avatar="13734" originalkey="XOPMT" projecttype="business"/>
+    <Project id="12004" name="Windows 10 Einführung" url="" lead="bernardt" description="" key="WE" counter="46" assigneetype="3" avatar="10201" originalkey="WE" projecttype="software"/>
+    <Project id="11400" name="IT Sympa Mailinglisten" url="" lead="admin" description="" key="ISM" counter="2" assigneetype="3" avatar="10011" originalkey="ISM" projecttype="software"/>
+    <Project id="13563" name="FLASH Fault recovery" url="" lead="brinkma" description="" key="FFR" counter="2" assigneetype="3" avatar="12303" originalkey="FFR" projecttype="business"/>
+    <Project id="13700" name="MG2GTLB" url="" lead="admin" description="" key="MGGTLB" counter="0" assigneetype="3" avatar="12303" originalkey="MGGTLB" projecttype="software"/>
+    <Project id="10715" name="CMI Diffraction off gas-phase ensembles" url="" lead="jkuepper" key="GASDIFF" counter="7" assigneetype="3" avatar="10011" originalkey="GASDIFF" projecttype="software">
+        <description><![CDATA[Tasks related to the diffractive imaging of gas-phase molecules.
+See the <a href="https://confluence.desy.de/display/GASDIFF">corresponding Confluence Space</a> for further details]]></description>
+    </Project>
+    <Project id="11501" name="Whizard-Support" url="" lead="reuter" description="" key="WZSP" counter="6" assigneetype="2" avatar="10011" originalkey="WZSP" projecttype="software"/>
+    <Project id="10100" name="Atlassian Suite at DESY" url="" lead="admin" key="ATDESY" counter="163" assigneetype="3" avatar="10400" originalkey="ATDESY" projecttype="software">
+        <description><![CDATA[<strong>This project is archived and set to read-only</strong>
+<br /> <br />
+During the comissioning phase, this project was used to track issues with the Atlassian toolchain. We have now switched to IT's standard support ticket system, reachable via mail to it-atlassian@desy.de. 
+
+Open Tickets from this queue that are still unresolved should have been ported there. If you feel that any urgent problems are still missing, please contact the admin team using that mail address.]]></description>
+    </Project>
+    <Project id="11608" name="ACCTR" url="" lead="patommel" description="" key="ACCTR" counter="1" assigneetype="3" avatar="10011" originalkey="ACCTR" projecttype="software"/>
+    <Project id="12911" name="PT DESY - Task Management" url="http://pt.desy.de/" lead="mgroll" description="" key="PTDTM" counter="22" assigneetype="2" avatar="12309" originalkey="PTDTM" projecttype="software"/>
+    <Project id="12909" name="MM_TST" url="" lead="mermisch" description="" key="MMTST" counter="2" assigneetype="3" avatar="12303" originalkey="MMTST" projecttype="software"/>
+    <Project id="13618" name="Claws for Beam Abort" url="" lead="fsimon" description="" key="CFBA" counter="0" assigneetype="3" avatar="12303" originalkey="CFBA" projecttype="software"/>
+    <Project id="13535" name="CSSBCRYO EM Course" url="" lead="cseuring" description="" key="CC" counter="6" assigneetype="3" avatar="10205" originalkey="CC" projecttype="business"/>
+    <Project id="11609" name="GO-Projekt IAM" url="" lead="reest" description="" key="GI" counter="1" assigneetype="3" avatar="10011" originalkey="GI" projecttype="software"/>
+    <Project id="11805" name="ATLAS EOS PCB" url="" lead="stanitz" description="" key="AEP" counter="12" assigneetype="3" avatar="10011" originalkey="AEP" projecttype="software"/>
+    <Project id="10901" name="zzz_CMI archive (LCLS fragmentation holography 2014)" url="" lead="jkuepper" description="LCLS beamtime LG26 (2014) – fragmentation holography" key="FRAGHOLO" counter="32" assigneetype="3" avatar="10011" originalkey="FRAGHOLO" projecttype="software"/>
+    <Project id="13413" name="XFEL Operations (TEST 1)" url="" lead="njwalker" description="" key="XFELOPT1" counter="11" assigneetype="3" avatar="13728" originalkey="XFELOPT1" projecttype="business"/>
+    <Project id="13631" name="ATP (Accounting for third parties)" url="" lead="apfel" description="" key="ATP" counter="37" assigneetype="3" avatar="14370" originalkey="ATP" projecttype="software"/>
+    <Project id="13407" name="Belle II ARICH" url="" lead="nishida6" description="" key="BIIARICH" counter="13" assigneetype="3" avatar="13716" originalkey="BIIARICH" projecttype="software"/>
+    <Project id="13512" name="IPP Test " url="" lead="hagge" description="" key="IPPTEST" counter="10" assigneetype="3" avatar="12303" originalkey="IPPTEST" projecttype="software"/>
+    <Project id="12201" name="Amavis" url="" lead="djahnke" description="" key="AMV" counter="4" assigneetype="3" avatar="12303" originalkey="AMV" projecttype="software"/>
+    <Project id="10800" name="CFEL Engineering" url="" lead="gumprlar" description="This side contains all Jobs for the CFEL Engineering group." key="CND" counter="527" assigneetype="2" avatar="10900" originalkey="CND" projecttype="software"/>
+    <Project id="13605" name="Halle3-MKS" url="" lead="barbanot" description="" key="HAL3MKS" counter="33" assigneetype="3" avatar="12303" originalkey="HAL3MKS" projecttype="software"/>
+    <Project id="10709" name="zzz_CMI archive (FEMTO12 2015)" url="http://www.femto12.org" lead="jkuepper" description="Planning of the FEMTO12 conference (July 2015 in Hamburg)" key="FEMTO" counter="6" assigneetype="3" avatar="10011" originalkey="FEMTO" projecttype="software"/>
+    <Project id="13633" name="V23 PCO" url="" lead="isander" description="" key="V23PCO" counter="28" assigneetype="3" avatar="12303" originalkey="V23PCO" projecttype="software"/>
+    <Project id="11304" name="SCETlib" url="" lead="frank" description="A C++ package for numerical calculations in QCD and soft-collinear effective theory (SCET)." key="SCETLIB" counter="33" assigneetype="2" avatar="13214" originalkey="SCETLIB" projecttype="software"/>
+    <Project id="13530" name="AP Gamma Kanban" url="" lead="dberge" description="" key="AGK" counter="79" assigneetype="3" avatar="14171" originalkey="AGK" projecttype="business"/>
+    <Project id="13555" name="DOOCS-FH" url="" lead="sven" description="" key="DOOCSFH" counter="37" assigneetype="3" avatar="14208" originalkey="DOOCSFH" projecttype="software"/>
+    <Project id="13415" name="Belle II TRG" url="" lead="yujiunno" description="" key="BIITRG" counter="45" assigneetype="3" avatar="13732" originalkey="BIITRG" projecttype="software"/>
+    <Project id="11606" name="Ptycho" url="" lead="hroppe" description="" key="PTYCHO" counter="10" assigneetype="3" avatar="10011" originalkey="PTYCHO" projecttype="software"/>
+    <Project id="13627" name="dktst" url="" lead="knitteld" description="" key="DKTST" counter="2" assigneetype="3" avatar="12303" originalkey="DKTST" projecttype="software"/>
+    <Project id="13628" name="ANTST" url="" lead="knitteld" description="" key="ANTST" counter="3" assigneetype="3" avatar="12303" originalkey="ANTST" projecttype="software"/>
+    <Project id="13526" name="UFOX attosecond/synthesizer" url="" lead="grossi" description="Attosecond Science and Parametric Waveform Synthesizer related projects " key="UFOX" counter="0" assigneetype="3" avatar="12303" originalkey="UFOX" projecttype="business"/>
+    <Project id="13503" name="High Level Controls for PETRA IV" url="" lead="iagapov" description="" key="P4HLC" counter="8" assigneetype="3" avatar="12303" originalkey="P4HLC" projecttype="software"/>
+    <Project id="13626" name="SAVE-Training" url="" lead="saretzki" description="" key="SAVET" counter="6" assigneetype="3" avatar="12303" originalkey="SAVET" projecttype="business"/>
+    <Project id="13637" name="FL2020_SeedLaserBT" url="" lead="kazemim" description="" key="WPS3" counter="6" assigneetype="3" avatar="12303" originalkey="WPS3" projecttype="business"/>
+    <Project id="13553" name="Online Data Analysis" url="" lead="lauckflo" description="" key="ODA" counter="5" assigneetype="3" avatar="12303" originalkey="ODA" projecttype="software"/>
+    <Project id="13539" name=" XFEL-SCUs" url="" lead="barbanot" description="" key="XFELSCUS" counter="69" assigneetype="3" avatar="12303" originalkey="XFELSCUS" projecttype="software"/>
+    <Project id="12801" name="ptyOne" url="" lead="maxrose" description="ptyOne - the ptychographic reconstruction code written in MatLab" key="PTYONE" counter="0" assigneetype="3" avatar="13103" originalkey="PTYONE" projecttype="software"/>
+    <Project id="12209" name="ZMS3 XFEL Relaunch" url="" lead="bvenne" description="" key="ZXR" counter="63" assigneetype="3" avatar="12409" originalkey="ZXR" projecttype="software"/>
+    <Project id="13201" name="Zeuthen DV Kanban" url="" lead="pbolle" description="" key="ZDK" counter="189" assigneetype="3" avatar="12303" originalkey="ZDK" projecttype="software"/>
+    <Project id="12907" name="V1-Projekte RS" url="" lead="steinr" description="" key="CBV1" counter="24" assigneetype="3" avatar="12304" originalkey="CBV1" projecttype="business"/>
+    <Project id="13638" name="Action Tracker Giso" url="" lead="steiners" description="" key="ATG" counter="67" assigneetype="3" avatar="12303" originalkey="ATG" projecttype="business"/>
+    <Project id="13609" name="Belle II Masterclass" url="" lead="pestotni" description="" key="BIIMC" counter="0" assigneetype="3" avatar="12303" originalkey="BIIMC" projecttype="software"/>
+    <Project id="13518" name="MDI XFEL and FLASH Diagnostics PM" url="" lead="lensch" description="Tracking of tasks related to MDI Systems for XFEL and FLASH." key="MXFDP" counter="32" assigneetype="2" avatar="14139" originalkey="MXFDP" projecttype="business"/>
+    <Project id="13600" name="MPC Projekte" url="" lead="hauberga" key="MPC" counter="10" assigneetype="3" avatar="10206" originalkey="MPC" projecttype="software">
+        <description><![CDATA[Aktivitäten der Gruppe MPC:
+Machine Power Converter]]></description>
+    </Project>
+    <Project id="11915" name="LAMBDA Software" url="" lead="dpennica" description="For Software and Firmware" key="LAMBDASOFT" counter="33" assigneetype="3" avatar="10011" originalkey="LAMBDA" projecttype="software"/>
+    <Project id="12914" name="Belle II Phase 2 Measurements" url="" lead="tenchini" description="" key="BIIPH2" counter="62" assigneetype="2" avatar="12309" originalkey="B2PH2" projecttype="software"/>
+    <Project id="13621" name="ErUM-FSP-Büro" url="" lead="hoffmanm" description="" key="ERUMFSP" counter="52" assigneetype="3" avatar="10011" originalkey="ERUMFSP" projecttype="business"/>
+    <Project id="13200" name="GO-BPM" url="" lead="lusine" description="" key="GOBPM" counter="7" assigneetype="3" avatar="12303" originalkey="PIER" projecttype="software"/>
+    <Project id="12913" name="Web-Office" url="" lead="bvenne" description="" key="WEB" counter="115" assigneetype="3" avatar="12303" originalkey="WEB" projecttype="software"/>
+    <Project id="12912" name="Remake DESY Stellenangebote (V2)" url="" lead="bvenne" description="" key="RDSV" counter="119" assigneetype="3" avatar="12303" originalkey="RDSV" projecttype="software"/>
+    <Project id="13001" name="PETRA3 Betrieb" url="" lead="hauptd" description="" key="P3B" counter="280" assigneetype="3" avatar="13700" originalkey="P3B" projecttype="business"/>
+    <Project id="13601" name="BMBF Softwert" url="" lead="jfisch" description="" key="BMBFSW" counter="0" assigneetype="3" avatar="12303" originalkey="BMBFSW" projecttype="business"/>
+    <Project id="13005" name="Fabric Supervisor" url="" lead="cpatzke" description="" key="IBFS" counter="53" assigneetype="3" avatar="12303" originalkey="IBFS" projecttype="software"/>
+    <Project id="13613" name="TUXSTest" url="" lead="rohrin" description="" key="TUXSTST" counter="4" assigneetype="3" avatar="12303" originalkey="TUXSTST" projecttype="software"/>
+    <Project id="13558" name="XFEL Shutdown Planning" url="" lead="dnoelle" description="" key="XFELSP" counter="55" assigneetype="3" avatar="12307" originalkey="XFELSP" projecttype="business"/>
+    <Project id="13525" name="CFEL-SC" url="" lead="gelisiol" description="CFEL Scientific Computing group management" key="CFELSC" counter="9" assigneetype="2" avatar="14155" originalkey="CFELSC" projecttype="business"/>
+    <Project id="11908" name="DQuarantine" url="" lead="knittd" description="" key="DQUAR" counter="27" assigneetype="3" avatar="10011" originalkey="DQUAR" projecttype="software"/>
+    <Project id="10501" name="CrystFEL" url="https://www.desy.de/~twhite/crystfel/" lead="twhite" description="Data processing for serial crystallography" key="CRYS" counter="245" assigneetype="3" avatar="10703" originalkey="CRYS" projecttype="software"/>
+    <Project id="13546" name="HIFIS" url="https://hifis.net" lead="cheidman" description="" key="HIF" counter="0" assigneetype="3" avatar="14190" originalkey="HIF" projecttype="software"/>
+    <Project id="11916" name="MCS - Agile" url="" lead="aytac" description="" key="MCSA" counter="105" assigneetype="3" avatar="12132" originalkey="MCSA" projecttype="software"/>
+    <Project id="13507" name="Belle II Outreach" url="" lead="klieret" description="" key="BIIO" counter="0" assigneetype="3" avatar="12303" originalkey="BIIO" projecttype="software"/>
+    <Project id="13541" name="Einführung Notfall- und Krisenmanagement" url="" lead="awitzig" description="" key="NKMN" counter="6" assigneetype="3" avatar="12303" originalkey="NKMN" projecttype="business"/>
+    <Project id="13562" name="FLASH2020+ Electron Diagnostics (T4)" url="" lead="nicoleta" description="Jira project for the FLASH2020+ Work Package T4 on Electron Diagnostics" key="F20ED" counter="14" assigneetype="3" avatar="12312" originalkey="F20ED" projecttype="software"/>
+    <Project id="10702" name="CMI teamware – Atlassian tools as CMI teamware" url="" lead="jkuepper" key="CCT" counter="153" assigneetype="3" avatar="10011" originalkey="CCT" projecttype="software">
+        <description><![CDATA[Confluence and JIRA need to be adjusted to the needs of CFEL-CMI. This project gives a description of the requirements/needs/wishes of the CMI group to make the JIRA/Confluence experience a good one. This includes a general project handling, including the setup of a electronic logbook, issue trackers, meeting preparations and handling, etc.
+
+The corresponding <a href="https://confluence.desy.de/display/CCT/Atlassian+tools+as+CMI+teamware">Confluence Space is here</a>.]]></description>
+    </Project>
+    <Project id="13300" name="ProjectForTestingPurposes" url="" lead="admin" description="" key="PROJ" counter="8" assigneetype="3" avatar="12303" originalkey="PROJ" projecttype="software"/>
+    <Project id="10400" name="zzz_CMI archive (b-type deflector)" url="" lead="jkuepper" key="BTD" counter="1" assigneetype="3" avatar="10011" originalkey="BTD" projecttype="software">
+        <description><![CDATA[Design, construction, setup, and commissioning of a new "open" deflector that provides better deflection and simultaneously less beam interference.<br/>
+See <a href="https://confluence.desy.de/display/BTD">here for Confluence Space</a>.]]></description>
+    </Project>
+    <Project id="13404" name="Belle II Collaborative Services" url="" lead="tkuhr" description="" key="BIICS" counter="64" assigneetype="3" avatar="13707" originalkey="BIICS" projecttype="software"/>
+    <Project id="13603" name="Technology Screening ITT" url="" lead="stratman" description="" key="TSITT" counter="6" assigneetype="3" avatar="10211" originalkey="TSITT" projecttype="software"/>
+    <Project id="13500" name="MCS - Quality Assurance" url="" lead="tempelt" description="MCS - Quality Assurance - JIRA Kanban Project for QA Issue Tracking Purposes" key="MCSQA" counter="23" assigneetype="3" avatar="14111" originalkey="MCSQA" projecttype="software"/>
+    <Project id="12803" name="zzz_CMI archive (Gantt Test)" url="" lead="afrankadmin" key="CGANTTTEST" counter="22" assigneetype="3" avatar="12303" originalkey="CGANTTTEST" projecttype="business">
+        <description><![CDATA[<h3>Welcome to the administration of your demonstration project!</h3>
+ <p>This is where you can view and change how the project is configured. Use the tabs on the left to navigate to different project settings.</p>]]></description>
+    </Project>
+    <Project id="13532" name="CSSBCRYO Scope Issues" url="" lead="cseuring" description="" key="SI" counter="24" assigneetype="3" avatar="10201" originalkey="SI" projecttype="business"/>
+    <Project id="13547" name="Belle II ECL" url="" lead="remnev" description="" key="BIIECL" counter="19" assigneetype="3" avatar="14212" originalkey="BIIECL" projecttype="software"/>
+    <Project id="13406" name="Belle II Online Validation" url="" lead="mapr" description="" key="BIIOV" counter="5" assigneetype="2" avatar="13711" originalkey="BIIOV" projecttype="software"/>
+    <Project id="13624" name="MPS-Personeninterlock" url="" lead="dressel" description="" key="MPSPI" counter="160" assigneetype="3" avatar="14349" originalkey="MPSPI" projecttype="business"/>
+    <Project id="13602" name="FLASH2020+ Shutdown" url="" lead="christo" description="" key="FLASHSD" counter="14" assigneetype="3" avatar="14308" originalkey="FLASHSD" projecttype="business"/>
+    <Project id="11401" name="Kamzík3" url="" lead="domarm" description="" key="KZK" counter="117" assigneetype="2" avatar="13211" originalkey="KZK" projecttype="software"/>
+    <Project id="13536" name="CSSBCRYO Science" url="" lead="cseuring" description="" key="CSSBCRYOSC" counter="8" assigneetype="3" avatar="12303" originalkey="CSSBCRYOSC" projecttype="business"/>
+    <Project id="13540" name="BDO Strategy" url="" lead="safid" description="" key="BDOS" counter="99" assigneetype="3" avatar="12303" originalkey="BDOS" projecttype="business"/>
+    <Project id="13002" name="CaliceSoft" url="https://stash.desy.de/projects/CALICE" lead="cgraf" description="Software used by the CALICE Collaboration for simulation, reconstruction, analysis and calibration" key="CAL" counter="43" assigneetype="3" avatar="12303" originalkey="CAL" projecttype="software"/>
+    <Project id="13100" name="Electronic Group" url="" lead="marekp" description="test" key="INTLK4" counter="1" assigneetype="3" avatar="12303" originalkey="INTLK4" projecttype="software"/>
+    <Project id="13629" name="FL2020+ CAD" url="" lead="jzemella" description="Um Aufgaben fuer die Konstruktion von FL2020+ FL1  anderen Leuten zu erteilen :-)" key="FL20C" counter="88" assigneetype="3" avatar="12303" originalkey="FL20C" projecttype="business"/>
+    <Project id="12100" name="MAG Control Software" url="" lead="domarm" description="" key="MAGCON" counter="56" assigneetype="3" avatar="13001" originalkey="MCS" projecttype="software"/>
+    <Project id="12908" name="Wissenschaftskommunikation (PT)" url="http://pt.desy.de/" lead="spehrt" description="" key="WISSKOMM" counter="10" assigneetype="3" avatar="13210" originalkey="WISSKOMM" projecttype="business"/>
+    <Project id="13619" name="Belle II B2Monitoring" lead="katoyuji" key="BIIB2MON" counter="83" assigneetype="3" avatar="12303" originalkey="BIIB2MON" projecttype="software"/>
+    <Project id="12207" name="Belle II KLM" url="" lead="bkunkler" description="" key="BIIKLM" counter="210" assigneetype="3" avatar="12303" originalkey="BIIKLM" projecttype="software"/>
+    <Project id="12804" name="DESYmail" url="" lead="djahnke" description="" key="DML" counter="34" assigneetype="3" avatar="12303" originalkey="DML" projecttype="software"/>
+    <Project id="12902" name="Oracle APEX Application Development" url="" lead="apfel" description="" key="OAAD" counter="38" assigneetype="3" avatar="12303" originalkey="OAAD" projecttype="software"/>
+    <Project id="13502" name="MKK4 Laborbetrieb" url="" lead="krebso" description="MKK4 Laborbetrieb" key="MKK4LAB" counter="579" assigneetype="3" avatar="12303" originalkey="MKK4LAB" projecttype="software"/>
+    <Project id="13636" name="MKK Action Tracker" url="" lead="neuhofvn" description="Verfolgung von fachgruppenübergreifenden Aufgaben" key="MAT" counter="144" assigneetype="2" avatar="12309" originalkey="MAT" projecttype="business"/>
+    <Project id="13615" name="Belle II Charmonium" url="" lead="prencipe" description="" key="BIIPSI" counter="42" assigneetype="3" avatar="12309" originalkey="BIIPSI" projecttype="software"/>
+    <Project id="11913" name="Registry 2.0" url="" lead="djahnke" description="" key="REGTWO" counter="9" assigneetype="3" avatar="10209" originalkey="REGTWO" projecttype="software"/>
+    <Project id="13560" name=" MEA Projektüberblick" url="" lead="krauseb" description="" key="MEAPUE" counter="69" assigneetype="3" avatar="10201" originalkey="MEAPUE" projecttype="business"/>
+    <Project id="11804" name="hartmann" url="" lead="hartmath" description="" key="HAR" counter="111" assigneetype="3" avatar="10011" originalkey="HAR" projecttype="software"/>
+    <Project id="13509" name="Sibel Test" url="" lead="admin" description="" key="SIBELTEST" counter="3" assigneetype="3" avatar="12303" originalkey="SIBELTEST" projecttype="business"/>
+    <Project id="11801" name="dCache Operations Team" url="" lead="vossc" description="" key="DOT" counter="17" assigneetype="2" avatar="10011" originalkey="DOT" projecttype="software"/>
+    <Project id="12005" name="Belle II Analysis" url="" lead="inguglia" description="" key="BIIANA" counter="315" assigneetype="3" avatar="10011" originalkey="BIIANA" projecttype="software"/>
+    <Project id="12003" name="Cheetah" url="http://www.desy.de/~barty/cheetah/" lead="barty" description="" key="CHEETAH" counter="17" assigneetype="3" avatar="10011" originalkey="CHEETAH" projecttype="software"/>
+    <Project id="12202" name="DACHS" url="" lead="slottke" description="" key="DAC" counter="215" assigneetype="2" avatar="12303" originalkey="DAC" projecttype="business"/>
+    <Project id="10600" name="zzz_CMI archive (AG focuser)" url="" lead="jkuepper" key="AGF" counter="9" assigneetype="3" avatar="10700" originalkey="AGF" projecttype="software">
+        <description><![CDATA[Setup and commissioning of AG focuser in Hamburg.
+See <a href="https://confluence.desy.de/display/AGF">here for Confluence Pages</a>.]]></description>
+    </Project>
+    <Project id="13513" name="XFEL-SV-MKS" url="" lead="barbanot" description="" key="XFELSVMKS" counter="46" assigneetype="3" avatar="12303" originalkey="XFELMKS" projecttype="software"/>
+    <Project id="13403" name="UFOX Timing" url="https://confluence.desy.de/display/TDS/Timing+Distribution+and+Synchronization" lead="erwincv" description="" key="UFOXT" counter="9" assigneetype="3" avatar="10207" originalkey="UFOXT" projecttype="business"/>
+    <Project id="10703" name="CMI" url="https://www.controlled-molecule-imaging.org" lead="jkuepper" description="This is the issue tracker for general CMI tasks. Please see the &lt;a href=&quot;https://confluence.desy.de/display/CFELCMI&quot;&gt;Confluence Space&lt;/a&gt; for further details." key="CMI" counter="194" assigneetype="3" avatar="10704" originalkey="CMI" projecttype="software"/>
+    <Project id="13537" name="Sibel Test2" lead="admin" key="ST" counter="3" assigneetype="3" avatar="12303" originalkey="ST" projecttype="software"/>
+    <Project id="12200" name="Belle II ONSEN" url="" lead="soerenl" description="" key="BIO" counter="97" assigneetype="3" avatar="12603" originalkey="BIO" projecttype="software"/>
+    <Project id="13564" name="Belle II Tracking" url="" lead="casarosa" description="" key="B2TRACKING" counter="131" assigneetype="3" avatar="14221" originalkey="B2TRACKING" projecttype="software"/>
+    <Project id="12204" name="ASTVis" url="" lead="aytac" description="" key="AS" counter="126" assigneetype="3" avatar="12303" originalkey="AS" projecttype="software"/>
+    <Project id="11906" name="Belle II SVD" url="" lead="schwanda" description="" key="BIISVD" counter="466" assigneetype="3" avatar="12105" originalkey="BIISVD" projecttype="software"/>
+    <Project id="13623" name="Vorlage Bauprojekt MKK8" url="" lead="mayerole" description="PSP Vorlage für Bauprojekte im TPL MKK8. Die Vorlage wird stätig erweitert. " key="VBMKK8" counter="29" assigneetype="3" avatar="14348" originalkey="VBMKK8" projecttype="software"/>
+    <Project id="12208" name="HNSciCloud-WP4" url="https://confluence.desy.de/pages/viewpage.action?spaceKey=HNSCIC&amp;title=HNSciCloud-WP4+Home" lead="martin" description="" key="HNSCIC" counter="272" assigneetype="3" avatar="12303" originalkey="HNSCIC" projecttype="software"/>
+    <Project id="10807" name="CMI COMOTION" url="" lead="samantaa" description="General COMOTION tasks and plans" key="COMOTION" counter="236" assigneetype="2" avatar="10011" originalkey="COMOTION" projecttype="software"/>
+    <Project id="10803" name="CFEL-IT" url="" lead="aplin_temp" description="" key="CFELIT" counter="1592" assigneetype="3" avatar="10206" originalkey="CFELIT" projecttype="software"/>
+    <Project id="11800" name="CMI software" url="http://controlled-molecule-imaging.org/research/further_projects/software" lead="jkuepper" description="This is the issue tracker for a number of projects to develop codes that describe molecules in external fields, e.g., CMIstark and TDasyrot, as well as the CMIoptrot learning loop extensions, etc." key="CMISOFT" counter="89" assigneetype="3" avatar="10011" originalkey="CMISTARK" projecttype="software"/>
+    <Project id="13620" name="BAI Bau + Infrastruktur" url="" lead="steiners" description="" key="BBI" counter="14" assigneetype="3" avatar="12307" originalkey="BBI" projecttype="software"/>
+    <Project id="13612" name="Belle II Electro-Weak Penguin Physics Analyses" url="" lead="saurabh" description="" key="BIIEWP" counter="26" assigneetype="3" avatar="14317" originalkey="BIIEWP" projecttype="software"/>
+    <Project id="13550" name="IPPCAX" url="" lead="blist" description="IPP CAX Aktivitäten" key="IPPCAX" counter="68" assigneetype="3" avatar="12306" originalkey="IPPCAX" projecttype="software"/>
+    <Project id="13630" name="ISS" url="" lead="apfel" description="" key="ISS" counter="111" assigneetype="3" avatar="12303" originalkey="ISS" projecttype="software"/>
+    <Project id="13559" name="SSTCAM" url="" lead="dberge" description="" key="SSTCAM" counter="1" assigneetype="3" avatar="12303" originalkey="SSTCAM" projecttype="software"/>
+    <Project id="11005" name="CMI administration" url="https://confluence.desy.de/display/CMIAD" lead="vagovicb" description="Administrative issues regarding the CMI group" key="CMIAD" counter="239" assigneetype="2" avatar="10011" originalkey="CMIAD" projecttype="software"/>
+    <Project id="13400" name="FLASH Operation" url="" lead="brinkma" description="" key="FLASHOP" counter="204" assigneetype="3" avatar="12303" originalkey="FLASHOP" projecttype="business"/>
+    <Project id="13410" name="Kryo-Betrieb" url="" lead="jpenning" description="" key="KRYOB" counter="520" assigneetype="3" avatar="14110" originalkey="KRYOB" projecttype="software"/>
+    <Project id="13524" name="FLASH2020+ Upgrade" url="" lead="jzemella" description="" key="FL2020" counter="308" assigneetype="2" avatar="12303" originalkey="FL2020" projecttype="business"/>
+    <Project id="13515" name="Module-MKS" url="" lead="barbanot" description="" key="MODMKS" counter="6" assigneetype="3" avatar="12303" originalkey="MODMKS" projecttype="software"/>
+    <Project id="13101" name="FS-ATTO Engineering" url="" lead="manssone" description="No longer used. Ok to remove due to end of Atlassian tools at DESY." key="FSATTOENG" counter="120" assigneetype="2" avatar="10201" originalkey="FSATTOENG" projecttype="business"/>
+    <Project id="13408" name="eXtended PolyAtomic Chemical Dynamics Toolkit" url="" lead="rwelsch" description="" key="XPACDT" counter="140" assigneetype="3" avatar="12303" originalkey="XPACDT" projecttype="software"/>
+    <Project id="10704" name="zzz_CMI archive (COMOTION administration)" url="" lead="jkuepper" description="Administration of the COMOTION project. See &lt;a href=&quot;https://confluence.desy.de/display/COMOTIONAD&quot;&gt;Confluence Space&lt;/a&gt;." key="COMOTIONAD" counter="13" assigneetype="3" avatar="10011" originalkey="COMOTIONAD" projecttype="software"/>
+    <Project id="13520" name="Belle II Charm" url="" lead="casarosa" description="Charm WG Analysis Project" key="B2CHARM" counter="66" assigneetype="3" avatar="14133" originalkey="B2CHARM" projecttype="software"/>
+    <Project id="13401" name="Grid" url="" lead="hartmath" description="" key="GRID" counter="29" assigneetype="3" avatar="10210" originalkey="GRID" projecttype="software"/>
+    <Project id="13542" name="MKKPM" url="" lead="krebso" description="MKK Multiprojektmanagement" key="MKKPM" counter="1969" assigneetype="3" avatar="12304" originalkey="MKKPM" projecttype="software"/>
+    <Project id="13557" name="MDI2" url="" lead="kube" description="" key="MDI" counter="6" assigneetype="3" avatar="12303" originalkey="MDI" projecttype="software"/>
+    <Project id="10805" name="CMI Chemical Dynamics Team" url="" lead="strippel" description="was: kHz deflector machines" key="CHEMDYN" counter="121" assigneetype="2" avatar="10011" originalkey="KILOHERTZ" projecttype="software"/>
+    <Project id="11903" name="Belle II Software" url="" lead="fmeier" description="" key="BII" counter="9960" assigneetype="2" avatar="12104" originalkey="BIIS" projecttype="software"/>
+    <Project id="12400" name="High Power Laser Development" url="" lead="pergamen" description="" key="HPLD" counter="185" assigneetype="2" avatar="12303" originalkey="OJL" projecttype="business"/>
+    <Project id="12002" name="Belle II DAQ" url="" lead="nakao" description="" key="BIIDAQ" counter="267" assigneetype="3" avatar="12204" originalkey="BIIDAQ" projecttype="software"/>
+    <Project id="10801" name="CAMP" url="" lead="erkben" description="" key="CAMP" counter="422" assigneetype="3" avatar="10201" originalkey="CAMP" projecttype="business"/>
+    <Project id="13514" name="FLASH-MKS" url="" lead="barbanot" description="" key="FLASHMKS" counter="4" assigneetype="3" avatar="12303" originalkey="FLASHMKS" projecttype="software"/>
+    <Project id="10711" name="CMI Conformer specific reactions with trapped-ions" url="" lead="jkuepper" description="Tasks and plans for the species-specific chemical reactions with Stefan Willitsch&apos;s group in basel" key="CMIREACT" counter="22" assigneetype="3" avatar="10011" originalkey="CMIREACT" projecttype="software"/>
+    <Project id="13414" name="Belle II DESY Analysis Facility (deprecated))" url="" lead="gellrich" description="" key="BIDAF" counter="127" assigneetype="3" avatar="13730" originalkey="BIDAF" projecttype="software"/>
+    <Project id="13552" name="Belle II Bottomonium" url="" lead="tamponi" description="" key="BIIUPSNS" counter="96" assigneetype="3" avatar="12303" originalkey="BIIUPSNS" projecttype="software"/>
+    <Project id="11905" name="Belle II PXD Operation" url="" lead="mritzert" description="" key="BIIPXDO" counter="463" assigneetype="3" avatar="12103" originalkey="BIIPO" projecttype="software"/>
+    <Project id="11910" name="Belle II TOP" url="" lead="jstrube" description="" key="BIITOP" counter="105" assigneetype="3" avatar="12124" originalkey="BIITOP" projecttype="software"/>
+    <Project id="13003" name="p06" url="" lead="garrej" description="" key="P06" counter="95" assigneetype="3" avatar="12303" originalkey="P06" projecttype="software"/>
+    <Project id="13548" name="IPP PLM" url="" lead="hagge" description="" key="IPPPLM" counter="375" assigneetype="2" avatar="12303" originalkey="IPPPLM" projecttype="software"/>
+    <Project id="13508" name="FLASH2020-MKS" url="" lead="barbanot" description="" key="FLASH2020" counter="57" assigneetype="3" avatar="14311" originalkey="FLASH2020" projecttype="software"/>
+    <Project id="13561" name="Quality-Management M-Division" url="" lead="hauptd" description="" key="MQS" counter="51" assigneetype="3" avatar="12303" originalkey="MQS" projecttype="business"/>
+    <Project id="13504" name="ULTRASAT Management" url="" lead="barschke" description="Management Jira of the ULTRASAT Camera project." key="ULTRASAT" counter="2049" assigneetype="3" avatar="14364" originalkey="ULTRASAT" projecttype="business"/>
+    <Project id="13607" name="MKKTRAINING" url="" lead="ttrainer" description="" key="MKKTRAIN" counter="165" assigneetype="3" avatar="12303" originalkey="MKKTRAIN" projecttype="software"/>
+    <Project id="13617" name="Superfluorescence" url="" lead="rohrin" description="" key="SUPFLUO" counter="28" assigneetype="3" avatar="12303" originalkey="SUPFLUO" projecttype="software"/>
+    <Project id="13608" name="IT Monitoring" url="" lead="trauta" description="" key="ITMON" counter="9" assigneetype="3" avatar="10200" originalkey="ITMON" projecttype="business"/>
+    <Project id="10712" name="CMI Theory team" url="" lead="yachmena" description="JIRA project of the CMI theory team" key="THEORY" counter="236" assigneetype="2" avatar="10011" originalkey="NIDF" projecttype="software"/>
+    <Project id="13511" name="IPP BPM" url="" lead="hagge" description="" key="IPPBPM" counter="318" assigneetype="3" avatar="12303" originalkey="IPPBPM" projecttype="software"/>
+    <Project id="13616" name="S-RIXS" url="" lead="rohrin" description="" key="SRIX" counter="6" assigneetype="3" avatar="12303" originalkey="SRIX" projecttype="software"/>
+    <Project id="13505" name="ALPSII-MKS" url="" lead="barbanot" description="" key="ALPSII" counter="66" assigneetype="3" avatar="13909" originalkey="ALPSII" projecttype="business"/>
+    <Project id="13531" name="CRM-Projekt" url="" lead="kkrosche" description="" key="CRM" counter="337" assigneetype="3" avatar="12303" originalkey="CRM" projecttype="software"/>
+    <Project id="12802" name="ASAP::O" url="" lead="yakubov" description="" key="ASAPO" counter="166" assigneetype="3" avatar="12303" originalkey="HIDRA2" projecttype="software"/>
+    <Project id="13402" name="PETRA 3 Ausfälle" url="" lead="hauptd" description="" key="P3A" counter="190" assigneetype="3" avatar="12303" originalkey="P3A" projecttype="business"/>
+    <Project id="13411" name="Belle II Operations" url="" lead="cmarinas" description="Belle II detector operations" key="BIIOPS" counter="334" assigneetype="3" avatar="13723" originalkey="BIIOPS" projecttype="software"/>
+    <Project id="13412" name="Belle II Core Computing" url="" lead="harat" description="" key="B2CC" counter="690" assigneetype="3" avatar="13724" originalkey="B2CC" projecttype="software"/>
+    <Project id="13519" name="PETRA IV " url="" lead="klumpps" description="" key="PIV" counter="358" assigneetype="3" avatar="13909" originalkey="PIV" projecttype="business"/>
+    <Project id="13545" name="ULTRASAT Software" url="" lead="buehler" description="" key="UCSW" counter="84" assigneetype="3" avatar="12303" originalkey="UCSW" projecttype="software"/>
+    <Project id="11902" name="Belle II Distributed Computing Development" url="" lead="ueda" description="" key="BIIDCD" counter="1854" assigneetype="3" avatar="12100" originalkey="BIIDC" projecttype="software"/>
+    <Project id="13004" name="DARF-DACHS" url="" lead="apfel" description="" key="DARF" counter="597" assigneetype="3" avatar="12303" originalkey="DARF" projecttype="software"/>
+    <Project id="13610" name="IPP CAFM" url="" lead="kreutzj" description="" key="IPPCAFM" counter="34" assigneetype="3" avatar="12303" originalkey="IPPCAFM" projecttype="software"/>
+    <Project id="10902" name="Jochen Küpper (private)" url="" lead="jkuepper" description="" key="JKP" counter="86" assigneetype="2" avatar="10011" originalkey="JKP" projecttype="software"/>
+    <Project id="10907" name="CMI mechanical constructions" url="https://confluence.desy.de/display/CMC" lead="kdlugole" description="" key="CMC" counter="229" assigneetype="2" avatar="10011" originalkey="CMC" projecttype="software"/>
+    <Project id="13551" name="Energiemonitoring" url="" lead="leister" description="" key="EM" counter="1075" assigneetype="3" avatar="12303" originalkey="EM" projecttype="software"/>
+    <Project id="11901" name="Belle II Distributed Computing Operations" url="" lead="ueda" description="" key="BIIDCO" counter="5249" assigneetype="3" avatar="12101" originalkey="BIIDCS" projecttype="software"/>
+    <Project id="13521" name="Belle II Physics Performance" url="" lead="ferber" description="" key="BIIPERF" counter="191" assigneetype="3" avatar="12303" originalkey="BIIPERF" projecttype="software"/>
+    <Project id="12600" name="MKS2" url="http://css.desy.de" lead="hrickens" description="" key="MKS2" counter="528" assigneetype="3" avatar="14307" originalkey="MKS2" projecttype="software"/>
+    <Project id="11904" name="Belle II PXD Hardware" url="" lead="paschen" description="" key="BIIPXDH" counter="823" assigneetype="3" avatar="12102" originalkey="BIIPH" projecttype="software"/>
+    <Project id="13102" name="EASY" url="" lead="apfel" description="" key="EASY" counter="531" assigneetype="3" avatar="12303" originalkey="EASY" projecttype="software"/>
+    <Project id="10900" name="CMI Orders " url="http://agira.desy.de/plugins/servlet/cmiordersplainexport" lead="vagovicb" key="CMIORDERS" counter="2580" assigneetype="2" avatar="10203" originalkey="CMIORDERS" projecttype="software">
+        <description><![CDATA[This is the CMI orders project, tracking all orders of the group.

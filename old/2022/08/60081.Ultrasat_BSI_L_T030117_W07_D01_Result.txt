@@ -1,0 +1,421 @@
+Product Name	Ultrasat_BSI					
+Time	17.02.22 21:38:51					
+Operator Name	JS					
+Test Station	UF3000EX					
+Test Software Name	idMATE					
+Test Sequence Name	idMATE Sequence_Ultrasat_WT.xls					
+Sequence Rev	0.1.0.2					
+Test Flow Name	Flow					
+Dual CTH Set	4					
+idFLINK FPGA Version	0x21000101					
+Run No	1					
+LOT ID	T030117					
+Wafer ID	07					
+Slot Number	7					
+Cassette Number	1					
+Tester Device Pos X	1					
+Tester Device Pos Y	1					
+WM Device Pos X	0					
+WM Device Pos Y	12					
+Tester Temperature	-50,0					
+Device No	00001					
+0000	Date	1	1	disable	17.02.2022	disable
+0001	Time	1	1	disable	21:25:05	disable
+1200	VDD_GND_Shorts_VDDD_U [V]	8	1	-0,300	-0,243	-0,200
+1201	VDD_GND_Shorts_VDDA_U [V]	8	1	-0,300	-0,241	-0,200
+1202	VDD_GND_Shorts_VDD_RST_L_U [V]	3	1	-0,300	-0,250	-0,200
+1203	VDD_GND_Shorts_VDD_RST_H_U [V]	3	1	-0,300	-0,250	-0,200
+1204	VDD_GND_Shorts_VDD_RST_SEL_U [V]	3	1	-0,300	-0,251	-0,200
+1205	VDD_GND_Shorts_VDD_SEN_U [V]	3	1	-0,300	-0,251	-0,200
+1206	VDD_GND_Shorts_VDD_SF_U [V]	3	1	-0,300	-0,243	-0,200
+1207	VDD_GND_Shorts_VDD_TX_U [V]	3	1	-0,300	-0,251	-0,200
+1230	VDD_GND_Shorts_VDDD_I [mA]	8	1	-1,0	0,0	1,0
+1231	VDD_GND_Shorts_VDDA_I [mA]	8	1	-1,0	-0,1	1,0
+1232	VDD_GND_Shorts_VDD_RST_L_I [mA]	2	1	-1,0	-0,0	1,0
+1233	VDD_GND_Shorts_VDD_RST_H_I [mA]	2	1	-1,0	-0,0	1,0
+1234	VDD_GND_Shorts_VDD_RST_SEL_I [mA]	2	1	-1,0	-0,0	1,0
+1235	VDD_GND_Shorts_VDD_SEN_I [mA]	2	1	-1,0	-0,0	1,0
+1236	VDD_GND_Shorts_VDD_SF_I [mA]	2	1	-5,0	-0,0	5,0
+1237	VDD_GND_Shorts_VDD_TX_I [mA]	3	1	-1,0	-0,0	1,0
+2000	IDDQ_VDDD_U [V]	2	1	3,250	3,306	3,350
+2001	IDDQ_VDDA_U [V]	2	1	3,250	3,308	3,350
+2030	IDDQ_VDDD_I [mA]	2	1	0,2	0,5	1,5
+2031	IDDQ_VDDA_I [mA]	2	1	0,0	0,0	2,0
+3100	SPI_lo_VDDD_U [V]	1	1	disable	3,007	disable
+3101	SPI_lo_VDDA_U [V]	1	1	disable	3,309	disable
+3120	SPI_lo_VPEIO_OL_U [V]	1	1	disable	0,010	disable
+3121	SPI_lo_VPEIO_OH_U [V]	1	1	disable	3,309	disable
+3122	SPI_lo_VPEIO_IL_U [V]	1	1	disable	0,398	disable
+3123	SPI_lo_VPEIO_IH_U [V]	1	1	disable	2,398	disable
+3190	SPI_lo Fails#	3	1	0	0	0
+3200	SPI_hi_VDDD_U [V]	1	1	disable	3,507	disable
+3201	SPI_hi_VDDA_U [V]	1	1	disable	3,309	disable
+3220	SPI_hi_VPEIO_OL_U [V]	1	1	disable	0,010	disable
+3221	SPI_hi_VPEIO_OH_U [V]	1	1	disable	3,309	disable
+3222	SPI_hi_VPEIO_IL_U [V]	1	1	disable	0,398	disable
+3223	SPI_hi_VPEIO_IH_U [V]	1	1	disable	2,398	disable
+3290	SPI_hi Fails#	3	1	0	0	0
+4100	SPI_lo_Vl_VO_VDDD_U [V]	1	1	disable	3,007	disable
+4101	SPI_lo_Vl_VO_VDDA_U [V]	1	1	disable	3,309	disable
+4120	SPI_lo_Vl_VO_VPEIO_OL_U [V]	1	1	disable	0,910	disable
+4121	SPI_lo_Vl_VO_VPEIO_OH_U [V]	1	1	disable	2,109	disable
+4122	SPI_lo_Vl_VO_VPEIO_IL_U [V]	1	1	disable	0,298	disable
+4123	SPI_lo_Vl_VO_VPEIO_IH_U [V]	1	1	disable	2,698	disable
+4190	SPI_lo_Vl_VO Fails#	3	1	0	0	0
+4200	SPI_hi_VI_VO_VDDD_U [V]	1	1	disable	3,507	disable
+4201	SPI_hi_VI_VO_VDDA_U [V]	1	1	disable	3,309	disable
+4220	SPI_hi_VI_VO_VPEIO_OL_U [V]	1	1	disable	1,090	disable
+4221	SPI_hi_VI_VO_VPEIO_OH_U [V]	1	1	disable	2,529	disable
+4222	SPI_hi_VI_VO_VPEIO_IL_U [V]	1	1	disable	0,358	disable
+4223	SPI_hi_VI_VO_VPEIO_IH_U [V]	1	1	disable	3,237	disable
+4290	SPI_hi_VI_VO Fails#	3	1	0	0	0
+5100	DigIO_Leak_VDDD_U [V]	1	1	disable	3,507	disable
+5101	DigIO_Leak_VDDA_U [V]	1	1	disable	3,309	disable
+5141	DigIO_Leak_VDDIO_SPI_MOSI_U [V]	4	1	3,550	3,599	3,650
+5142	DigIO_Leak_VDDIO_SPI_MISO_U [V]	4	1	3,550	3,599	3,650
+5143	DigIO_Leak_VDDIO_PullUp_U [V]	4	1	3,550	3,599	3,650
+5144	DigIO_Leak_VDDIO_DIG_OUT_U [V]	4	1	3,550	3,598	3,650
+5145	DigIO_Leak_VDDIO_SPI_SS_U [V]	4	1	3,550	3,599	3,650
+5146	DigIO_Leak_VDDIO_SPI_CLK_U [V]	4	1	3,550	3,598	3,650
+5147	DigIO_Leak_VDDIO_RESET_N_U [V]	4	1	3,550	3,599	3,650
+5148	DigIO_Leak_VDDIO_POR_U [V]	4	1	3,550	3,598	3,650
+5149	DigIO_Leak_VDDIO_RX_EN_U [V]	4	1	3,550	3,597	3,650
+5171	DigIO_Leak_VDDIO_SPI_MOSI_I [mA]	4	1	0,000	0,000	1,000
+5172	DigIO_Leak_VDDIO_SPI_MISO_I [mA]	4	1	0,000	0,126	1,000
+5173	DigIO_Leak_VDDIO_PullUp_I [mA]	4	1	0,000	0,000	1,000
+5174	DigIO_Leak_VDDIO_DIG_OUT_I [mA]	4	1	0,000	0,000	1,000
+5175	DigIO_Leak_VDDIO_SPI_SS_I [mA]	4	1	0,000	0,000	1,000
+5176	DigIO_Leak_VDDIO_SPI_CLK_I [mA]	4	1	0,000	0,000	1,000
+5177	DigIO_Leak_VDDIO_RESET_N_I [mA]	4	1	0,000	0,161	1,000
+5178	DigIO_Leak_VDDIO_POR_I [mA]	4	1	0,000	0,006	1,000
+5179	DigIO_Leak_VDDIO_RX_EN_I [mA]	4	1	0,000	0,006	1,000
+6100	LVDSO_lo_VDDD_U [V]	1	1	disable	3,008	disable
+6101	LVDSO_lo_VDDA_U [V]	1	1	disable	3,309	disable
+6102	LVDSO_lo_VDD_RST_L_U [V]	1	1	disable	1,199	disable
+6103	LVDSO_lo_VDD_RST_H_U [V]	1	1	disable	2,999	disable
+6104	LVDSO_lo_VDD_RST_SEL_U [V]	1	1	disable	3,498	disable
+6105	LVDSO_lo_VDD_SEN_U [V]	1	1	disable	3,797	disable
+6106	LVDSO_lo_VDD_SF_U [V]	1	1	disable	3,008	disable
+6107	LVDSO_lo_VDD_TX_U [V]	1	1	disable	3,298	disable
+6120	LVDSO_lo_VPEIO_OL_U [V]	1	1	disable	0,010	disable
+6121	LVDSO_lo_VPEIO_OH_U [V]	1	1	disable	3,309	disable
+6122	LVDSO_lo_VPEIO_IL_U [V]	1	1	disable	0,398	disable
+6123	LVDSO_lo_VPEIO_IH_U [V]	1	1	disable	2,398	disable
+6130	LVDSO_lo Out0 VOC [V]	5	1	0,7500	1,1134	1,5
+6131	LVDSO_lo Out1 VOC [V]	5	1	0,7500	1,1195	1,5
+6132	LVDSO_lo Out0 VOD [V]	5	1	0,1750	0,2377	0,4
+6133	LVDSO_lo Out1 VOD [V]	5	1	0,1750	0,2430	0,4
+6140	LVDSO_lo Ilde Pattern Error	5	1	0	0	0
+6141	LVDSO_lo Ilde Pattern CVL	5	1	disable	1,0164	disable
+6142	LVDSO_lo Ilde Pattern CVH	5	1	disable	1,2165	disable
+6200	LVDSO_hi_VDDD_U [V]	1	1	disable	3,507	disable
+6201	LVDSO_hi_VDDA_U [V]	1	1	disable	3,309	disable
+6202	LVDSO_hi_VDD_RST_L_U [V]	1	1	disable	1,199	disable
+6203	LVDSO_hi_VDD_RST_H_U [V]	1	1	disable	2,999	disable
+6204	LVDSO_hi_VDD_RST_SEL_U [V]	1	1	disable	3,498	disable
+6205	LVDSO_hi_VDD_SEN_U [V]	1	1	disable	3,797	disable
+6206	LVDSO_hi_VDD_SF_U [V]	1	1	disable	3,008	disable
+6207	LVDSO_hi_VDD_TX_U [V]	1	1	disable	3,298	disable
+6220	LVDSO_hi_VPEIO_OL_U [V]	1	1	disable	0,010	disable
+6221	LVDSO_hi_VPEIO_OH_U [V]	1	1	disable	3,309	disable
+6222	LVDSO_hi_VPEIO_IL_U [V]	1	1	disable	0,398	disable
+6223	LVDSO_hi_VPEIO_IH_U [V]	1	1	disable	2,398	disable
+6230	LVDSO_hi Out0 VOC [V]	5	1	0,7500	1,2939	1,5
+6231	LVDSO_hi Out1 VOC [V]	5	1	0,7500	1,2998	1,5
+6232	LVDSO_hi Out0 VOD [V]	5	1	0,2000	0,3071	0,4
+6233	LVDSO_hi Out1 VOD [V]	5	1	0,2000	0,3151	0,4
+6240	LVDSO_hi Ilde Pattern Error	5	1	0	0	0
+6241	LVDSO_hi Ilde Pattern CVL	5	1	disable	1,1968	disable
+6242	LVDSO_hi Ilde Pattern CVH	5	1	disable	1,3969	disable
+6300	PRBS_lo_VDDD_U [V]	1	1	disable	3,007	disable
+6301	PRBS_lo_VDDA_U [V]	1	1	disable	3,309	disable
+6330	PRBS_lo Fails#	6	1	0	0	0
+6331	PRBS_lo Data Size#	6	1	120	128	128
+6400	PRBS_hi_VDDD_U [V]	1	1	disable	3,507	disable
+6401	PRBS_hi_VDDA_U [V]	1	1	disable	3,309	disable
+6430	PRBS_hi Fails#	6	1	0	0	0
+6431	PRBS_hi Data Size#	6	1	120	128	128
+7100	LVDSI_lo_VDDD_U [V]	1	1	disable	3,007	disable
+7101	LVDSI_lo_VDDA_U [V]	1	1	disable	3,309	disable
+7130	LVDSI_lo CLK IN P [V]	5	1	1,400	1,423	1,450
+7131	LVDSI_lo CLK IN N [V]	5	1	1,025	1,074	1,125
+7132	LVDSI_lo CLK IN P [mA]	5	1	0,0	0,0	10,0
+7133	LVDSI_lo CLK IN N [mA]	5	1	0,0	-0,0	10,0
+7200	LVDSI_hi_VDDD_U [V]	1	1	disable	3,507	disable
+7201	LVDSI_hi_VDDA_U [V]	1	1	disable	3,309	disable
+7230	LVDSI_hi CLK IN P [V]	5	1	1,400	1,423	1,450
+7231	LVDSI_hi CLK IN N [V]	5	1	1,025	1,074	1,125
+7232	LVDSI_hi CLK IN P [mA]	5	1	0,0	0,0	10,0
+7233	LVDSI_hi CLK IN N [mA]	5	1	0,0	-0,0	10,0
+8100	Readout lo_VDDD_U [V]	1	1	disable	3,008	disable
+8101	Readout lo_VDDA_U [V]	1	1	disable	3,309	disable
+8130	Readout lo Fails#	8	0	0	47	0
+8132	Readout lo Image Check fails	8	0	0	1	0
+8200	Readout hi_VDDD_U [V]	1	1	disable	3,508	disable
+8201	Readout hi_VDDA_U [V]	1	1	disable	3,309	disable
+8230	Readout hi Fails#	8	0	0	47	0
+8232	Readout hi Image Check fails	8	0	0	1	0
+9100	CPU_lo_VDDD_U [V]	1	1	disable	3,008	disable
+9101	CPU_lo_VDDA_U [V]	1	1	disable	3,309	disable
+9130	CPU_lo_09_test_arith fail count	9	1	0	0	0
+9131	CPU_lo_09_test_cjump fail count	9	1	0	0	0
+9132	CPU_lo_09_test_cpu fail count	9	1	0	0	0
+9200	CPU_hi_VDDD_U [V]	1	1	disable	3,508	disable
+9201	CPU_hi_VDDA_U [V]	1	1	disable	3,309	disable
+9230	CPU_hi_09_test_arith fail count	9	1	0	0	0
+9231	CPU_hi_09_test_cjump fail count	9	1	0	0	0
+9232	CPU_hi_09_test_cpu fail count	9	1	0	0	0
+10100	Timer_lo_VDDD_U [V]	1	1	disable	3,008	disable
+10101	Timer_lo_VDDA_U [V]	1	1	disable	3,309	disable
+10110	Timer_lo Period 01 Min [탎]	6	1	0,9	0,98	1,1
+10111	Timer_lo Period 01 Avg [탎]	6	1	0,9	0,98	1,1
+10112	Timer_lo Period 01 Max [탎]	6	1	0,9	0,98	1,1
+10113	Timer_lo Period 02 Min [탎]	6	1	1,75	1,97	2,25
+10114	Timer_lo Period 02 Avg [탎]	6	1	1,75	2,00	2,25
+10115	Timer_lo Period 02 Max [탎]	6	1	1,75	2,22	2,25
+10116	Timer_lo Period 03 Min [탎]	6	1	4,5	4,94	5,5
+10117	Timer_lo Period 03 Avg [탎]	6	1	4,5	4,96	5,5
+10118	Timer_lo Period 03 Max [탎]	6	1	4,5	5,19	5,5
+10119	Timer_lo Period 04 Min [탎]	6	1	9	10,13	11
+10120	Timer_lo Period 04 Avg [탎]	6	1	9	10,16	11
+10121	Timer_lo Period 04 Max [탎]	6	1	9	10,38	11
+10122	Timer_lo Period 05 Min [탎]	6	1	27	30,43	33
+10123	Timer_lo Period 05 Avg [탎]	6	1	27	30,46	33
+10124	Timer_lo Period 05 Max [탎]	6	1	27	30,68	33
+10125	Timer_lo Period 06 Min [탎]	6	1	90	101,21	110
+10126	Timer_lo Period 06 Avg [탎]	6	1	90	101,24	110
+10127	Timer_lo Period 06 Max [탎]	6	1	90	101,47	110
+10128	Timer_lo Period 07 Min [탎]	6	1	270	303,67	330
+10129	Timer_lo Period 07 Avg [탎]	6	1	270	303,70	330
+10130	Timer_lo Period 07 Max [탎]	6	1	270	303,92	330
+10131	Timer_lo Period 08 Min [탎]	6	1	900	1012,51	1100
+10132	Timer_lo Period 08 Avg [탎]	6	1	900	1012,54	1100
+10133	Timer_lo Period 08 Max [탎]	6	1	900	1012,77	1100
+10134	Timer_lo Period 09 Min [탎]	6	1	2700	3037,57	3300
+10135	Timer_lo Period 09 Avg [탎]	6	1	2700	3037,60	3300
+10136	Timer_lo Period 09 Max [탎]	6	1	2700	3037,82	3300
+10137	Timer_lo Period 10 Min [탎]	6	1	9000	10124,03	11000
+10138	Timer_lo Period 10 Avg [탎]	6	1	9000	10124,06	11000
+10139	Timer_lo Period 10 Max [탎]	6	1	9000	10124,28	11000
+10140	Timer_lo Period 11 Min [탎]	6	1	27000	30373,59	33000
+10141	Timer_lo Period 11 Avg [탎]	6	1	27000	30373,62	33000
+10142	Timer_lo Period 11 Max [탎]	6	1	27000	30373,84	33000
+10143	Timer_lo Period 12 Min [탎]	6	1	90000	101250,04	110000
+10144	Timer_lo Period 12 Avg [탎]	6	1	90000	101250,07	110000
+10145	Timer_lo Period 12 Max [탎]	6	1	90000	101250,30	110000
+10146	Timer_lo Period 13 Min [탎]	6	1	270000	303750	330000
+10147	Timer_lo Period 13 Max [탎]	6	1	270000	303750	330000
+10148	Timer_lo Period 14 Min [탎]	6	1	900000	1012498	1100000
+10149	Timer_lo Period 14 Max [탎]	6	1	900000	1012499	1100000
+10150	Timer_lo Period 15 Min [탎]	6	1	2700000	3037241	3300000
+10151	Timer_lo Period 15 Max [탎]	6	1	2700000	3037241	3300000
+10152	Timer_lo Period 16 [탎]	6	1	9000000	10123460	11000000
+10153	Timer_lo Period 17 [탎]	6	1	18000000	20246921	22000000
+10199	Timer_lo TimedOut	10	1	0	0	0
+10200	Timer_hi_VDDD_U [V]	1	1	disable	3,507	disable
+10201	Timer_hi_VDDA_U [V]	1	1	disable	3,309	disable
+10210	Timer_hi Period 01 Min [탎]	6	1	0,9	0,98	1,1
+10211	Timer_hi Period 01 Avg [탎]	6	1	0,9	0,98	1,1
+10212	Timer_hi Period 01 Max [탎]	6	1	0,9	0,98	1,1
+10213	Timer_hi Period 02 Min [탎]	6	1	1,75	1,97	2,25
+10214	Timer_hi Period 02 Avg [탎]	6	1	1,75	1,99	2,25
+10215	Timer_hi Period 02 Max [탎]	6	1	1,75	2,21	2,25
+10216	Timer_hi Period 03 Min [탎]	6	1	4,5	4,94	5,5
+10217	Timer_hi Period 03 Avg [탎]	6	1	4,5	4,96	5,5
+10218	Timer_hi Period 03 Max [탎]	6	1	4,5	5,19	5,5
+10219	Timer_hi Period 04 Min [탎]	6	1	9	10,13	11
+10220	Timer_hi Period 04 Avg [탎]	6	1	9	10,16	11
+10221	Timer_hi Period 04 Max [탎]	6	1	9	10,39	11
+10222	Timer_hi Period 05 Min [탎]	6	1	27	30,43	33
+10223	Timer_hi Period 05 Avg [탎]	6	1	27	30,46	33
+10224	Timer_hi Period 05 Max [탎]	6	1	27	30,68	33
+10225	Timer_hi Period 06 Min [탎]	6	1	90	101,21	110
+10226	Timer_hi Period 06 Avg [탎]	6	1	90	101,24	110
+10227	Timer_hi Period 06 Max [탎]	6	1	90	101,46	110
+10228	Timer_hi Period 07 Min [탎]	6	1	270	303,67	330
+10229	Timer_hi Period 07 Avg [탎]	6	1	270	303,70	330
+10230	Timer_hi Period 07 Max [탎]	6	1	270	303,92	330
+10231	Timer_hi Period 08 Min [탎]	6	1	900	1012,51	1100
+10232	Timer_hi Period 08 Avg [탎]	6	1	900	1012,54	1100
+10233	Timer_hi Period 08 Max [탎]	6	1	900	1012,77	1100
+10234	Timer_hi Period 09 Min [탎]	6	1	2700	3037,57	3300
+10235	Timer_hi Period 09 Avg [탎]	6	1	2700	3037,60	3300
+10236	Timer_hi Period 09 Max [탎]	6	1	2700	3037,82	3300
+10237	Timer_hi Period 10 Min [탎]	6	1	9000	10124,03	11000
+10238	Timer_hi Period 10 Avg [탎]	6	1	9000	10124,06	11000
+10239	Timer_hi Period 10 Max [탎]	6	1	9000	10124,28	11000
+10240	Timer_hi Period 11 Min [탎]	6	1	27000	30373,59	33000
+10241	Timer_hi Period 11 Avg [탎]	6	1	27000	30373,62	33000
+10242	Timer_hi Period 11 Max [탎]	6	1	27000	30373,84	33000
+10243	Timer_hi Period 12 Min [탎]	6	1	90000	101250,04	110000
+10244	Timer_hi Period 12 Avg [탎]	6	1	90000	101250,07	110000
+10245	Timer_hi Period 12 Max [탎]	6	1	90000	101250,29	110000
+10246	Timer_hi Period 13 Min [탎]	6	1	270000	303750	330000
+10247	Timer_hi Period 13 Max [탎]	6	1	270000	303750	330000
+10248	Timer_hi Period 14 Min [탎]	6	1	900000	1012498	1100000
+10249	Timer_hi Period 14 Max [탎]	6	1	900000	1012499	1100000
+10250	Timer_hi Period 15 Min [탎]	6	1	2700000	3037241	3300000
+10251	Timer_hi Period 15 Max [탎]	6	1	2700000	3037241	3300000
+10252	Timer_hi Period 16 [탎]	6	1	9000000	10123460	11000000
+10253	Timer_hi Period 17 [탎]	6	1	18000000	20246921	22000000
+10299	Timer_hi TimedOut	10	1	0	0	0
+11000	CurrentCalib_VDDD_U [V]	1	1	disable	3,308	disable
+11001	CurrentCalib_VDDA_U [V]	1	1	disable	3,309	disable
+11030	CurrentCalib SysClock [MHz]	9	1	44,100	44,444	45,900
+11031	CurrentCalib ADC Cap Register	7	1	0	5	7
+11032	CurrentCalib ADC Cap Value [킕]	7	1	48,0	49,4	52,0
+11048	CurrentCalib ADC Register	7	1	4	6	7
+11049	CurrentCalib ADC Cap Value [킕]	7	1	-160,0	-138,8	-120,0
+12100	Dir_Inj_lo_VDDD_U [V]	1	1	disable	3,008	disable
+12101	Dir_Inj_lo_VDDA_U [V]	1	1	disable	3,010	disable
+12102	Dir_Inj_lo_VDD_RST_L_U [V]	1	1	disable	1,199	disable
+12103	Dir_Inj_lo_VDD_RST_H_U [V]	1	1	disable	2,999	disable
+12104	Dir_Inj_lo_VDD_RST_SEL_U [V]	1	1	disable	3,498	disable
+12105	Dir_Inj_lo_VDD_SEN_U [V]	1	1	disable	2,299	disable
+12106	Dir_Inj_lo_VDD_SF_U [V]	1	1	disable	3,008	disable
+12107	Dir_Inj_lo_VDD_TX_U [V]	1	1	disable	3,298	disable
+12108	Dir_Inj_lo_VINJ_U [V]	1	1	disable	1,499	disable
+12130	Dir_Inj_lo Mean LG	3	1	100	7977	10000
+12131	Dir_Inj_lo Mean HG	3	1	100	7959	10000
+12200	Dir_Inj_hi_VDDD_U [V]	1	1	disable	3,507	disable
+12201	Dir_Inj_hi_VDDA_U [V]	1	1	disable	3,509	disable
+12202	Dir_Inj_hi_VDD_RST_L_U [V]	1	1	disable	1,199	disable
+12203	Dir_Inj_hi_VDD_RST_H_U [V]	1	1	disable	2,999	disable
+12204	Dir_Inj_hi_VDD_RST_SEL_U [V]	1	1	disable	3,498	disable
+12205	Dir_Inj_hi_VDD_SEN_U [V]	1	1	disable	2,299	disable
+12206	Dir_Inj_hi_VDD_SF_U [V]	1	1	disable	3,008	disable
+12207	Dir_Inj_hi_VDD_TX_U [V]	1	1	disable	3,298	disable
+12208	Dir_Inj_hi_VINJ_U [V]	1	1	disable	1,499	disable
+12230	Dir_Inj_hi Mean LG	3	1	100	7978	10000
+12231	Dir_Inj_hi Mean HG	3	1	100	7955	10000
+12300	Dir_Inj_Lin_VDDD_U [V]	1	1	disable	3,308	disable
+12301	Dir_Inj_Lin_VDDA_U [V]	1	1	disable	3,309	disable
+12302	Dir_Inj_Lin_VDD_RST_L_U [V]	1	1	disable	2,298	disable
+12303	Dir_Inj_Lin_VDD_RST_H_U [V]	1	1	disable	2,999	disable
+12304	Dir_Inj_Lin_VDD_RST_SEL_U [V]	1	1	disable	3,498	disable
+12305	Dir_Inj_Lin_VDD_SEN_U [V]	1	1	disable	2,299	disable
+12306	Dir_Inj_Lin_VDD_SF_U [V]	1	1	disable	3,008	disable
+12307	Dir_Inj_Lin_VDD_TX_U [V]	1	1	disable	3,298	disable
+12310	Dir_Inj_Lin Mean LG #01	2	1	15500	16383	16384
+12311	Dir_Inj_Lin Mean HG #01	2	1	15500	16383	16384
+12312	Dir_Inj_Lin Mean LG #02	2	1	14500	16383	16384
+12313	Dir_Inj_Lin Mean HG #02	2	1	14500	16383	16384
+12314	Dir_Inj_Lin Mean LG #03	2	1	14000	15947	16384
+12315	Dir_Inj_Lin Mean HG #03	2	1	14000	15930	16384
+12316	Dir_Inj_Lin Mean LG #04	2	1	13500	14951	16384
+12317	Dir_Inj_Lin Mean HG #04	2	1	13500	14933	16384
+12318	Dir_Inj_Lin Mean LG #05	2	1	12500	13955	15000
+12319	Dir_Inj_Lin Mean HG #05	2	1	12500	13937	15000
+12320	Dir_Inj_Lin Mean LG #06	2	1	11500	12958	15000
+12321	Dir_Inj_Lin Mean HG #06	2	1	11500	12940	15000
+12322	Dir_Inj_Lin Mean LG #07	2	1	10500	11962	15000
+12323	Dir_Inj_Lin Mean HG #07	2	1	10500	11943	15000
+12324	Dir_Inj_Lin Mean LG #08	2	1	9000	10966	12500
+12325	Dir_Inj_Lin Mean HG #08	2	1	9000	10946	12500
+12326	Dir_Inj_Lin Mean LG #09	2	1	8500	9969	12500
+12327	Dir_Inj_Lin Mean HG #09	2	1	8500	9949	12500
+12328	Dir_Inj_Lin Mean LG #10	2	1	8000	8973	11000
+12329	Dir_Inj_Lin Mean HG #10	2	1	8000	8953	11000
+12330	Dir_Inj_Lin Mean LG #11	2	1	7000	7977	10000
+12331	Dir_Inj_Lin Mean HG #11	2	1	7000	7956	10000
+12332	Dir_Inj_Lin Mean LG #12	2	1	6000	6980	8000
+12333	Dir_Inj_Lin Mean HG #12	2	1	6000	6960	8000
+12334	Dir_Inj_Lin Mean LG #13	2	1	5000	5985	7000
+12335	Dir_Inj_Lin Mean HG #13	2	1	5000	5963	7000
+12336	Dir_Inj_Lin Mean LG #14	2	1	4500	4988	5500
+12337	Dir_Inj_Lin Mean HG #14	2	1	4500	4967	5500
+12338	Dir_Inj_Lin Mean LG #15	2	1	3500	3992	4500
+12339	Dir_Inj_Lin Mean HG #15	2	1	3500	3971	4500
+12340	Dir_Inj_Lin Mean LG #16	2	1	2500	2996	3500
+12341	Dir_Inj_Lin Mean HG #16	2	1	2500	2975	3500
+12342	Dir_Inj_Lin Mean LG #17	2	1	1500	2001	2500
+12343	Dir_Inj_Lin Mean HG #17	2	1	1500	1980	2500
+12344	Dir_Inj_Lin Mean LG #18	2	1	500	1005	1500
+12345	Dir_Inj_Lin Mean HG #18	2	1	500	984	1500
+12346	Dir_Inj_Lin Mean LG #19	2	1	4	9	20
+12347	Dir_Inj_Lin Mean HG #19	2	1	4	11	20
+13100	Pix_Inj_lo_VDDD_U [V]	1	1	disable	3,008	disable
+13101	Pix_Inj_lo_VDDA_U [V]	1	1	disable	3,010	disable
+13102	Pix_Inj_lo_VDD_RST_L_U [V]	1	1	disable	1,199	disable
+13103	Pix_Inj_lo_VDD_RST_H_U [V]	1	1	disable	2,999	disable
+13104	Pix_Inj_lo_VDD_RST_SEL_U [V]	1	1	disable	3,498	disable
+13105	Pix_Inj_lo_VDD_SEN_U [V]	1	1	disable	2,299	disable
+13106	Pix_Inj_lo_VDD_SF_U [V]	1	1	disable	3,008	disable
+13107	Pix_Inj_lo_VDD_TX_U [V]	1	1	disable	3,298	disable
+13108	Pix_Inj_lo_VINJ_U [V]	1	1	disable	1,499	disable
+13130	Pix_Inj_lo Mean LG	3	1	100	10275	12000
+13131	Pix_Inj_lo Mean HG	3	1	100	10260	12000
+13200	Pix_Inj_hi_VDDD_U [V]	1	1	disable	3,508	disable
+13201	Pix_Inj_hi_VDDA_U [V]	1	1	disable	3,509	disable
+13202	Pix_Inj_hi_VDD_RST_L_U [V]	1	1	disable	1,199	disable
+13203	Pix_Inj_hi_VDD_RST_H_U [V]	1	1	disable	2,999	disable
+13204	Pix_Inj_hi_VDD_RST_SEL_U [V]	1	1	disable	3,498	disable
+13205	Pix_Inj_hi_VDD_SEN_U [V]	1	1	disable	2,300	disable
+13206	Pix_Inj_hi_VDD_SF_U [V]	1	1	disable	3,008	disable
+13207	Pix_Inj_hi_VDD_TX_U [V]	1	1	disable	3,298	disable
+13208	Pix_Inj_hi_VINJ_U [V]	1	1	disable	1,500	disable
+13230	Pix_Inj_hi Mean LG	3	1	100	10271	12000
+13231	Pix_Inj_hi Mean HG	3	1	100	10250	12000
+13300	Pix_Inj_Lin_VDDD_U [V]	1	1	disable	3,308	disable
+13301	Pix_Inj_Lin_VDDA_U [V]	1	1	disable	3,309	disable
+13302	Pix_Inj_Lin_VDD_RST_L_U [V]	1	1	disable	0,499	disable
+13303	Pix_Inj_Lin_VDD_RST_H_U [V]	1	1	disable	2,999	disable
+13304	Pix_Inj_Lin_VDD_RST_SEL_U [V]	1	1	disable	3,498	disable
+13305	Pix_Inj_Lin_VDD_SEN_U [V]	1	1	disable	2,299	disable
+13306	Pix_Inj_Lin_VDD_SF_U [V]	1	1	disable	3,008	disable
+13307	Pix_Inj_Lin_VDD_TX_U [V]	1	1	disable	3,298	disable
+13310	Pix_Inj_Lin Mean LG #01	2	1	15000	16383	16384
+13311	Pix_Inj_Lin Mean HG #01	2	1	15000	16383	16384
+13312	Pix_Inj_Lin Mean LG #02	2	1	14500	15856	16384
+13313	Pix_Inj_Lin Mean HG #02	2	1	14500	15843	16384
+13314	Pix_Inj_Lin Mean LG #03	2	1	14000	14925	16384
+13315	Pix_Inj_Lin Mean HG #03	2	1	14000	14911	16384
+13316	Pix_Inj_Lin Mean LG #04	2	1	13500	13997	16384
+13317	Pix_Inj_Lin Mean HG #04	2	1	13500	13982	16384
+13318	Pix_Inj_Lin Mean LG #05	2	1	12500	13068	16000
+13319	Pix_Inj_Lin Mean HG #05	2	1	12500	13052	16000
+13320	Pix_Inj_Lin Mean LG #06	2	1	11500	12137	14000
+13321	Pix_Inj_Lin Mean HG #06	2	1	11500	12120	14000
+13322	Pix_Inj_Lin Mean LG #07	2	1	10200	11203	12200
+13323	Pix_Inj_Lin Mean HG #07	2	1	10200	11186	12200
+13324	Pix_Inj_Lin Mean LG #08	2	1	9200	10271	11200
+13325	Pix_Inj_Lin Mean HG #08	2	1	9200	10254	11200
+13326	Pix_Inj_Lin Mean LG #09	2	1	8300	9339	10300
+13327	Pix_Inj_Lin Mean HG #09	2	1	8300	9321	10300
+13328	Pix_Inj_Lin Mean LG #10	2	1	7400	8403	9400
+13329	Pix_Inj_Lin Mean HG #10	2	1	7400	8384	9400
+13330	Pix_Inj_Lin Mean LG #11	2	1	6500	7470	8500
+13331	Pix_Inj_Lin Mean HG #11	2	1	6500	7451	8500
+13332	Pix_Inj_Lin Mean LG #12	2	1	5500	6539	7500
+13333	Pix_Inj_Lin Mean HG #12	2	1	5500	6519	7500
+13334	Pix_Inj_Lin Mean LG #13	2	1	4500	5607	6500
+13335	Pix_Inj_Lin Mean HG #13	2	1	4500	5587	6500
+13336	Pix_Inj_Lin Mean LG #14	2	1	3500	4672	5500
+13337	Pix_Inj_Lin Mean HG #14	2	1	3500	4652	5500
+13338	Pix_Inj_Lin Mean LG #15	2	1	2700	3741	4700
+13339	Pix_Inj_Lin Mean HG #15	2	1	2700	3720	4700
+13340	Pix_Inj_Lin Mean LG #16	2	1	1800	2811	3800
+13341	Pix_Inj_Lin Mean HG #16	2	1	1800	2793	3800
+13342	Pix_Inj_Lin Mean LG #17	2	1	800	1880	2800
+13343	Pix_Inj_Lin Mean HG #17	2	1	800	1864	2800
+13344	Pix_Inj_Lin Mean LG #18	2	1	500	949	1500
+13345	Pix_Inj_Lin Mean HG #18	2	1	500	932	1500
+13346	Pix_Inj_Lin Mean LG #19	2	1	1	22	250
+13347	Pix_Inj_Lin Mean HG #19	2	1	1	5	250
+14100	ImgProj_dark_VDDD_U [V]	1	1	disable	3,310	disable
+14101	ImgProj_dark_VDDA_U [V]	1	1	disable	3,309	disable
+14102	ImgProj_dark_VDD_RST_L_U [V]	1	1	disable	1,199	disable
+14103	ImgProj_dark_VDD_RST_H_U [V]	1	1	disable	2,999	disable
+14104	ImgProj_dark_VDD_RST_SEL_U [V]	1	1	disable	3,498	disable
+14106	ImgProj_dark_VDD_SF_U [V]	1	1	disable	3,008	disable
+14107	ImgProj_dark_VDD_TX_U [V]	1	1	disable	3,298	disable
+14200	ImgProj_bright_VDDD_U [V]	1	1	disable	3,311	disable
+14201	ImgProj_bright_VDDA_U [V]	1	1	disable	3,309	disable
+14202	ImgProj_bright_VDD_RST_L_U [V]	1	1	disable	1,199	disable
+14203	ImgProj_bright_VDD_RST_H_U [V]	1	1	disable	2,999	disable
+14204	ImgProj_bright_VDD_RST_SEL_U [V]	1	1	disable	3,498	disable
+14206	ImgProj_bright_VDD_SF_U [V]	1	1	disable	3,008	disable
+14207	ImgProj_bright_VDD_TX_U [V]	1	1	disable	3,298	disable
+Total Time	826					
+Soft Bin	8					
+Pass	0					

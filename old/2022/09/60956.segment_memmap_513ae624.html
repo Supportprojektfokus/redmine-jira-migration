@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<h1>Ultrasat Camera Memory Map</h1>
+<p>This document specifies the register memory map of a single Ultrasat Camera segment.</p>
+<table border=1 class="table">
+<tr">
+  <td>VERSION</td>
+  <td>0.1.0</td>
+</tr>
+<tr>
+  <td>MEMMAP_HASH</td>
+  <td>b6e33976</td>
+</tr>
+<tr>
+  <td>COMMIT_HASH</td>
+  <td>513ae624</td>
+</tr>
+<tr>
+  <td>DATE</td>
+  <td>2022-09-26</td>
+</tr>
+</table>
+<h2>Column Descriptions</h2>
+<p><b>name</b>:    Name of the field.</p>
+<p><b>block</b>:    Register group.</p>
+<p><b>mode</b>:    Register mode.<br>
+	- r: Read-only.<br>
+	- r_w: Read/write.<br>
+	- w_pulse: Write-pulse. Write of a value that is asserted for one clock cycle.<br>
+	- irq: Interrupt request. High bits are acknowledged with a write of the high bit.</p>
+<p><b>subaddress</b>:    Register address to be combined with the segment address.</p>
+<p><b>width</b>:    Bit width of the field.</p>
+<p><b>base_index</b>:    The index within the register for the lowest-significant bit of this field.</p>
+<p><b>type</b>:    Numerical type to interpret the field bits as.<br>
+	- Unsigned: Unsigned integer.<br>
+	- Signed: Signed integer (two's compliment).<br>
+	- UnsignedFixedPoint: Unsigned fixed point format to represent fractional values.<br>
+	- SignedFixedPoint: Signed fixed point format to represent fractional values. Signed integer uses two's complement representation.<br>
+	- EnumType: Enum with values which should be outlined in the description.</p>
+<p><b>integer_width</b>:    Bit width for the integer component of the field.</p>
+<p><b>fraction_width</b>:    Bit width for the fractional component of the field (used for fixed point types)</p>
+<p><b>description</b>:    Description of the field.</p>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>name</th>
+      <th>block</th>
+      <th>mode</th>
+      <th>subaddress</th>
+      <th>width</th>
+      <th>base_index</th>
+      <th>type</th>
+      <th>integer_width</th>
+      <th>fraction_width</th>
+      <th>description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>memmap_hash</td>
+      <td>info</td>
+      <td>r</td>
+      <td>0x00000004</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>SHA1 hash of the memory map.</td>
+    </tr>
+    <tr>
+      <td>commit_hash</td>
+      <td>info</td>
+      <td>r</td>
+      <td>0x00000008</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Git commit SHA1 hash.</td>
+    </tr>
+    <tr>
+      <td>operation_mode</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006000</td>
+      <td>3</td>
+      <td>0</td>
+      <td>EnumType</td>
+      <td>3</td>
+      <td>0</td>
+      <td>Current operation mode of the segment.</td>
+    </tr>
+    <tr>
+      <td>counter_errors</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006004</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Counts soft-errors (do not impact camera operations).</td>
+    </tr>
+    <tr>
+      <td>counter_commands</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006008</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Counts commands received.</td>
+    </tr>
+    <tr>
+      <td>uptime</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000600c</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Camera uptime since last reboot (ms).</td>
+    </tr>
+    <tr>
+      <td>ms_until_integration_start_first_row</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006010</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Countdown (ms) until the next start of integration for the first row of the sensor.</td>
+    </tr>
+    <tr>
+      <td>ms_until_integration_start_last_row</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006014</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Countdown (ms) until the next start of integration for the last row of the sensor.</td>
+    </tr>
+    <tr>
+      <td>ms_until_integration_end_first_row</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006018</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Countdown (ms) until the next end of integration for the first row of the sensor.</td>
+    </tr>
+    <tr>
+      <td>ms_until_integration_end_last_row</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000601c</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Countdown (ms) until the next end of integration for the last row of the sensor.</td>
+    </tr>
+    <tr>
+      <td>integrating_first_row</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006020</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>High if the first sensor row is currently integrating.</td>
+    </tr>
+    <tr>
+      <td>integrating_last_row</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006020</td>
+      <td>1</td>
+      <td>1</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>High if the last sensor row is currently integrating.</td>
+    </tr>
+    <tr>
+      <td>integrating_all</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006020</td>
+      <td>1</td>
+      <td>2</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>High if all sensor rows are currently integrating.</td>
+    </tr>
+    <tr>
+      <td>readout_any</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006020</td>
+      <td>1</td>
+      <td>3</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>High if any sensor row is undergoing readout.</td>
+    </tr>
+    <tr>
+      <td>readout_row</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006020</td>
+      <td>13</td>
+      <td>4</td>
+      <td>Unsigned</td>
+      <td>13</td>
+      <td>0</td>
+      <td>Sensor row number that is undergoing readout.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_mode_low</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006024</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Mode of the SBB DAC.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_mode_high</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006024</td>
+      <td>1</td>
+      <td>1</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Mode of the SBB DAC.</td>
+    </tr>
+    <tr>
+      <td>sbb_temperature</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006028</td>
+      <td>12</td>
+      <td>0</td>
+      <td>SignedFixedPoint</td>
+      <td>9</td>
+      <td>3</td>
+      <td>Monitors the temperature on a selected location of the SBB.</td>
+    </tr>
+    <tr>
+      <td>sbb_vref</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000602c</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>SBB Vref.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_vdd_sel_rst</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006030</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Select and reset gain signal supply.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_vdd_rst_l</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006030</td>
+      <td>8</td>
+      <td>8</td>
+      <td>Unsigned</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Reset supply low.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_vdd_sen</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006030</td>
+      <td>8</td>
+      <td>16</td>
+      <td>Unsigned</td>
+      <td>8</td>
+      <td>0</td>
+      <td>SEN (lowhi gain) gate signal.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_vdd_tx</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006034</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Transfer gate signal.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_vinj</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006034</td>
+      <td>8</td>
+      <td>8</td>
+      <td>Unsigned</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Injection voltage.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_vdd_rst_h</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006034</td>
+      <td>8</td>
+      <td>16</td>
+      <td>Unsigned</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Reset supply high.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_vddd</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006038</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Digital supply.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_vddsf</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006038</td>
+      <td>8</td>
+      <td>8</td>
+      <td>Unsigned</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Pixel source follower supply.</td>
+    </tr>
+    <tr>
+      <td>sbb_dac_vdda</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006038</td>
+      <td>8</td>
+      <td>16</td>
+      <td>Unsigned</td>
+      <td>8</td>
+      <td>0</td>
+      <td>Analog supply.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_vdda</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000603c</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Analog supply.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_vdd_sel_rst</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000603c</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Select and reset gain signal supply.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_vddd</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006040</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Digital supply.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_vdd_tx</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006040</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Transfer gate signal.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_vddsf</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006044</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Pixel source follower supply.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_vdd_rst_h</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006044</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Reset supply high.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_vdd_rst_l</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006048</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Reset supply low.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_vdd_sen</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006048</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>SEN (lowhi gain) gate signal.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_vinj</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000604c</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Injection voltage.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_reserved0</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000604c</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Reserved.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_reserved1</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006050</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Reserved.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_tsense</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006050</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>SBB Temperature.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_atb_source_curr</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006054</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Analog Test Bus source current.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_atb_sink_curr</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006054</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Analog Test Bus sink current.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_low_curr_sense</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006058</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Low current sensor.</td>
+    </tr>
+    <tr>
+      <td>sbb_adc_high_curr_sense</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006058</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>High current sensor.</td>
+    </tr>
+    <tr>
+      <td>reb_fme_motor_limit</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000605c</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Limit flag for the REB FME motor.</td>
+    </tr>
+    <tr>
+      <td>reb_fme_motor_alarm</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000605c</td>
+      <td>1</td>
+      <td>1</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Failure alarm flag for the REB FME motor.</td>
+    </tr>
+    <tr>
+      <td>reb_voltage0</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006060</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>REB power tree.</td>
+    </tr>
+    <tr>
+      <td>reb_voltage1</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006060</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>REB power tree.</td>
+    </tr>
+    <tr>
+      <td>reb_voltage2</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006064</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>REB power tree.</td>
+    </tr>
+    <tr>
+      <td>reb_voltage3</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006064</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>REB power tree.</td>
+    </tr>
+    <tr>
+      <td>reb_current_+15v</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006068</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>REB +15V power rail.</td>
+    </tr>
+    <tr>
+      <td>reb_current_-15v</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006068</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>REB -15V power rail.</td>
+    </tr>
+    <tr>
+      <td>reb_temperature_fpga</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000606c</td>
+      <td>12</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>REB FPGA temperature.</td>
+    </tr>
+    <tr>
+      <td>reb_temperature_main_dc</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x0000606c</td>
+      <td>12</td>
+      <td>12</td>
+      <td>Unsigned</td>
+      <td>12</td>
+      <td>0</td>
+      <td>REB main DC temperature.</td>
+    </tr>
+    <tr>
+      <td>placeholder1</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006070</td>
+      <td>16</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>16</td>
+      <td>0</td>
+      <td>Placeholder telemetry field (unsigned integer).</td>
+    </tr>
+    <tr>
+      <td>placeholder2</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006074</td>
+      <td>16</td>
+      <td>0</td>
+      <td>Signed</td>
+      <td>16</td>
+      <td>0</td>
+      <td>Placeholder telemetry field (signed integer).</td>
+    </tr>
+    <tr>
+      <td>placeholder3</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>0x00006078</td>
+      <td>16</td>
+      <td>0</td>
+      <td>SignedFixedPoint</td>
+      <td>8</td>
+      <td>8</td>
+      <td>Placeholder telemetry field (signed fixed).</td>
+    </tr>
+    <tr>
+      <td>err_placeholder0</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>0x0000607c</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder1</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>0x0000607c</td>
+      <td>1</td>
+      <td>1</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder2</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>0x0000607c</td>
+      <td>1</td>
+      <td>2</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder3</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>0x0000607c</td>
+      <td>1</td>
+      <td>3</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder32</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>0x00006080</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder33</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>0x00006080</td>
+      <td>1</td>
+      <td>1</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder34</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>0x00006080</td>
+      <td>1</td>
+      <td>2</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder35</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>0x00006080</td>
+      <td>1</td>
+      <td>3</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>go_to_mode</td>
+      <td>control</td>
+      <td>wpulse</td>
+      <td>0x00008000</td>
+      <td>3</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>3</td>
+      <td>0</td>
+      <td>Instruct the segment to transition operation mode. Safe: 0b001, Setup: 0b010, Imaging: 0b011, Interrupt Imaging: 0b100</td>
+    </tr>
+    <tr>
+      <td>next_image_abstime</td>
+      <td>configure</td>
+      <td>r_w</td>
+      <td>0x0000a000</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Sync timestamp to attach to the image metadata.</td>
+    </tr>
+    <tr>
+      <td>next_image_integration_time</td>
+      <td>configure</td>
+      <td>r_w</td>
+      <td>0x0000a004</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Set the integration time for the next image.</td>
+    </tr>
+  </tbody>
+</table>

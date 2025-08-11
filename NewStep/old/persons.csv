@@ -1,0 +1,14 @@
+Firstname;Name;Username;Email;Assigned Tickets;Reporter;Comment Author
+Arooj;Asif;asif;;1;yes;yes
+Caroline;Brademann;brademac;;5;yes;yes
+Daniel;Maurer;dmaurer;daniel.maurer@desy.de;3;yes;no
+Francesco;Zappon;fzappon;francesco.zappon@desy.de;0;no;yes
+Gabriel;Olivera;golivera;gabriel.olivera@desy.de;0;no;yes
+Gianluca;Giavitto;giavitto;;2;no;no
+Jason John;Watson;watsonjj;;2;yes;yes
+Juan Maria;Haces Crespo;hacescre;juan.haces@desy.de;1;no;yes
+Louise;Dittmar;ldittmar;louise.dittmar@desy.de;2;yes;yes
+Marko;Kossatz;kossatz;;1;no;no
+Merlin;Barschke;barschke;merlin.barschke@desy.de;3;yes;yes
+Patrick;Reutter;reutter;patrick.reutter@desy.de;0;yes;yes
+Thure Niklas;Wallon;wallon;thure.wallon@desy.de;0;yes;no

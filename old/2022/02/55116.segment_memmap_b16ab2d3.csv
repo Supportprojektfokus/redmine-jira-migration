@@ -1,0 +1,46 @@
+# VERSION=0.1.0
+# MEMMAP_HASH=44959a5b
+# COMMIT_HASH=b16ab2d3
+# DATE=2022-02-10
+
+
+# COLUMN DESCRIPTIONS
+# name:	Name of the field.
+# block:	Register group.
+# mode:	Register mode.
+#	- r: Read-only.
+#	- r_w: Read/write.
+#	- w_pulse: Write-pulse. Write of a value that is asserted for one clock cycle.
+#	- irq: Interrupt request. High bits are acknowledged with a write of the high bit.
+# subaddress:	Register address to be combined with the segment address.
+# width:	Bit width of the field.
+# base_index:	The index within the register for the lowest-significant bit of this field.
+# type:	Numerical type to interpret the field bits as.
+#	- Unsigned: Unsigned integer.
+#	- Signed: Signed integer (two's compliment).
+#	- UnsignedFixedPoint: Unsigned fixed point format to represent fractional values.
+#	- SignedFixedPoint: Signed fixed point format to represent fractional values. Signed integer uses two's complement representation.
+#	- EnumType: Enum with values which should be outlined in the description.
+# integer_width:	Bit width for the integer component of the field.
+# fraction_width:	Bit width for the fractional component of the field (used for fixed point types)
+# description:	Description of the field.
+
+
+name,block,mode,subaddress,width,base_index,type,integer_width,fraction_width,description
+memmap_hash,info,r,4,32,0,Unsigned,32,0,SHA1 hash of the memory map.
+commit_hash,info,r,8,32,0,Unsigned,32,0,Git commit SHA1 hash.
+operation_mode,telemetry,r,24576,3,0,EnumType,3,0,Current operation mode of the segment.
+placeholder1,telemetry,r,24580,16,0,Unsigned,16,0,Placeholder telemetry field (unsigned integer).
+placeholder2,telemetry,r,24584,16,0,Signed,16,0,Placeholder telemetry field (signed integer).
+placeholder3,telemetry,r,24588,16,0,SignedFixedPoint,8,8,Placeholder telemetry field (signed fixed).
+err_placeholder0,telemetry,irq,24592,1,0,Unsigned,1,0,Placeholder error.
+err_placeholder1,telemetry,irq,24592,1,1,Unsigned,1,0,Placeholder error.
+err_placeholder2,telemetry,irq,24592,1,2,Unsigned,1,0,Placeholder error.
+err_placeholder3,telemetry,irq,24592,1,3,Unsigned,1,0,Placeholder error.
+err_placeholder32,telemetry,irq,24596,1,0,Unsigned,1,0,Placeholder error.
+err_placeholder33,telemetry,irq,24596,1,1,Unsigned,1,0,Placeholder error.
+err_placeholder34,telemetry,irq,24596,1,2,Unsigned,1,0,Placeholder error.
+err_placeholder35,telemetry,irq,24596,1,3,Unsigned,1,0,Placeholder error.
+go_to_mode,control,wpulse,32768,3,0,Unsigned,3,0,"Instruct the segment to transition operation mode. Safe: 0b001, Setup: 0b010, Imaging: 0b011, Interrupt Imaging: 0b100"
+next_image_abstime,configure,r_w,40960,32,0,Unsigned,32,0,Sync timestamp to attach to the image metadata.
+next_image_integration_time,configure,r_w,40964,32,0,Unsigned,32,0,Set the integration time for the next image.

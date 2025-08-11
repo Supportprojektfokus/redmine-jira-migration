@@ -1,0 +1,44 @@
+DB ID;DB Firstname;DB Lastname;DB Login;XML Firstname;XML Lastname;XML Username
+1;jan-philipp;bolle;admin;;;
+2;;anonymous users;;caroline;brademann;
+3;;non member users;;caroline;brademann;
+4;;anonymous;;caroline;brademann;
+5;jan-philipp;bolle;pbolle;;;
+6;merlin;barschke;barschke;merlin;barschke;
+7;wiebke;schubotz;schubotz;;;
+8;;mechanics;;caroline;brademann;
+9;;electronics;;caroline;brademann;
+10;david;berge;dberge;;;
+11;daniel;maurer;dmaurer;;;dmaurer
+12;francesco;zappon;fzappon;;;fzappon
+13;gabriel;olivera;golivera;;;
+14;andrea;porelli;porelli;;;
+15;jason;watson;watsonjj;;;
+16;arooj;asif;asifar;arooj;asif;
+17;shashank;kumar;shkumar;;;
+18;juan maria;haces crespo;hacescre;;;
+19;;sensor testing;;caroline;brademann;
+20;;quality assurance;;caroline;brademann;
+21;;software and firmware;;caroline;brademann;
+22;;thermal;;caroline;brademann;
+23;caroline;brademann;brademac;;;brademac
+24;;management;;caroline;brademann;
+25;thure niklas;wallon;wallon;thure niklas;wallon;
+26;patrick;reutter;reutterp;patrick;reutter;
+27;sebastian;philipp;sphilipp;;;
+28;tuvia;liran;lirant;;;
+29;gianluca;giavitto;giavitto;gianluca;giavitto;
+30;vlad dumitru;berlea;berleavl;;;
+31;nicola;de simone;desimone;;;
+32;julian;schliwinski;schliwij;;;
+33;daniel;kuesters;kuesters;;;
+34;ilia;ermakov;iermakov;;;
+35;marek;kowalski;mkowalsk;;;
+37;shay;tau;shaytau;;;
+38;marek;penno;marekp;;;
+39;yossi;shvartzvald;shvartzvald;;;
+40;ultrasat;admin;ultrasat;;;
+41;benjamin;bastian-querner;bastian;;;
+42;arie;zilbershtein;zilber;;;
+43;;integration;;caroline;brademann;
+45;heribert;gasparoli;hga;;;

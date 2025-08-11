@@ -1,0 +1,4 @@
+id;sequence;name;style;description;iconurl;avatar;scheme;fieldscreenscheme;issuetype
+1;1;Bug;;A problem which impairs or prevents the functions of the product.;/images/icons/issuetypes/bug.png;11103;;;
+2;2;New Feature;;A new feature of the product, which has yet to be developed.;/images/icons/issuetypes/newfeature.png;11111;;;
+1;;Default Issue Type Screen Scheme;;The default issue type screen scheme;;;;;

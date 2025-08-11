@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<h1>Ultrasat Camera Memory Map</h1>
+<p>This document specifies the register memory map of a single Ultrasat Camera segment.</p>
+<table border=1 class="table">
+<tr">
+  <td>VERSION</td>
+  <td>0.1.0</td>
+</tr>
+<tr>
+  <td>MEMMAP_HASH</td>
+  <td>44959a5b</td>
+</tr>
+<tr>
+  <td>COMMIT_HASH</td>
+  <td>b16ab2d3</td>
+</tr>
+<tr>
+  <td>DATE</td>
+  <td>2022-02-10</td>
+</tr>
+</table>
+<h2>Column Descriptions</h2>
+<p><b>name</b>:    Name of the field.</p>
+<p><b>block</b>:    Register group.</p>
+<p><b>mode</b>:    Register mode.<br>
+	- r: Read-only.<br>
+	- r_w: Read/write.<br>
+	- w_pulse: Write-pulse. Write of a value that is asserted for one clock cycle.<br>
+	- irq: Interrupt request. High bits are acknowledged with a write of the high bit.</p>
+<p><b>subaddress</b>:    Register address to be combined with the segment address.</p>
+<p><b>width</b>:    Bit width of the field.</p>
+<p><b>base_index</b>:    The index within the register for the lowest-significant bit of this field.</p>
+<p><b>type</b>:    Numerical type to interpret the field bits as.<br>
+	- Unsigned: Unsigned integer.<br>
+	- Signed: Signed integer (two's compliment).<br>
+	- UnsignedFixedPoint: Unsigned fixed point format to represent fractional values.<br>
+	- SignedFixedPoint: Signed fixed point format to represent fractional values. Signed integer uses two's complement representation.<br>
+	- EnumType: Enum with values which should be outlined in the description.</p>
+<p><b>integer_width</b>:    Bit width for the integer component of the field.</p>
+<p><b>fraction_width</b>:    Bit width for the fractional component of the field (used for fixed point types)</p>
+<p><b>description</b>:    Description of the field.</p>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>name</th>
+      <th>block</th>
+      <th>mode</th>
+      <th>subaddress</th>
+      <th>width</th>
+      <th>base_index</th>
+      <th>type</th>
+      <th>integer_width</th>
+      <th>fraction_width</th>
+      <th>description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>memmap_hash</td>
+      <td>info</td>
+      <td>r</td>
+      <td>4</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>SHA1 hash of the memory map.</td>
+    </tr>
+    <tr>
+      <td>commit_hash</td>
+      <td>info</td>
+      <td>r</td>
+      <td>8</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Git commit SHA1 hash.</td>
+    </tr>
+    <tr>
+      <td>operation_mode</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>24576</td>
+      <td>3</td>
+      <td>0</td>
+      <td>EnumType</td>
+      <td>3</td>
+      <td>0</td>
+      <td>Current operation mode of the segment.</td>
+    </tr>
+    <tr>
+      <td>placeholder1</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>24580</td>
+      <td>16</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>16</td>
+      <td>0</td>
+      <td>Placeholder telemetry field (unsigned integer).</td>
+    </tr>
+    <tr>
+      <td>placeholder2</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>24584</td>
+      <td>16</td>
+      <td>0</td>
+      <td>Signed</td>
+      <td>16</td>
+      <td>0</td>
+      <td>Placeholder telemetry field (signed integer).</td>
+    </tr>
+    <tr>
+      <td>placeholder3</td>
+      <td>telemetry</td>
+      <td>r</td>
+      <td>24588</td>
+      <td>16</td>
+      <td>0</td>
+      <td>SignedFixedPoint</td>
+      <td>8</td>
+      <td>8</td>
+      <td>Placeholder telemetry field (signed fixed).</td>
+    </tr>
+    <tr>
+      <td>err_placeholder0</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>24592</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder1</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>24592</td>
+      <td>1</td>
+      <td>1</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder2</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>24592</td>
+      <td>1</td>
+      <td>2</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder3</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>24592</td>
+      <td>1</td>
+      <td>3</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder32</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>24596</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder33</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>24596</td>
+      <td>1</td>
+      <td>1</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder34</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>24596</td>
+      <td>1</td>
+      <td>2</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>err_placeholder35</td>
+      <td>telemetry</td>
+      <td>irq</td>
+      <td>24596</td>
+      <td>1</td>
+      <td>3</td>
+      <td>Unsigned</td>
+      <td>1</td>
+      <td>0</td>
+      <td>Placeholder error.</td>
+    </tr>
+    <tr>
+      <td>go_to_mode</td>
+      <td>control</td>
+      <td>wpulse</td>
+      <td>32768</td>
+      <td>3</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>3</td>
+      <td>0</td>
+      <td>Instruct the segment to transition operation mode. Safe: 0b001, Setup: 0b010, Imaging: 0b011, Interrupt Imaging: 0b100</td>
+    </tr>
+    <tr>
+      <td>next_image_abstime</td>
+      <td>configure</td>
+      <td>r_w</td>
+      <td>40960</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Sync timestamp to attach to the image metadata.</td>
+    </tr>
+    <tr>
+      <td>next_image_integration_time</td>
+      <td>configure</td>
+      <td>r_w</td>
+      <td>40964</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Unsigned</td>
+      <td>32</td>
+      <td>0</td>
+      <td>Set the integration time for the next image.</td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,45 @@
+[2025-03-07 21:40:57] Starte Import von XML-Datei: D:/ULTRASAT.xml
+[2025-03-07 21:40:57] Gesamtanzahl gelesener Components: 15
+[2025-03-07 21:40:57] Gelesene Components:
+[2025-03-07 21:40:57]   - 1000 Management
+[2025-03-07 21:40:57]   - 1100 Documentation
+[2025-03-07 21:40:57]   - 1200 Project management
+[2025-03-07 21:40:57]   - 1300 Quality assurance
+[2025-03-07 21:40:57]   - 1400 Public outreach
+[2025-03-07 21:40:57]   - 2100 Systems engineering
+[2025-03-07 21:40:57]   - 2200 Structure and thermal design
+[2025-03-07 21:40:57]   - 2300 Electronics design
+[2025-03-07 21:40:57]   - 2400 Firmware
+[2025-03-07 21:40:57]   - 2500 Sensor
+[2025-03-07 21:40:57]   - 3000 Integration and Testing
+[2025-03-07 21:40:57]   - 3100 Test facilities
+[2025-03-07 21:40:57]   - 3200 Ground support equipment
+[2025-03-07 21:40:57]   - 3300 Assembly and integration
+[2025-03-07 21:40:57]   - 3400 Verification
+[2025-03-07 21:40:57] 
+Statistik:
+[2025-03-07 21:40:57] Gesamtanzahl gelesener Components: 15
+[2025-03-07 21:40:57] Anzahl neu eingefügter Components: 7
+[2025-03-07 21:40:57] Anzahl übersprungener Components: 8
+[2025-03-07 21:40:57] 
+Neu eingefügte Components:
+[2025-03-07 21:40:57]   + 1000 Management
+[2025-03-07 21:40:57]   + 1100 Documentation
+[2025-03-07 21:40:57]   + 1400 Public outreach
+[2025-03-07 21:40:57]   + 2200 Structure and thermal design
+[2025-03-07 21:40:57]   + 2300 Electronics design
+[2025-03-07 21:40:57]   + 3000 Integration and Testing
+[2025-03-07 21:40:57]   + 3100 Test facilities
+[2025-03-07 21:40:57] 
+Übersprungene Components:
+[2025-03-07 21:40:57]   = 1200 Project management
+[2025-03-07 21:40:57]   = 1300 Quality assurance
+[2025-03-07 21:40:58]   = 2100 Systems engineering
+[2025-03-07 21:40:58]   = 2400 Firmware
+[2025-03-07 21:40:58]   = 2500 Sensor
+[2025-03-07 21:40:58]   = 3200 Ground support equipment
+[2025-03-07 21:40:58]   = 3300 Assembly and integration
+[2025-03-07 21:40:58]   = 3400 Verification
+[2025-03-07 21:40:58] 
+Import erfolgreich abgeschlossen
+[2025-03-07 21:40:58] Datenbankverbindung geschlossen

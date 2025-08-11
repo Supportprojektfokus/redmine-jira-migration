@@ -1,0 +1,1689 @@
+<?xml version="1.0" ?>
+<project>
+    <issues>
+        <issue>
+            <key>ULTRASAT-2230</key>
+            <summary>Incoming inspection - Aluminium plate Batch B2109094</summary>
+            <status>Aufgaben</status>
+            <created>2024-11-11T21:00:44.000+0100</created>
+            <updated>2024-11-11T21:29:31.000+0100</updated>
+            <description>h1. Incoming Inspection of the delivered raw material
+
+3 x C clamp jig#6
+h1. Preparation
+ * *Part name:* Aluminium plate
+ * *Manufacturer/supplier:* IBL
+ * *Further requirement to be checked:* Visual Inspection, traceability check, and relevant dimensions.
+ * *Measurement setup and tools:* steel ruler
+
+h1. Visual inspection
+ * 
+ ** *Attendees:* [~brademac]
+ ** *Date of inspection:* 2024-09-05
+ ** *Location of inspection:* Hall
+ ** *Content complete:* (/)
+ ** *Content visually undamaged:* (/)
+ ** *Photos of the package and content taken*: (/)
+ ** *Batch information (wafer lot, batch number, date code):* (/)
+ ** *Documentation included:* (/)
+ ** *CoC (Certificate of Conformance):* (?)
+ *** *Applies for all items delivered*: (?)
+ *** *Specification of parts complete*: (?)
+ ** *Material certificate 3.1*: (/)
+ ** *All materials included*: (/)
+ ** *All materials correct:* (/)
+ ** *Does documentation agree with the order information above?:* (/)
+ ** *Batch number fits order*: (/)
+ ** *Fotos of the parts taken*: (/)
+ ** *Mass:* (?)
+ ** *Surface treatment correct:* (/)
+ ** *Surfaces clean:* (/)
+ ** *Free of scratches: (/)*
+ ** *All expected documentation filled: (/)*
+
+h1. Dimensions
+ * *Relevant dimensions checked:* (/)
+
+h1. Storage
+ * *Part storage location*: workshop
+ * *Part Status*: (?)
+
+h1. Completion
+ * *Photos uploaded to the cloud:* [Storybook|https://syncandshare.desy.de/index.php/apps/files/files/671467873?dir=/ULTRASAT-storybook/Tickets/Jira/2000-2499/ULTRASAT-2230_Incoming_inspection_Aluminium_plate_batch_B2109094]
+ * *All documents that came with delivery shall be scanned and uploaded to the cloud:* 
+ ** [3.1 Certificate|https://syncandshare.desy.de/index.php/apps/files/files/667159445?dir=/ULTRASAT/2000_Camera/2200_Structure_and_thermal_design/Procurement/Orders/2024/240711_Alu_Jig6_RE_DA&amp;openfile=true]
+ ** [Procurement|https://syncandshare.desy.de/index.php/apps/files/files/663429963?dir=/ULTRASAT/2000_Camera/2200_Structure_and_thermal_design/Procurement/Orders/2024/240711_Alu_Jig6_RE_DA&amp;openfile=true]
+
+h1. Measurement</description>
+            <priority>Unwesentlich</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Caroline Brademann</assignee>
+            <reporter>Caroline Brademann</reporter>
+            <labels>Incoming_inspection, Raw_material</labels>
+            <components>1300 Quality assurance</components>
+            <issueLinks>
+                <link>
+                    <type>Cloners</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-1928</issueKey>
+                    <summary>TEMPLATE - Incoming inspection - *material* plate Batch *batch number*</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2229</key>
+            <summary>Length of the RE to bezel cable (REC)</summary>
+            <status>Fertig</status>
+            <created>2024-10-12T00:41:44.000+0200</created>
+            <updated>2024-12-01T15:16:27.000+0100</updated>
+            <description>*From:* Uriel Goldvais MTH &lt;ugoldvais2@iai.co.il&gt;
+*Subject:* *Updated length of DA-to-RE cable*
+*Date:* 22. May 2024 at 13:58:45 CEST
+*To:* Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Cc:* Nachum Friedman MTH &lt;nfriedman@iai.co.il&gt;, RON NADLER &lt;RNADLER@iai.co.il&gt;, Gilad Mishaly MTH &lt;gmishaly@iai.co.il&gt;, Francesco Zappon &lt;francesco.zappon@desy.de&gt;
+ 
+Hi Merlin,
+After we got all the required information from you regarding the cable that goes from the connector panel to the RE, our teams worked on the routing, and we have an updated value for the length.
+Right now the length of the cable is 2.75m, but this is not final, so we would like to define the length as up to 3m.
+The routing was more complicated that what we thought at the beginning, mainly due to the thickness of the cable.
+Uriel</description>
+            <priority>Unwesentlich</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <duedate>2024-11-29</duedate>
+            <assignee>Merlin Barschke</assignee>
+            <reporter>Merlin Barschke</reporter>
+            <labels>REC</labels>
+            <components>2100 Systems engineering</components>
+            <comments>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-10-12T00:48:11.193+0200</created>
+                    <body>*From:* Uriel Goldvais MTH &lt;ugoldvais2@iai.co.il&gt;
+*Subject:* *Length of DA to RE cable*
+*Date:* 24. July 2024 at 13:22:13 CEST
+*To:* Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Cc:* Gilad Mishaly MTH &lt;gmishaly@iai.co.il&gt;, RON NADLER &lt;RNADLER@iai.co.il&gt;
+ 
+Hi Merlin how are you?
+Do you have any update on the approval of the not to exceed length of the cable? (we mentioned that it would be up to 3 meters)
+Thank you
+Uriel</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-10-12T00:49:41.194+0200</created>
+                    <body>*From:* Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Subject:* *Re: Length of DA to RE cable*
+*Date:* 12. October 2024 at 00:49:00 CEST
+*To:* Uriel Goldvais &lt;ugoldvais2@iai.co.il&gt;
+*Cc:* Gilad Mishaly &lt;gmishaly@iai.co.il&gt;, Ron Nadler &lt;RNADLER@iai.co.il&gt;, Francesco Zappon &lt;francesco.zappon@desy.de&gt;, "Ermakov, Ilia" &lt;ilia.ermakov@desy.de&gt;, Timo Karg &lt;timo.karg@desy.de&gt;
+ 
+Hi Uriel, 
+To our best knowledge, there wont be any impact if we extend the length of the cable from the 2.5 m we agreed upon already to 3.0 m. However, as of now, we have no data or simulation to support that claim. We are in contact with Omnetics to have them run the relevant simulations, but it will be several month before we can expect this to actually happen. 
+ 
+My understanding is that there is no realistic path in any way to reduce the cable length to the 2.5 m we already agreed to, correct?
+ 
+Best,
+Merlin</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-10-13T21:47:01.676+0200</created>
+                    <body>*From:* Uriel Goldvais MTH &lt;ugoldvais2@iai.co.il&gt;
+*Subject:* *RE: Length of DA to RE cable*
+*Date:* 13. October 2024 at 08:40:40 CEST
+*To:* Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Cc:* Gilad Mishaly MTH &lt;gmishaly@iai.co.il&gt;, RON NADLER &lt;RNADLER@iai.co.il&gt;, Francesco Zappon &lt;francesco.zappon@desy.de&gt;, "Ermakov, Ilia" &lt;ilia.ermakov@desy.de&gt;, Timo Karg &lt;timo.karg@desy.de&gt;, RON NADLER &lt;RNADLER@iai.co.il&gt;
+ 
+Hi Merlin,
+You are correct. The cable length will be close to 3m (from bellow, meaning up to 3m), but it won't be 2.5m
+Thanks
+Uriel</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-12-01T15:16:23.545+0100</created>
+                    <body>Closing this as we accepted the cable to me 3.0 m, without proving this by simulations or the like (as this is very labour intensive).</body>
+                </comment>
+            </comments>
+            <issueLinks>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-665</issueKey>
+                    <summary>Length of the RE to bezel cable</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2228</key>
+            <summary>Incoming inspection - Auminium plate Batch 70341640</summary>
+            <status>Rejected</status>
+            <created>2024-10-08T15:37:07.000+0200</created>
+            <updated>2024-11-08T13:38:52.000+0100</updated>
+            <description>h1. Incoming Inspection of the delivered raw material
+
+El connector panel Jig 6
+h1. Preparation
+ * *Part name:* Aluminium plate
+ * *Manufacturer/supplier:* IBL
+ * *Further requirement to be checked:* Visual Inspection, traceability check, and relevant dimensions.
+ * *Measurement setup and tools:* steel ruler
+
+h1. Visual inspection
+ * *Attendees:* [~brademac]
+ * *Date of inspection:* 2024-09-05
+
+ * *Location of inspection:* Hall
+ * *Content complete:* (/)
+ * *Content visually undamaged:* (/)
+ * *Photos of the package and content taken*: (/)
+ * *Batch information (wafer lot, batch number, date code):* (/)
+ * *Documentation included:* (/)
+ * *CoC (Certificate of Conformance):* (?)
+ ** *Applies for all items delivered*: (?)
+ ** *Specification of parts complete*: (?)
+
+ * *Material certificate 3.1*: (/)
+ * *All materials included*: (/)
+ * *All materials correct:* (/)
+
+ * *Does documentation agree with the order information above?:* (/)
+ * *Batch number fits order*: (/)
+ * *Fotos of the parts taken*: (/)
+ * *Mass:* (?)
+ * *Surface treatment correct:* (/)
+ * *Surfaces clean:* (/)
+ * *Free of scratches: (/)*
+ * *All expected documentation filled: (/)*
+
+h1. Dimensions
+ * *Relevant dimensions checked:* (/)
+
+h1. Storage
+ * *Part storage location*: workshop
+ * *Part Status*: (?)
+
+h1. Completion
+ * *Photos uploaded to the cloud:* (?)
+ * *All documents that came with delivery shall be scanned and uploaded to the cloud:* (?)
+
+h1. Measurement</description>
+            <priority>Unwesentlich</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Caroline Brademann</assignee>
+            <reporter>Caroline Brademann</reporter>
+            <labels>Incoming_inspection, Raw_material</labels>
+            <components>1300 Quality assurance</components>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2227</key>
+            <summary>Incoming inspection - Aluminium plate Batch 70341640</summary>
+            <status>Aufgaben</status>
+            <created>2024-10-08T14:53:53.000+0200</created>
+            <updated>2024-10-08T15:49:47.000+0200</updated>
+            <description>h1. Incoming Inspection of the delivered raw material
+
+3x Heat pipe mount Jig 6 (one of these parts will be used for Heat pipe straylight cover)
+
+3 x El connector panel 
+
+3x Flex cable support clamp 
+h1. Preparation
+ * *Part name:* Aluminium plate
+ * *Manufacturer/supplier:* IBL
+ * *Further requirement to be checked:* Visual Inspection, traceability check, and relevant dimensions.
+ * *Measurement setup and tools:* steel ruler
+
+h1. Visual inspection
+ * *Attendees:* [~brademac]
+ * *Date of inspection:* 2024-09-05
+
+ * *Location of inspection:* Hall
+ * *Content complete:* (/)
+ * *Content visually undamaged:* (/)
+ * *Photos of the package and content taken*: (/)
+ * *Batch information (wafer lot, batch number, date code):* (/)
+ * *Documentation included:* (/)
+ * *CoC (Certificate of Conformance):* (?)
+ ** *Applies for all items delivered*: (?)
+ ** *Specification of parts complete*: (?)
+
+ * *Material certificate 3.1*: (/)
+ * *All materials included*: (/)
+ * *All materials correct:* (/)
+
+ * *Does documentation agree with the order information above?:* (/)
+ * *Batch number fits order*: (/)
+ * *Fotos of the parts taken*: (/)
+ * *Mass:* (?)
+ * *Surface treatment correct:* (/)
+ * *Surfaces clean:* (/)
+ * *Free of scratches: (/)*
+ * *All expected documentation filled: (/)*
+
+h1. Dimensions
+ * *Relevant dimensions checked:* (/)
+
+h1. Storage
+ * *Part storage location*: Workshop
+ * *Part Status*: (?)
+
+h1. Completion
+ * *Photos uploaded to the cloud:* [Storybook|https://syncandshare.desy.de/index.php/apps/files/files/667177152?dir=/ULTRASAT-storybook/Tickets/Jira/2000-2499/ULTRASAT-2227_Incoming_inspection_Aluminium_plate_Batch_70341640]
+ * *All documents that came with delivery shall be scanned and uploaded to the cloud:* 
+ ** [Certificates|https://syncandshare.desy.de/index.php/apps/files/files/667159441?dir=/ULTRASAT/2000_Camera/2200_Structure_and_thermal_design/Procurement/Orders/2024/240711_Alu_Jig6_RE_DA&amp;openfile=true]
+ ** [Procurement|https://syncandshare.desy.de/index.php/apps/files/files/663429963?dir=/ULTRASAT/2000_Camera/2200_Structure_and_thermal_design/Procurement/Orders/2024/240711_Alu_Jig6_RE_DA&amp;openfile=true]
+
+h1. Measurement
+
+3x 50 mm x 60 mm x 105 mm 
+
+3x 50 mm x 155 mm x 165 mm 
+
+3x 50 mm x 40 mm x 50 mm </description>
+            <priority>Unwesentlich</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Caroline Brademann</assignee>
+            <reporter>Caroline Brademann</reporter>
+            <labels>Incoming_inspection, Raw_material</labels>
+            <components>1300 Quality assurance</components>
+            <issueLinks>
+                <link>
+                    <type>Cloners</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-1928</issueKey>
+                    <summary>TEMPLATE - Incoming inspection - *material* plate Batch *batch number*</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2226</key>
+            <summary>Frame dummy for shimming tests</summary>
+            <status>Aufgaben</status>
+            <created>2024-09-03T09:31:44.000+0200</created>
+            <updated>2024-09-03T16:03:05.000+0200</updated>
+            <description>This ticket shall help the design and production of the Frame dummy for shimming tests</description>
+            <priority>Schwer</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Caroline Brademann</assignee>
+            <reporter>Thure Niklas Wallon</reporter>
+            <labels>D10000001037807/A002, Shimming_mosaic_frame</labels>
+            <components>2200 Structure and thermal design, 3300 Assembly and integration</components>
+            <comments>
+                <comment>
+                    <author>Louise Dittmar</author>
+                    <created>2024-09-03T15:58:08.797+0200</created>
+                    <body>I reply here to Caro, so we have some traceability. I had a quick look at the drawing, where Caro added tolerances similar to the frame. I put a bit more detail here, as [~wallon] also wants to learn about drawings :)
+
+Generally I wouldnt put more effort in the drawing, the bigger issue is material availability in any case. The tolerances are best effort in any case.
+ * Ebenheit/Parallelität is fine. I would add a 0.05 parallelity also to the backside of the mosaic interface, just to make sure, that the bosses properly touch there.
+ * maybe add roughness on the faces parallel to reference A, so they dont EDM any of it
+ * its not clear from the drawing if the very strict tolerances are on the M3 holes or on the mosaic interface hole (obviously only the latter)
+ * I would put the tolerances on hole locations as a location tolerance, not as a +- tolerance on the locations. The +- tolerance does technically not include perpendicularity of the holes. That also solves the point before. In that case a diameter sign is missing before the tolerance (careful +-0.005 = d0.01 tolerance). then hole locations have to go in a rectangle as they are theoretical dimensions.
+ * References B/C as you said can go on the sides of the part. That way its positioned in the machine and for our application it doesnt matter, because we only care about relative distances between the holes.
+ * we need to be really careful about tracking the orientation of the part, until the coordinate system is permanently marked
+ * I think [~brademac] should check with Monique, that the holes are planned to be reamed after EDM.</body>
+                </comment>
+                <comment>
+                    <author>Louise Dittmar</author>
+                    <created>2024-09-03T16:03:05.924+0200</created>
+                    <body>For material:
+ * titanium would be more representative than stainless steel
+ * as far as we could gather, both stainless steel and titanium need heat treatment. Its unclear if they also need premachining.
+ * if stainless steel + heat treatment can be procured significantly faster, that may be an option
+ * the titanium we have on site is too small. We would need to order new titanium or we make the part smaller and clamp it ([https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=191)] instead of having the interface. There is some risk of the part bending, but we dont need much clamping force, so that should be manageable.</body>
+                </comment>
+            </comments>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2225</key>
+            <summary>Slides for REB_MCU CCB Meeting</summary>
+            <status>Fertig</status>
+            <created>2024-08-30T10:29:41.000+0200</created>
+            <updated>2024-09-30T10:22:01.000+0200</updated>
+            <description>Preparation of slides for the the Configuration Control Board (CCB) Meeting for the approval of REB MCU on 4th September, 2024. </description>
+            <priority>Schwer</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <duedate>2024-09-02</duedate>
+            <assignee>Merlin Barschke</assignee>
+            <reporter>Arooj Asif</reporter>
+            <labels>UC-2100-PT029_CCB_Meeting_for_REB_MCU</labels>
+            <components>2100 Systems engineering</components>
+            <comments>
+                <comment>
+                    <author>Arooj Asif</author>
+                    <created>2024-08-30T10:39:03.827+0200</created>
+                    <body>The first draft of slides (version 1) is available for review [here|https://syncandshare.desy.de/index.php/apps/files/files/662394427?dir=/ULTRASAT/2000_Camera/2100_Systems_engineering/Presentations/UC-2100-PT029_CCB_Meeting_for_REB_MCU] 
+
+ </body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-09-30T10:21:53.696+0200</created>
+                    <body>Meeting took place.</body>
+                </comment>
+            </comments>
+            <issueLinks>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2202</issueKey>
+                    <summary>CCB approval for the REB MCU</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2224</key>
+            <summary>Receiving Inspection invar tile SN203b</summary>
+            <status>Aufgaben</status>
+            <created>2024-08-29T16:35:11.000+0200</created>
+            <updated>2024-08-29T16:56:52.000+0200</updated>
+            <description>h1. Order information
+ * *Person responsible of order:*
+ Merlin Barschke &amp; Andrea Porelli
+ * *Primary Packaging according to specification:* yes
+ ** Packaging include, primary packaging (carton box) with appropriate packaging material inside (foam) to protect the black Peli case (secondary packaging).
+ ** Black Peli Case with all the ESD stickers and symbols placed.--
+ * *Were humidity sensors required?:* N/A inside primary packaging. 
+ * *Were shock sensors required?:* yes
+ * *Required documentation:*
+ ** *CoC (Certificate of Conformance) required?:* yes
+ ** *Material certificate required?:* N/A
+ ** *ATP/Test certificates + types?:* N/A
+ * *Expected number of units:* 5 units
+ ** 1 x Cartoon Box
+ ** 1 x Peli case
+ ** 1 x Metal box ESD  
+ ** 1 x Tiles sensors
+ ** 1 x Sensor Flex
+
+ * *Serial numbers (if specified beforehand):* SN 203b
+
+h1. Delivery data
+ * *Description of packaging:* Carton box, Peli case protected with foam.
+ * *Packaging is according to the order information above*: Yes
+
+ * *Date of delivery:* 06.06.2024
+ * *Receiver name:* [~dmaurer]
+ * *Manufacturer / distributor:* STA/FeDex
+
+h1. Visual inspection
+ * *Attendees:* [~dmaurer]
+ * *Date of inspection:* 27.08.2024
+
+ * *Location of inspection:* 2L45
+ * *Inspection setup and tools*: Nacked eye. The Peli case was not opened outside of the clean room.
+
+ * 
+ ** No damage is to be noticed with the eye during this inspection.
+ * *Temperature (optional):* not measured
+ * *Humidity (optional):* not measured
+ * *Package visually undamaged:* Yes
+ * *Shock sensors:* one sensor on the side got lost, the other didn't trigger, but also dislocated. [Missing Sensor|https://syncandshare.desy.de/index.php/apps/files/files/662264786?dir=/ULTRASAT-storybook/Tickets/Jira/2000-2499/ULTRASAT-2224_Receiving_inspection_invar_tile_SN203b&amp;openfile=true]
+ * *Shipping label agrees with delivery note received from procurement department:* Yes
+ ** *Documentation provided:* Invoice
+
+h1. Storage
+ * *Part storage location*: Cleanroom - ESD cabinet
+ * *Part status:* black Pelicase cleaned to be stored inside the cleanroom.
+
+h1. Additional information:
+ * N/A
+
+h1. Completion
+ * *Photos uploaded to the cloud:* yes, look in the same storybook ticket. [ULTRASAT-storybook/Tickets/Jira/2000-2499/ULTRASAT-2224_Receiving_inspection_invar_tile_SN203b|https://syncandshare.desy.de/index.php/apps/files/files/662264284?dir=/ULTRASAT-storybook/Tickets/Jira/2000-2499/ULTRASAT-2224_Receiving_inspection_invar_tile_SN203b]
+ * *Serial numbers added to ticket*: yes
+ * *Incoming inspection ticket(s) created and linked to this ticket:* Not yet</description>
+            <priority>Unwesentlich</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Daniel Maurer</assignee>
+            <reporter>Daniel Maurer</reporter>
+            <labels>Receiving_inspection, SN203b</labels>
+            <components>1300 Quality assurance, 2500 Sensor</components>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2223</key>
+            <summary>Receiving Inspection invar tile SN206</summary>
+            <status>Aufgaben</status>
+            <created>2024-08-29T16:33:17.000+0200</created>
+            <updated>2024-08-29T16:58:30.000+0200</updated>
+            <description>h1. Order information
+ * *Person responsible of order:*
+ Merlin Barschke &amp; Andrea Porelli
+ * *Primary Packaging according to specification:* yes
+ ** Packaging include, primary packaging (carton box) with appropriate packaging material inside (foam) to protect the black Peli case (secondary packaging).
+ ** Black Peli Case with all the ESD stickers and symbols placed.--
+ * *Were humidity sensors required?:* N/A inside primary packaging. 
+ * *Were shock sensors required?:* yes
+ * *Required documentation:*
+ ** *CoC (Certificate of Conformance) required?:* yes
+ ** *Material certificate required?:* N/A
+ ** *ATP/Test certificates + types?:* N/A
+ * *Expected number of units:* 5 units
+ ** 1 x Cartoon Box
+ ** 1 x Peli case
+ ** 1 x Metal box ESD  
+ ** 1 x Tiles sensors
+ ** 1 x Sensor Flex
+
+ * *Serial numbers (if specified beforehand):* SN 206
+
+h1. Delivery data
+ * *Description of packaging:* Carton box, Peli case protected with foam.
+ * *Packaging is according to the order information above*: Yes
+
+ * *Date of delivery:* 06.06.2024
+ * *Receiver name:* [~dmaurer]
+ * *Manufacturer / distributor:* STA/FeDex
+
+h1. Visual inspection
+ * *Attendees:* [~dmaurer]
+ * *Date of inspection:* 27.08.2024
+
+ * *Location of inspection:* 2L45
+ * *Inspection setup and tools*: Nacked eye. The Peli case was not opened outside of the clean room.
+
+ * 
+ ** No damage is to be noticed with the eye during this inspection.
+ * *Temperature (optional):* not measured
+ * *Humidity (optional):* not measured
+ * *Shock sensors:* not triggered
+ * *Package visually undamaged:* Yes
+ * *Shipping label agrees with delivery note received from procurement department:* Yes
+ ** *Documentation provided:* Invoice
+
+h1. Storage
+ * *Part storage location*: Cleanroom - ESD cabinet
+ * *Part status:* black Pelicase cleaned to be stored inside the cleanroom.
+
+h1. Additional information:
+ * N/A
+
+h1. Completion
+ * *Photos uploaded to the cloud:* yes, look in the same storybook ticket. [ULTRASAT-storybook/Tickets/Jira/2000-2499/ULTRASAT-2223_Receiving_inspection_invar_tile_SN206|https://syncandshare.desy.de/index.php/apps/files/files/662264208?dir=/ULTRASAT-storybook/Tickets/Jira/2000-2499/ULTRASAT-2223_Receiving_inspection_invar_tile_SN206]
+ * *Serial numbers added to ticket*: yes
+ * *Incoming inspection ticket(s) created and linked to this ticket:* Not yet</description>
+            <priority>Unwesentlich</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Daniel Maurer</assignee>
+            <reporter>Daniel Maurer</reporter>
+            <labels>Receiving_inspection, SN206</labels>
+            <components>1300 Quality assurance, 2500 Sensor</components>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2222</key>
+            <summary>Receiving Inspection invar tile SN205</summary>
+            <status>Aufgaben</status>
+            <created>2024-08-29T16:26:45.000+0200</created>
+            <updated>2024-08-29T16:57:37.000+0200</updated>
+            <description>h1. Order information
+ * *Person responsible of order:*
+ Merlin Barschke &amp; Andrea Porelli
+ * *Primary Packaging according to specification:* yes
+ ** Packaging include, primary packaging (carton box) with appropriate packaging material inside (foam) to protect the black Peli case (secondary packaging).
+ ** Black Peli Case with all the ESD stickers and symbols placed.--
+ * *Were humidity sensors required?:* N/A inside primary packaging. 
+ * *Were shock sensors required?:* yes
+ * *Required documentation:*
+ ** *CoC (Certificate of Conformance) required?:* yes
+ ** *Material certificate required?:* N/A
+ ** *ATP/Test certificates + types?:* N/A
+ * *Expected number of units:* 5 units
+ ** 1 x Cartoon Box
+ ** 1 x Peli case
+ ** 1 x Metal box ESD  
+ ** 1 x Tiles sensors
+ ** 1 x Sensor Flex
+
+ * *Serial numbers (if specified beforehand):* SN 205
+
+h1. Delivery data
+ * *Description of packaging:* Carton box, Peli case protected with foam.
+ * *Packaging is according to the order information above*: Yes
+
+ * *Date of delivery:* 06.06.2024
+ * *Receiver name:* [~dmaurer]
+ * *Manufacturer / distributor:* STA/FeDex
+
+h1. Visual inspection
+ * *Attendees:* [~dmaurer]
+ * *Date of inspection:* 27.08.2024
+
+ * *Location of inspection:* 2L45
+ * *Inspection setup and tools*: Nacked eye. The Peli case was not opened outside of the clean room.
+
+ * 
+ ** No damage is to be noticed with the eye during this inspection.
+ * *Temperature (optional):* not measured
+ * *Humidity (optional):* not measured
+ * *Shock sensors:* not triggered
+ * *Package visually undamaged:* Yes
+ * *Shipping label agrees with delivery note received from procurement department:* Yes
+ ** *Documentation provided:* Invoice
+
+h1. Storage
+ * *Part storage location*: Cleanroom - ESD cabinet
+ * *Part status:* black Pelicase cleaned to be stored inside the cleanroom.
+
+h1. Additional information:
+ * N/A
+
+h1. Completion
+ * *Photos uploaded to the cloud:* yes, look in the same storybook ticket. [/ULTRASAT-storybook/Tickets/Jira/2000-2499/ULTRASAT-2222_Receiving_inspection_invar_tile_SN205|https://syncandshare.desy.de/index.php/apps/files/files/662263922?dir=/ULTRASAT-storybook/Tickets/Jira/2000-2499/ULTRASAT-2222_Receiving_inspection_invar_tile_SN205]
+ * *Serial numbers added to ticket*: yes
+ * *Incoming inspection ticket(s) created and linked to this ticket:* Not yet</description>
+            <priority>Unwesentlich</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Daniel Maurer</assignee>
+            <reporter>Daniel Maurer</reporter>
+            <labels>Receiving_inspection, SN205</labels>
+            <components>1300 Quality assurance, 2500 Sensor</components>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2221</key>
+            <summary>Discussion on the use of the middle plate holes of the Frame for clamping during finish milling </summary>
+            <status>Fertig</status>
+            <created>2024-08-28T11:41:07.000+0200</created>
+            <updated>2024-09-02T15:41:59.000+0200</updated>
+            <description>Pascal Vohs (workshop) suggest to use the middle plate holes for clamping while final machining the 2nd side of the Frame. He want to proceed like this: 
+ # machine first side of the frame (middle plate side) 
+ # machine a adapter with some kind of middle plate interface 
+ # clamp the adapter into the vice, mill the surface of the adapter to level the xy plane 
+ # screw the frame on the adapter using the middle plate holes
+ # final mill the rest of the frame
+
+ 
+
+Regarding to this we need to answer a few questions in beforehand: 
+ * What are the advantages clamping like this?
+ ** the frame is not crushed in the vice and thus deformed
+ ** all relevant IF (lens, mosaic, spider, focus mechanism) can be machined in one setup -&gt; good tolerances
+ ** good parallelism is achieved between the middle plate interface and all interfaces milled in relation (the machine compensates for rotation around z by measuring a long side over 2 points, but does not correct for rotation around y and x)
+ * What are the risks clamping like this?
+ ** we implement forces in the threads of the middle plate interface (they are titanium though)
+ ** risk of galling between screw and Frame -&gt; screw could get stuck
+ * How can we minimize these risks?
+ ** specify torque
+ ** use max amount of screws to reduce load per screw
+ ** tightened by hand/slowly
+ ** all threads are checked after manufacturing with a gauge in any case
+ ** add visual inspection point to incoming inspection -&gt; do we have a ticket for the inspection already?
+ ** risk of galling can be reduced like this: 
+ *** using coated titanium screws: DLC Coating (diamond-like carbon) or teflon coating
+ *** using Thread Rolling Screws (generates less friction and reduces the risk of galling)
+ *** using lubricant 
+ *** stainless steel screw 
+ *** using the correct torque</description>
+            <priority>Schwer</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <duedate>2024-08-30</duedate>
+            <assignee>Merlin Barschke</assignee>
+            <reporter>Caroline Brademann</reporter>
+            <labels>DA_frame, ELOP, EM</labels>
+            <components>2200 Structure and thermal design</components>
+            <comments>
+                <comment>
+                    <author>Louise Dittmar</author>
+                    <created>2024-08-29T13:54:08.559+0200</created>
+                    <body>[~brademac] we should discuss with Pascal tomorrow how exactly he plans to fasten the adapter to the frame. You mentioned sth about set screws.
+
+[~barschke] [~golivera] have a look please and give input and/or approval. This seems to be the most accurate machining option, so we would like to move forward with this.</body>
+                </comment>
+                <comment>
+                    <author>Caroline Brademann</author>
+                    <created>2024-08-30T16:05:00.884+0200</created>
+                    <body>!image (1).png!
+
+So the idea is now to mill the contour the red arrow is pointing on like the inside of the Frame, so the screws/threaded pins just take forces in Z axis. Kalle would suggest to use threaded pins so there will be no galling inside the Frame. We just need to be sure its not screwed inside the Frame to deep and get stuck. </body>
+                </comment>
+                <comment>
+                    <author>Louise Dittmar</author>
+                    <created>2024-09-02T11:14:16.203+0200</created>
+                    <body>This is the last blocking point in order to start fine machining of the EM frame. [~barschke] lets discuss in mech meeting today. [~golivera] was already consulted and this is now down to a management/risk decision.
+
+There is two decisions to be taken:
+
++(1) Is it okay to fix the frame by the middle plate IF for machining? Do we need a test part first?+
+
+This is a risk decision. There is no reliable way to know the cutting forces. So we can not prove by analysis, that the screws are sufficient. Pascal thinks it should be fine, but there is no way of knowing. M3 screws have a preload of around 1500 N at 65% yield --&gt; they should hold around 60kg of tension force.
+
+There is two options here:
+ * a: we accept the risk and just machine the frame. If something goes wrong, we would have a delay of at least 4 weeks, because the second frame has not yet passed heat treatment.
+ * b: we make a test part first. That part would need to be titanium, similar size, same interface. We may be able to use one of the older titanium parts that were not suitable for the new frame design. But machining it and getting everything set up, will take around 1 week. We dont have to machine the full frame design, just the interface and then we clamp and try maximum cutting depth (0.8 mm) and inspect the threads.
+
++(2) use of screws or set screws?+
+
+Pascal suggested to use set screws + nuts (see Caros comment). The advantage is, that galling can not occur in the frame threads. However, I checked a bit and there is no set screws in M3 specified for tensional loads. For larger sizes, you would usually use a Stiftschraube, that is designed for this. See eg [https://www.ebinghaus.de/media/downloads/2017/InfoGewindestifte_Innen6kt.pdf] In any case we would need to order sth and it will take time.
+
+In addition set screws need some specification of insertion depth, not sure what happens when we drive them into the end of the thread.
+
+With simple screws, risk of galling is higher (I asked Frieder/Christian from mech dept and they say with lubricant and titanium-stainless steel it should not be a problem). We have some higher strength screws on site, so no need for ordering. That is my personal preference.
+
+In any case we need to make sure, that no zinc-plated steel screws are used!!</body>
+                </comment>
+                <comment>
+                    <author>Louise Dittmar</author>
+                    <created>2024-09-02T15:41:52.332+0200</created>
+                    <body>I documented the decision from our meeting in the worksheet and consider this point closed (provided everything goes well..).
+
+!image-2024-09-02-15-41-45-777.png!
+
+ </body>
+                </comment>
+            </comments>
+            <attachments>
+                <attachment>
+                    <filename>image (1).png</filename>
+                    <created>2024-08-30T16:04:54.550+0200</created>
+                    <size>126824</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/67005/image+%281%29.png</url>
+                </attachment>
+                <attachment>
+                    <filename>image-2024-09-02-15-41-45-777.png</filename>
+                    <created>2024-09-02T15:41:45.844+0200</created>
+                    <size>19220</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/67007/image-2024-09-02-15-41-45-777.png</url>
+                </attachment>
+            </attachments>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2220</key>
+            <summary>Incoming inspection - ULTEM plate Batch 0000859782</summary>
+            <status>Fertig</status>
+            <created>2024-08-26T14:58:27.000+0200</created>
+            <updated>2024-10-07T18:00:32.000+0200</updated>
+            <description>h1. Incoming Inspection of the delivered raw material
+h1. Preparation
+ * *Part name:* ULTEM plates
+ * *Manufacturer/supplier:* POLYTRON 
+ * *Further requirement to be checked:* Visual Inspection, traceability check, and relevant dimensions.
+ * *Measurement setup and tools:* calipier 150, tape measure 
+
+h1. Visual inspection
+ * *Attendees:* Caroline Brademann
+ * *Date of inspection:* 2024-08-26
+
+ * *Location of inspection:* 1L48
+ * *Content complete:* (/)
+ * *Content visually undamaged:* (/)
+ * *Photos of the package and content taken*: (/)
+ * *Batch information (wafer lot, batch number, date code):* 0000859782
+ * *Documentation included:* (/)**
+ * *CoC (Certificate of Conformance):* N/A 
+ ** *Applies for all items delivered*: N/A
+ ** *Specification of parts complete*: N/A
+
+ * *Material certificate 3.1*: (/)
+ * *All materials included*: (/)
+ * *All materials correct:* (/)
+
+ * *Does documentation agree with the order information above?:* (/)
+ * *Batch number fits order*: (/)
+ * *Fotos of the parts taken*: (/)
+ * *Mass:* 2048,9g &amp; 2052,0g 
+ * *Surface treatment correct:* (/)
+ * *Surfaces clean:* (/)
+ * *Free of scratches: (/)*
+ * *All expected documentation filled: (/)*
+
+h1. Dimensions
+ * *Relevant dimensions checked:* (/)
+
+h1. Storage
+ * *Part storage location*: in hall with the titanium 
+ * *Part Status*: accepted
+
+h1. Completion
+h1. *Photos uploaded to the cloud:* (?)
+ * *All documents that came with delivery shall be scanned and uploaded to the cloud:* 
+ ** [Storybook|https://syncandshare.desy.de/index.php/apps/files/files/661670808?dir=/ULTRASAT-storybook/Tickets/Jira/2000-2499/ULTRASAT-2220_Incoming%20inspection_ULTEM_plate_Batch_000859782]
+ ** [Certificates|https://syncandshare.desy.de/index.php/apps/files/files/661665940?dir=/ULTRASAT/2000_Camera/2200_Structure_and_thermal_design/Procurement/Orders/2024/240827_ULTEM_with_3.1_polytron/Delivery]
+
+h1. Measurement
+
+502mm x 102mm x 31,5mm
+
+502mm x 102mm x 31,6
+h1. Notes 
+
+To avoid confusion and mix-ups: there are 2 lot numbers on one of the two parts. One is printed on the factory side and one is written by hand, the number written by hand applies. This is also noted on the certificate. The supplier says it was caused by the different processing steps.</description>
+            <priority>Unwesentlich</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Caroline Brademann</assignee>
+            <reporter>Caroline Brademann</reporter>
+            <labels>Incoming_inspection, Raw_material</labels>
+            <components>1300 Quality assurance</components>
+            <comments>
+                <comment>
+                    <author>Caroline Brademann</author>
+                    <created>2024-08-30T18:29:54.257+0200</created>
+                    <body>I compared the measurement from the 3.1 certificate with the [Ultem datasheet|https://syncandshare.desy.de/index.php/apps/files/files/371802002?dir=/ULTRASAT/2000_Camera/2200_Structure_and_thermal_design/Reference_documents/Materials/Ultem&amp;openfile=true] in our cloud and noticed some inconsistencies, the flexural modulus of our ULTEM is below the value of the datasheet. [~hacescre] already told me the flexural modulus is not used in the simulation. So my question is now:
+
+Who is responsible for all the simulations? Can we ignore the flexural modulus? 
+
+I have to look more detailed into this, maybe also [~ldittmar] can answer this. This ULTEM will not pass QA until this is not clarified. 
+
+!Screenshot 2024-08-30 180430.jpg!</body>
+                </comment>
+                <comment>
+                    <author>Juan Maria Haces Crespo</author>
+                    <created>2024-08-30T18:45:53.911+0200</created>
+                    <body>If I am not mistaken, DIN EN ISO 178 explicitly does not define a tolerance. Is this correct?
+
+However, if we consider a tolerance of 5%, which seems reasonable to have a tolerance between 5% (something critical) and 10% (less critical), the value obtained for the flexural modulus would lie in the range between 3,135 and 3,465 MPa.
+
+The main question is:  How wide is our tolerance and what is acceptable? This should be decided by QA, not by any simulation. Tagging [~golivera]</body>
+                </comment>
+                <comment>
+                    <author>Gabriel Olivera</author>
+                    <created>2024-09-27T17:48:08.366+0200</created>
+                    <body>After discussing and reviewing some numbers with Juan, here are the conclusions:
+
+*The safety factor:* 
+
+Safety Factor =Yield Stress/Maximum Applied Stress = 105 MPa/48 MPa = 2.2
+
+This factor was used to apply the Criterion-von-Misses for the design of the isolators. 
+
+The real flexural modulus is 3180 MPa, which represents a decrease in the material stiffness compared to the theoretical value.  
+
+*The ratio between the real and theoretical modulus is:*
+
+Ratio = 3180 MPa / 3300 MPa = 0.9636 (approximately 96.36%) 
+
+This means the real material is about 3.64% less stiff than the theoretical material. 
+
+Although the flexural modulus verification data is lower than the datasheet values, the key concern is whether this affects the original safety factor.
+
+The safety factor was based on a maximum applied stress of 48 MPa and yield stress of 105 MPa.
+
+Since the flexural modulus does not directly affect the criterion Von-Missess, which is based on the yield stress, the safety factor of 2.2 remains valid (105 MPa at yield point).
+
+In addition, the yield values obtained are higher (125 MPa), and the safety factor for the isolators is 2.0 for plastics. 
+
+The whole scenario keeps being conservative.
+
+[~brademac], Please tell the workshop that they can use the ULTEM with the 3.1 certificate.</body>
+                </comment>
+            </comments>
+            <attachments>
+                <attachment>
+                    <filename>Screenshot 2024-08-30 180430.jpg</filename>
+                    <created>2024-08-30T18:24:06.128+0200</created>
+                    <size>316829</size>
+                    <mimeType>image/jpeg</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/67006/Screenshot+2024-08-30+180430.jpg</url>
+                </attachment>
+            </attachments>
+            <issueLinks>
+                <link>
+                    <type>Cloners</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-1928</issueKey>
+                    <summary>TEMPLATE - Incoming inspection - *material* plate Batch *batch number*</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2219</key>
+            <summary>Supply colour coded models for Acktar coating of EM ELOP camera parts</summary>
+            <status>Fertig</status>
+            <created>2024-08-20T17:31:00.000+0200</created>
+            <updated>2024-08-23T20:30:40.000+0200</updated>
+            <description>Hi Patrick,
+
+In order to proceed with Aktar we need the step file including the colored areas as you mentioned.
+Beside that I will appreciate if you could shortly describe what are the differences between the previous version and the current one from point of view of the masking tools- could they use the previous one or need to design and build new one.
+
+Regards,
+Ilan Porat
+</description>
+            <priority>Schwer</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Juan Maria Haces Crespo</assignee>
+            <reporter>Patrick Reutter</reporter>
+            <labels>Acktar, Coating, EM_ELOP_camera, Frame</labels>
+            <components>2200 Structure and thermal design</components>
+            <comments>
+                <comment>
+                    <author>Patrick Reutter</author>
+                    <created>2024-08-20T17:31:41.382+0200</created>
+                    <body>TBD by Juan</body>
+                </comment>
+                <comment>
+                    <author>Juan Maria Haces Crespo</author>
+                    <created>2024-08-23T20:30:37.385+0200</created>
+                    <body>Done
+ 
+I have created an specific reference set for Acktar in all the related parts.
+ 
+----
+ 
+*From:* "Haces Crespo, Juan Maria" &lt;juan.haces@desy.de&gt;
+*To:* "אילן פורת" &lt;ilanporat10@gmail.com&gt;
+*Cc:* "Merlin Barschke" &lt;merlin.barschke@desy.de&gt;, "Patrick Reutter" &lt;patrick.reutter@desy.de&gt;, "Louise Dittmar" &lt;louise.dittmar@desy.de&gt;, "Daniel Maurer" &lt;daniel.maurer@desy.de&gt;, "Gabriel Olivera" &lt;gabriel.olivera@desy.de&gt;
+*Sent:* Friday, 23 August, 2024 20:27:08
+*Subject:* Re: Desy partes - request for quotation
+ 
+{quote}Hi Ilan,
+
+ 
+
+Thank you for your prompt response. Merlin should provide which parts are intended for this first round of coating. Please consider that we have two different materials. Also we must include at least 3 samples per run and do not mix them as the last run (@Daniel or @Gabriel, if you want to add more information, just comment it)
+
+ 
+
+Regarding your inquiry, Ilan:
+ * I've reviewed the parts and prepared the step files for Acktar with the colored coating categories (blue, red, green, and yellow). You can find the files under [1].
+ * Secondly, I've created a comparison table to visualize the changes between the last and current versions for Acktar. Please forward the table to Acktar:
+
+|Part|Version DM (sent in 2023)|Version EM (to be sent)|Modified interfaces/Comments|
+|Frame (old 'DA Frame')|DA_frame-D10000000492987_B002|Frame-D10000000492987_B019|Relevant for masking &amp; coating * Cable inlet/outlet (corner with hole). You can find it in the next picture highlighted in red.
+ * Spider interface of this outlet is modified.
+ * Heat pipe interface (Half arc with small modifications in the interface) is modified
+ * One cable channel (diagonal) has been removed.
+ * Pin holes provide a countersink angle in the new version
+ * Group of 4 holes in a rectangle are provided with threads until the outer surface of the frame. This applies to the 4 walls.
+
+Relevant for coating * Spider interfaces are slightly modified, height is shorter in 1.0 mm. 1 step more at the interface
+ * Different vanes are included in the EM version for straylight supression
+ * Venting holes for the threads of the upper interfaces are displaced to the neighbour wall.
+ * Pairs of venting holes at the upper side of the 4 walls are smaller than before from 2.0 mm to 1.5 mm
+
+Not revelant for coating? * Radius of the corner's shaping is slighthly higher from 5.0 mm to 6.0 mm
+ * In the inner side of the frame, at the corner of the cable inlet/outlet, there are 2 columns that are shorter and protude 1.1 mm less|
+|Mosaic straylight cover (old 'DA straylight cover')|DA_frame_straylight_cover-D10000000508199_B002|Mosaic straylight cover-D10000000508199_B003|There are no modifications|
+|Heat pipe straylight cover (old 'DA frame straylight cover')|DA_frame_straylight_cover-D10000000711758_B002|Heat pipe straylight cover-D10000000711758 _B005|Relevant for masking &amp; coating * The step in the arc is removed.|
+|SBB cover (old 'DA_SBB_cover')|DA_SBB_cover-D10000000493095_C002|SBB cover-D10000000493095_C006|See the image below * Different vanes are included in the EM version for straylight supression
+ * Threads removed from the upper part. Anyway, we want to keep the masking there.
+ * Radius of the corner's shaping is slighthly higher from 5.0 mm to 6.0 mm
+ * In the inner surface two chamfers are included in the two steps.|
+Of course, the most modified part is the Frame. You can find two images comparing both versions with a heat map of the modifications based on the distance differences:
+!cid:c094c6e6356db171155717f6db83c2644088db1b@zimbra|width=732,height=497!!cid:1d9dd7aa63f1a1c5b031e2162b288cbf1824f2e3@zimbra|width=788,height=539!
+For the SBB cover as well:
+!https://mail.desy.de/service/home/~/?auth=co&amp;loc=en_GB&amp;id=410462&amp;part=1.2.4&amp;t=1724437660726|width=660,height=499!
+Lastly, in the folder, you'll also find a draft of the specification for the Acktar coating. This needs to be reviewed by Merlin, Daniel, and/or Gabriel before release, but it can also be used by Acktar for preparations. It considers all the requirements of the last run.
+Best regards,
+Juan{quote}
+[1]: https://syncandshare.desy.de/index.php/f/661485878</body>
+                </comment>
+            </comments>
+            <issueLinks>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2056</issueKey>
+                    <summary>Manufacturing Readiness Review for the DA's frame of the EM ELOP camera</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2218</key>
+            <summary>Confirm DA straylight vanes around spider interface with PO</summary>
+            <status>Aufgaben</status>
+            <created>2024-08-12T13:09:50.000+0200</created>
+            <updated>2024-11-04T15:05:41.000+0100</updated>
+            <description>In a meeting to finalise the DA frame's design on the 7th of August between ELOP and DESY, ELOP requested that the design of the DA's straylight vanes around spider interface is confirmed with the PO.</description>
+            <priority>Unwesentlich</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <duedate>2024-12-06</duedate>
+            <assignee>Louise Dittmar</assignee>
+            <reporter>Merlin Barschke</reporter>
+            <labels>DA, Frame-D10000000492987_B017_20240812.stp, Straylight, Straylight_vanes</labels>
+            <components>2200 Structure and thermal design</components>
+            <comments>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-08-12T13:14:49.262+0200</created>
+                    <body>*From:* Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Subject:* *[ULTRASAT]: Vanes on the DA*
+*Date:* 12. August 2024 at 13:13:42 CEST
+*To:* Sagi Ben-Ami &lt;sagi.ben-ami@weizmann.ac.il&gt;
+*Cc:* Louise Dittmar &lt;louise.dittmar@desy.de&gt;, Daniel Heilbrunn &lt;daniel.heilbrunn@elbitsystems.com&gt;
+ 
+Hi Sagi,
+
+We are in the process of finalising the design of the straylight vanes on the DA with ELOP.
+Due to the fact that the spider interfaces are slightly elevated over the surface of the DA, the straylight vanes need to stop 4 mm before the spider interface (cf. attached image).
+
+ELOP said that they don't think this is an issue but have no way to pro this. Therefore, they asked us to confirm with you that this gap is ok.
+
+Best,
+Merlin
+ 
+!image-2024-08-08-16-29-08-158.png|thumbnail!</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-08-12T15:01:24.064+0200</created>
+                    <body>*From:* Sagi Ben-Ami &lt;sagi.ben-ami@weizmann.ac.il&gt;
+*Subject:* *Re: [ULTRASAT]: Vanes on the DA*
+*Date:* 12. August 2024 at 13:33:05 CEST
+*To:* Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Cc:* Louise Dittmar &lt;louise.dittmar@desy.de&gt;, Daniel Heilbrunn &lt;daniel.heilbrunn@elbitsystems.com&gt;
+ 
+Hi Merlin.
+Is there an option to have this area blasted?
+My concern is that grazing incident skewed rays on this 4mm part will reflect perfectly into the FoV.
+S.
+ 
+*------------------------------------------------------------*
+_Dr. Sagi Ben-Ami_
+_PI - Weizmann Astrophysical Instrumentation_ 
+_Weizmann Institute of Science_</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-08-12T15:02:11.395+0200</created>
+                    <body>*From:* Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Subject:* *Re: [ULTRASAT]: Vanes on the DA*
+*Date:* 12. August 2024 at 15:00:45 CEST
+*To:* Sagi Ben-Ami &lt;sagi.ben-ami@weizmann.ac.il&gt;
+*Cc:* Louise Dittmar &lt;louise.dittmar@desy.de&gt;, Daniel Heilbrunn &lt;daniel.heilbrunn@elbitsystems.com&gt;
+ 
+Hi Sagi, 
+What do you mean by “blasted”?
+ 
+Generally, there have been a lot of discussions, iterations and tests for machinability to determine the layout and shape of the straylight vanes on the DA. Anything that we change here now will mean significant delays for the frame of the EM ELOP camera (and thus likely the delivery).
+ 
+Th need for the gaps between the end of the vanes and the spider interfaces has been known for a long time. While we never got an official waiver here, we always highlighted that this is all we can offer and our impression was always that this was not a major issue. 
+ 
+The reason why I wrote about now is that Daniel asked for your ok to close this issue. 
+ 
+If there is a need to discuss the possibilities to optimise the vanes, we will have to wait until Louise is back from vacations for that (she returns on the 26th, same as me).
+ 
+Best,
+Merlin</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-08-12T15:45:03.548+0200</created>
+                    <body>*From:* Sagi Ben-Ami &lt;sagi.ben-ami@weizmann.ac.il&gt;
+*Subject:* *Re: [ULTRASAT]: Vanes on the DA*
+*Date:* 12. August 2024 at 15:04:49 CEST
+*To:* Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Cc:* Louise Dittmar &lt;louise.dittmar@desy.de&gt;, Daniel Heilbrunn &lt;daniel.heilbrunn@elbitsystems.com&gt;
+ 
+Blasted means the finish is not smooth.
+Given that it is the first time I hear about the 4mm gap, I cannot tell you whether this is acceptable without running a simulation, which will take me a day or two.
+S.</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-08-12T15:45:51.381+0200</created>
+                    <body>*From:* Sagi Ben-Ami &lt;sagi.ben-ami@weizmann.ac.il&gt;
+*Subject:* *Re: [ULTRASAT]: Vanes on the DA*
+*Date:* 12. August 2024 at 15:05:37 CEST
+*To:* Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Cc:* Louise Dittmar &lt;louise.dittmar@desy.de&gt;, Daniel Heilbrunn &lt;daniel.heilbrunn@elbitsystems.com&gt;
+ 
+Also - please send me a stp model
+Of the box for the simulation…..</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-08-12T15:55:26.045+0200</created>
+                    <body>*From:* Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Subject:* *Re: [ULTRASAT]: Vanes on the DA*
+*Date:* 12. August 2024 at 15:54:07 CEST
+*To:* Sagi Ben-Ami &lt;sagi.ben-ami@weizmann.ac.il&gt;
+*Cc:* Louise Dittmar &lt;louise.dittmar@desy.de&gt;, Daniel Heilbrunn &lt;daniel.heilbrunn@elbitsystems.com&gt;, Patrick Reutter &lt;patrick.reutter@desy.de&gt;
+ 
+Hi Sagi, 
+At least for this week, we are still looking into some details before starting with the fine machining of the frame in any case (@Patrick, correct me if I'm mistaken). 
+Thus, if you can indicate before next week, if there are serious concerns or not that should be sufficient. In the case that there are serious concerns, we would have to wait for Louise to return (26th) to discuss possible ways forward.
+ 
+@Patrick, could you send a step of only the frame how it looks right now (it is still WIP but for the topic in question ist fine) to Sagi (if it is not practical to freeze it, send it without)?
+ 
+Best,
+Merlin</body>
+                </comment>
+                <comment>
+                    <author>Patrick Reutter</author>
+                    <created>2024-08-13T08:29:54.175+0200</created>
+                    <body>*From*: Reutter, Patrick &lt;patrick.reutter@desy.de&gt;
+ *Sent:* Montag, 12. August 2024 17:17
+ *To:* Merlin Barschke; Sagi Ben-Ami
+ *Cc:* Louise Dittmar; Daniel Heilbrunn
+ *Subject:* RE: [ULTRASAT]: Vanes on the DA
+  
+
+Hi Sagi,
+
+I am not sure if we can blast this specific area only as we would want to avoid risking damages to all surfaces. Maybe roughing the surface up by hand could be feasibly but we would need to have a more detailed look at it. But let us discuss this if it comes to it.
+
+I attached a .step file of our current frame design. It seems that the colours of the faces do not export accordingly. I attached four screenshots of the frame to clarify the coated areas. Basically everything that is not an elevated interface surface is Acktar coated on the outside surfaces of the frame. Please let me know if you can open the .step and if anything about the coated areas is unclear.
+
+All the best,
+
+Patrick
+
+[Frame-D10000000492987_B017_20240812.stp]</body>
+                </comment>
+                <comment>
+                    <author>Patrick Reutter</author>
+                    <created>2024-08-19T17:28:34.521+0200</created>
+                    <body>*From:* Reutter, Patrick &lt;patrick.reutter@desy.de&gt;
+*Sent:* Montag, 19. August 2024 17:10
+*To:* Merlin Barschke; Sagi Ben-Ami
+*Cc:* Louise Dittmar; Daniel Heilbrunn
+*Subject:* RE: [ULTRASAT]: Vanes on the DA
+
+Hi Sagi,
+
+Do you have an update on the straylight vanes?
+
+I don’t know if it will change anything for you, but FYI: We had to adjust the vanes around the heat pipe cover interface slightly in length and had to remove two small vanes between this interface and the spider interface as they became to short – see screenshots.
+Also I noticed, that the vanes on the \-Y surface were still 0.5 mm high, while the ones on \-X have the correct height of 0.6 mm. I have fixed that in the newest revision to 0.6 mm on \-Y and \-X. We defined the  vanes to be 0.6 +/\- 0.1 mm and they are still in each other’s 5° shadow with a height of 0.5 mm, so I do not know if it makes a difference to the straylight analysis. 
+
+I have frozen the model now for ELOP and am attaching the updated model for you as well.
+Please let us know if the straylight vanes work like this for you and we can start fine machining in your opinion or if we need further discussion
+
+All the best,
+Patrick
+
+[DESY_frame_b017-20240812_hpcoverinterface_screenshot.png]
+[DESY_frame_b017-frozen_hpcoverinterface_screenshot.png]
+[Frame-D10000000492987_B018.stp]</body>
+                </comment>
+                <comment>
+                    <author>Patrick Reutter</author>
+                    <created>2024-08-20T17:18:10.881+0200</created>
+                    <body>*From:* Sagi Ben-Ami &lt;sagi.ben-ami@weizmann.ac.il&gt;
+*Sent: *Dienstag, 20. August 2024 07:36 Uhr
+*To: *Reutter, Patrick &lt;patrick.reutter@desy.de&gt;; Merlin Barschke &lt;merlin.barschke@desy.de&gt;
+*Cc:* Louise Dittmar &lt;louise.dittmar@desy.de&gt;; Daniel Heilbrunn &lt;daniel.heilbrunn@elbitsystems.com&gt;;
+'yossi shvartzvald' &lt;yossishv@gmail.com&gt;
+*Subject:* Re: [ULTRASAT]: Vanes on the DA
+
+Hi Patrick.
+
+My analysis does not show significant effect, other than specialized cases in which a bright star (~15 magnitude or brighter) is within 1arcmin of a given angle.
+
+I would still like to know if the finish around the area discussed can be roughened up a bit to reduce further grazing incidence reflections. This of course must be considered with Aktar, as this area will be coated...
+
+S.</body>
+                </comment>
+                <comment>
+                    <author>Patrick Reutter</author>
+                    <created>2024-08-20T17:18:16.738+0200</created>
+                    <body>*From:* Reutter, Patrick &lt;patrick.reutter@desy.de&gt;
+*Sent:* Dienstag, 20. August 2024 17:15
+*To:* Sagi Ben-Ami; Merlin Barschke
+*Cc:* Louise Dittmar; Daniel Heilbrunn; yossi shvartzvald
+*Subject:* RE: [ULTRASAT]: Vanes on the DA
+
+Hi Sagi,
+
+Thanks for your response! I take this as a confirmation of the current design and will remove this from the open issues for the fine machining of the EM frame.
+
+I discussed roughening up the area with our workshop, and they have expressed concerns about blasting it without risking damage to other surfaces. Given the small area involved, roughening it by hand is also challenging. If necessary, we can explore this further and discuss possible solutions internally, with you, and with Acktar, but finding a solution might take more effort than expected. 
+
+All the best,
+Patrick</body>
+                </comment>
+                <comment>
+                    <author>Patrick Reutter</author>
+                    <created>2024-08-21T10:31:07.473+0200</created>
+                    <body>*From:* Sagi Ben-Ami &lt;sagi.ben-ami@weizmann.ac.il&gt;
+*Sent:* Mittwoch, 21. August 2024 06:47
+*To:* Reutter, Patrick; Merlin Barschke
+*Cc:* Louise Dittmar; Daniel Heilbrunn; yossi shvartzvald
+*Subject:* Re: [ULTRASAT]: Vanes on the DA
+
+Perhaps you can investigate with Aktar if they can put in this area the Hexa light traps?
+
+https://acktar.com/product/hexa-black-absorbing-sheets/
+------------------------------------------------------------
+Dr. Sagi Ben-Ami
+</body>
+                </comment>
+                <comment>
+                    <author>Patrick Reutter</author>
+                    <created>2024-08-21T10:33:43.891+0200</created>
+                    <body>{quote} If necessary, we can explore this further and discuss possible solutions internally, with you, and with Acktar, but finding a solution might take more effort than expected. {quote}
+
+In any way this is not required for the EM frame but only relevant for further models (EQM).</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-08-24T13:42:12.362+0200</created>
+                    <body>*From:* yossi shvartzvald &lt;yossishv@gmail.com&gt;
+*Subject:* *Re: [ULTRASAT]: Vanes on the DA*
+*Date:* 21. August 2024 at 09:16:13 CEST
+*To:* Sagi Ben-Ami &lt;sagi.ben-ami@weizmann.ac.il&gt;
+*Cc:* "Reutter, Patrick" &lt;patrick.reutter@desy.de&gt;, Merlin Barschke &lt;merlin.barschke@desy.de&gt;, Louise Dittmar &lt;louise.dittmar@desy.de&gt;, Daniel Heilbrunn &lt;daniel.heilbrunn@elbitsystems.com&gt;
+ 
+Hi Patrick, all, 
+Please note that the discussed additional roughening is *not required* for the EM frame.
+Thus, please do not hold the machining of the EM frame for that.
+ 
+You and Sagi will have time to discuss and solve this issue for the EQM and PFM frames.
+ 
+Thanks,
+Yossi</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-08-29T08:48:48.666+0200</created>
+                    <body>While this is not relevant for the frame of the EM ELOP camera, we will have to conclude this discussion for the frames of the next, the FM production run. I assign this to [~ldittmar], to keep an eye on this.</body>
+                </comment>
+            </comments>
+            <attachments>
+                <attachment>
+                    <filename>DESY_frame_b017-20240812_hpcoverinterface_screenshot.png</filename>
+                    <created>2024-08-19T17:29:12.034+0200</created>
+                    <size>46620</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/66993/DESY_frame_b017-20240812_hpcoverinterface_screenshot.png</url>
+                </attachment>
+                <attachment>
+                    <filename>DESY_frame_b017-frozen_hpcoverinterface_screenshot.png</filename>
+                    <created>2024-08-19T17:29:06.155+0200</created>
+                    <size>59586</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/66992/DESY_frame_b017-frozen_hpcoverinterface_screenshot.png</url>
+                </attachment>
+                <attachment>
+                    <filename>Frame-D10000000492987_B017_20240812_180degree.png</filename>
+                    <created>2024-08-13T08:29:42.309+0200</created>
+                    <size>104098</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/66982/Frame-D10000000492987_B017_20240812_180degree.png</url>
+                </attachment>
+                <attachment>
+                    <filename>Frame-D10000000492987_B017_20240812_270degree.png</filename>
+                    <created>2024-08-13T08:29:42.325+0200</created>
+                    <size>97709</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/66983/Frame-D10000000492987_B017_20240812_270degree.png</url>
+                </attachment>
+                <attachment>
+                    <filename>Frame-D10000000492987_B017_20240812_90degree.png</filename>
+                    <created>2024-08-13T08:29:42.339+0200</created>
+                    <size>105484</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/66981/Frame-D10000000492987_B017_20240812_90degree.png</url>
+                </attachment>
+                <attachment>
+                    <filename>Frame-D10000000492987_B017_20240812_isometric_0degree.png</filename>
+                    <created>2024-08-13T08:29:42.318+0200</created>
+                    <size>99821</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/66980/Frame-D10000000492987_B017_20240812_isometric_0degree.png</url>
+                </attachment>
+                <attachment>
+                    <filename>image-2024-08-08-16-29-08-158.png</filename>
+                    <created>2024-08-12T13:14:03.496+0200</created>
+                    <size>138068</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/66978/image-2024-08-08-16-29-08-158.png</url>
+                </attachment>
+            </attachments>
+            <issueLinks>
+                <link>
+                    <type>Hierarchy [Gantt]</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-435</issueKey>
+                    <summary>DA straylight vanes for EM camera</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2217</key>
+            <summary>HP cover design needs to be finished by ELOP</summary>
+            <status>Aufgaben</status>
+            <created>2024-08-01T17:15:15.000+0200</created>
+            <updated>2024-09-30T12:44:43.000+0200</updated>
+            <description>ELOP needs to supply the final design of the HP cover, so it can be produced in time for DM vibration testing.
+
+They promised a design by 07/09/24 in meeting on 07/08
+
+Some changes needed:
+ * ensure compatibility with masking (ULTRASAT-1914), also radii
+ * screws need to be changed from M2 to M2.5
+ * plastic wedge on frame-side needs to be removed ULTRASAT-1329</description>
+            <priority>Medium</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Louise Dittmar</assignee>
+            <reporter>Louise Dittmar</reporter>
+            <components>2200 Structure and thermal design, 3400 Verification</components>
+            <comments>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-08-07T13:17:48.487+0200</created>
+                    <body>In today's meeting ELOP committed to finalise the design of the HP cover in ~1 month.</body>
+                </comment>
+                <comment>
+                    <author>Louise Dittmar</author>
+                    <created>2024-09-30T12:38:10.306+0200</created>
+                    <body>*Von:* Merlin Barschke &lt;merlin.barschke@desy.de&gt; 
+ *Gesendet:* Donnerstag, 19. September 2024 13:44
+ *An:* Louise Dittmar &lt;louise.dittmar@desy.de&gt;
+ *Cc:* Patrick Reutter &lt;patrick.reutter@desy.de&gt;; Juan Maria Haces Crespo &lt;juan.haces@desy.de&gt;; Wallon, Thure Niklas &lt;thure.wallon@desy.de&gt;
+ *Betreff:* Re: [ULTRASAT-2217] HP cover design needs to be finished by ELOP
+
+Yes, if we have a HP cover, it should also have the pins, I think.
+
+Best,
+
+Merlin
+
+On 17. Sep 2024, at 16:09, Dittmar, Louise &lt;[louise.dittmar@desy.de|mailto:louise.dittmar@desy.de]&gt; wrote:
+
+Hi all, 
+
+I was going to send a reminder to ELOP about the heat pipe cover design and started thinking about the adapter we need between HP cover and DM2 frame for using the cover in DM vibration &amp; thermal testing. The adapter design is in the responsibility of ELOP, but we need to specify, if we also need the pin interface. I think we do - @Merlin &amp; @Patrick can you let me know if you agree – then I will write to ELOP.
+
+As far as I can see, there is the following options (in my order of preference, picture of the two interfaces below):
+ # have a separate adapter and the heat pipe cover shorter. This way we can have the pin holes and the original heat pipe cover interface design and be as close as possible to the flight models. I think the change in stiffness for vibration is acceptable.
+ # modify the cover interface to directly fit the DM2 frame, no adapter. No pins for the gauge.
+ # have an adapter but with no pin holes. That way the heat pipe cover may not need to be shorter, but just have a different hole (I sketched the idea below)
+
+There is one mounting hole which is nearly the same position (0.3 mm off), one which is way off, the platform (0.25 mm height, heat pipe straylight cover is same height as frame) is missing and the masking different.
+
+ 
+
+!image-2024-09-30-12-37-48-282.png!!image-2024-09-30-12-37-51-765.png!
+
+!image-2024-09-30-12-37-56-532.png!
+
+!image-2024-09-30-12-38-01-985.png!
+
+!image-2024-09-30-12-38-07-489.png!
+
+ </body>
+                </comment>
+                <comment>
+                    <author>Louise Dittmar</author>
+                    <created>2024-09-30T12:44:43.414+0200</created>
+                    <body>*Von:* Dittmar, Louise &lt;louise.dittmar@desy.de&gt; 
+ *Gesendet:* Montag, 30. September 2024 12:44
+ *An:* Yadgarov Michael &lt;Michael.Yadgarov@elbitsystems.com&gt;
+ *Cc:* Barschke, Merlin &lt;merlin.barschke@desy.de&gt;; Heilbrunn Daniel &lt;Daniel.Heilbrunn@elbitsystems.com&gt;; Azaria Shlomi &lt;Shlomi.Azaria@elbitsystems.com&gt;; Nitzan Gadi &lt;gadi.nitzan@elbitsystems.com&gt;; Patrick Reutter &lt;patrick.reutter@desy.de&gt;; Haces Crespo, Juan Maria &lt;juan.haces@desy.de&gt;
+ *Betreff:* AW: new HP cover design
+
+Hi Michael,
+
+could you update us on when you will have the heat pipe cover design ready? We will need to manufacture it before our vibration test (which is currently foreseen in January, so we need the drawings by mid october).
+
+Also keep in mind, that for our DM camera, we still have an older version of the interface and require an adapter. The adapter should provide the updated interface of the heat pipe *(including our pin holes).* To make room for the adapter, I propose to shorten the heat pipe cover for the DM (lowest effort design change, stiffness change for vibration testing should be negligible).
+
+I have attached you an older mail on the topic of the heat pipe cover design (I have removed the points, that were already resolved) with some more information on the condenser side of the cover. In addition, we discussed in meetings but never in mails on the tolerance on the diameter and distance of the heat pipes. We currently assume +-0.1 mm tolerance on the diameter and up to +- 0.5 mm on the distance (worst case with decentered heat pipes, see sketch below).
+
+  !image-2024-09-30-12-44-29-739.png!
+
+You should have it already, but I have attached you again the step of the frame of the DM camera. The coated surfaces are green to decide by Acktar during coating, I have also attached you a picture from incoming inspection to see the actual coating status. Also keep in mind, that we have an Acktar coated part closing the frame opening, as shown in the screenshot below.
+
+  !image-2024-09-30-12-44-25-588.png!
+
+Best,
+
+Louise
+
+ </body>
+                </comment>
+            </comments>
+            <attachments>
+                <attachment>
+                    <filename>image-2024-09-30-12-37-48-282.png</filename>
+                    <created>2024-09-30T12:37:48.340+0200</created>
+                    <size>35546</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/67021/image-2024-09-30-12-37-48-282.png</url>
+                </attachment>
+                <attachment>
+                    <filename>image-2024-09-30-12-37-51-765.png</filename>
+                    <created>2024-09-30T12:37:51.779+0200</created>
+                    <size>42964</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/67022/image-2024-09-30-12-37-51-765.png</url>
+                </attachment>
+                <attachment>
+                    <filename>image-2024-09-30-12-37-56-532.png</filename>
+                    <created>2024-09-30T12:37:56.536+0200</created>
+                    <size>22551</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/67023/image-2024-09-30-12-37-56-532.png</url>
+                </attachment>
+                <attachment>
+                    <filename>image-2024-09-30-12-38-01-985.png</filename>
+                    <created>2024-09-30T12:38:02.004+0200</created>
+                    <size>67371</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/67024/image-2024-09-30-12-38-01-985.png</url>
+                </attachment>
+                <attachment>
+                    <filename>image-2024-09-30-12-38-07-489.png</filename>
+                    <created>2024-09-30T12:38:07.495+0200</created>
+                    <size>80660</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/67025/image-2024-09-30-12-38-07-489.png</url>
+                </attachment>
+                <attachment>
+                    <filename>image-2024-09-30-12-44-25-588.png</filename>
+                    <created>2024-09-30T12:44:25.795+0200</created>
+                    <size>45510</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/67026/image-2024-09-30-12-44-25-588.png</url>
+                </attachment>
+                <attachment>
+                    <filename>image-2024-09-30-12-44-29-739.png</filename>
+                    <created>2024-09-30T12:44:29.750+0200</created>
+                    <size>101935</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/67027/image-2024-09-30-12-44-29-739.png</url>
+                </attachment>
+            </attachments>
+            <issueLinks>
+                <link>
+                    <type>Hierarchy [Gantt]</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-1002</issueKey>
+                    <summary>Vibration testing - open points</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-419</issueKey>
+                    <summary>HP cover mounting interface definition</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-1329</issueKey>
+                    <summary>How to handle tolerances between heat pipe and heat pipe cover</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-1274</issueKey>
+                    <summary>Heat pipe cover straylight issues</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-1777</issueKey>
+                    <summary>Will the heat pipe cover be present in camera level testing?</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2216</key>
+            <summary>Per-segment MCU program upload</summary>
+            <status>Aufgaben</status>
+            <created>2024-08-01T15:54:24.000+0200</created>
+            <updated>2024-08-01T19:59:08.000+0200</updated>
+            <description>The ability to address an individual segment during the upload of an MCU program (via the BSL procedure on the UART) must be implemented.
+
+It can utilise the address on the header UART frame. The segments which are not addressed must ignore the proceeding frames containing the program, but must also be aware of when the program upload is complete.</description>
+            <priority>Medium</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Arooj Asif</assignee>
+            <reporter>Jason John Watson</reporter>
+            <components>2400 Firmware</components>
+            <issueLinks>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2185</issueKey>
+                    <summary>Add an MCU to the REB (replacing the softcore)</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-1481</issueKey>
+                    <summary>Do we need to store the sensor programs seperately for each CS in the CSCF?</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2215</key>
+            <summary>How does the memory partitioning of the MCU function?</summary>
+            <status>Aufgaben</status>
+            <created>2024-08-01T15:45:10.000+0200</created>
+            <updated>2024-08-01T15:45:10.000+0200</updated>
+            <description># How does the memory partitioning work? 
+# What are the details on the "password-protection" aspects of the MCU? 
+# Does this prohibit the ability to overwrite a subsection of the FRAM (e.g. the default configuration frame, [UC-2400-FG001-11_Camera_configuration_file|https://syncandshare.desy.de/index.php/f/657948399])?
+# Is it possible to reconfigure the read-only partitions in space?</description>
+            <priority>Medium</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Gianluca Giavitto</assignee>
+            <reporter>Jason John Watson</reporter>
+            <labels>UC-2400-FG001-11_Camera_configuration_file</labels>
+            <components>2400 Firmware</components>
+            <issueLinks>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2213</issueKey>
+                    <summary>Test MCU program upload via UART</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-1278</issueKey>
+                    <summary>Camera Segment Configuration File: preliminary size assessment</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2185</issueKey>
+                    <summary>Add an MCU to the REB (replacing the softcore)</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2214</key>
+            <summary>Is ~40kB a reasonable assumption for the REB MCU size?</summary>
+            <status>Aufgaben</status>
+            <created>2024-08-01T15:38:55.000+0200</created>
+            <updated>2024-08-01T15:40:28.000+0200</updated>
+            <description>In [UC-2400-FG001-11_Camera_configuration_file|https://syncandshare.desy.de/index.php/f/657948399], we assume a REB MCU size of around ~40 kB. This is based on the current size of the SBB MCU program. Is this a reasonable assumption?</description>
+            <priority>Medium</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Gianluca Giavitto</assignee>
+            <reporter>Jason John Watson</reporter>
+            <labels>UC-2400-FG001-11_Camera_configuration_file</labels>
+            <components>2400 Firmware</components>
+            <comments>
+                <comment>
+                    <author>Jason John Watson</author>
+                    <created>2024-08-01T15:40:28.932+0200</created>
+                    <body>[~giavitto] how complex is the current SBB MCU program? How many of the complex items will be common with the REB MCU?</body>
+                </comment>
+            </comments>
+            <issueLinks>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2213</issueKey>
+                    <summary>Test MCU program upload via UART</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2185</issueKey>
+                    <summary>Add an MCU to the REB (replacing the softcore)</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2213</key>
+            <summary>Test MCU program upload via UART</summary>
+            <status>Aufgaben</status>
+            <created>2024-08-01T15:34:49.000+0200</created>
+            <updated>2024-08-01T15:45:10.000+0200</updated>
+            <description>To ensure our plans for the MCUs are feasible, we must very soon test the ability to upload an MCU program via its UART. We should also check the CRC.
+
+This can be done with the SBB v1 MCU, once it has been integrated into the firmware testing setup. We should implement a driver in the GSS specifically for handling the BSI request and responses.</description>
+            <priority>Kritisch</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Jason John Watson</assignee>
+            <reporter>Jason John Watson</reporter>
+            <components>2400 Firmware, 3000 Integration and Testing, 3200 Ground support equipment</components>
+            <issueLinks>
+                <link>
+                    <type>Relates</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-2214</issueKey>
+                    <summary>Is ~40kB a reasonable assumption for the REB MCU size?</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-2215</issueKey>
+                    <summary>How does the memory partitioning of the MCU function?</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2185</issueKey>
+                    <summary>Add an MCU to the REB (replacing the softcore)</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2212</key>
+            <summary>How to keep the information on pins used on FPGA in sync between firmware and electronics team?</summary>
+            <status>Aufgaben</status>
+            <created>2024-08-01T15:27:30.000+0200</created>
+            <updated>2024-11-07T14:33:17.000+0100</updated>
+            <description>Raised in the final meeting on the REB MCU by [~barschke], we should ensure that our process for keeping the information about the pins used on the REB FPGA in sync between the firmware and electronics team is sufficient and clear.
+
+[~fzappon] can you comment? Is there any improvements that could be made?</description>
+            <priority>Unwesentlich</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Jason John Watson</assignee>
+            <reporter>Jason John Watson</reporter>
+            <components>2300 Electronics design, 2400 Firmware</components>
+            <comments>
+                <comment>
+                    <author>Francesco Zappon</author>
+                    <created>2024-08-15T12:13:41.027+0200</created>
+                    <body>I discussed with [~kossatz] briefly how to best handle this topic.
+ * There are only a few pins that needs to be reserved for special use (clock mainly). These have already been discussed between Marko and Nico (if I remember correctly) and they have already been implemented in the schematic.
+ * The firmware team needs to know the exact final location of the other signals only once we have a layout of the REB. (because the layout can still inform what would be the optimal location for each signal, in principle).
+
+ ** if you want to know in advance, the schematic can be shared, clearly
+ * The pinout, of course, changes between REB models (mainly the DM and the EQM/FM)
+
+Marko also suggested that the easiest way to share this information is "manually".
+
+So, my proposal is the following: 
+ * in the short term, we will manually share with you the pin-list and you can provide feedback (If someone can give me the location of the FPGA constraint file I can take care of updating it myself; I assume it is somewhere on gitlab...?)
+ * once we have done the schematic review, I will update the file again
+ * once we have done the layout of the REB, I will update the file again
+
+I don't think that we need to update it more often than this.
+
+Thoughts?</body>
+                </comment>
+                <comment>
+                    <author>Merlin Barschke</author>
+                    <created>2024-08-15T23:48:15.758+0200</created>
+                    <body>What is about the pins of the REB MCU? As far as I understand they might be more constraints from the side of the software?</body>
+                </comment>
+                <comment>
+                    <author>Arooj Asif</author>
+                    <created>2024-11-07T14:33:17.715+0100</created>
+                    <body>After discussions with [~fzappon] and [~kossatz], we agreed that I would provide an initial set of constraints on the I/Os from the FPGA side. I have created a list of these constraints, which you can access [here|https://syncandshare.desy.de/index.php/apps/files/files/671040841?dir=/ULTRASAT/2000_Camera/2400_Firmware/Technical_notes/UC-2400-TN010_FPGA_pinning_constraints]. The constraints have been reviewed by [~desimone], and I’ve incorporated his feedback. 
+
+The "Shielding Requirements" are primarily based on recommendations from the "ProASIC3/E SSO and Pin Placement Guidelines." To clarify, 'shielding' here specifically refers to the use of GND or, if necessary, nearby power pins to isolate sensitive signals. I leave it up to the Electronics team to assess whether these shielding constraints can be relaxed, depending on practical considerations.
+
+ 
+{quote}What is about the pins of the REB MCU? As far as I understand they might be more constraints from the side of the software?
+{quote}
+
+Regarding the REB MCU, I can only think of the following constraints:
+ * The GPIOs can be used for interrupts, as the interrupts are low-frequency signals. LVDS is not required here.
+ * The UART pins should be *P2.0 (TX)* and *P2.1 (RX),* as these are also used by the Bootloader (BSL) for programming the MCU
+ * The slave transmit enable (STE) signal should be connected to the FPGA (I think Nico already communicated this to Marko)
+
+[~watsonjj], do you have further software-related constraints for the REB MCU?</body>
+                </comment>
+            </comments>
+            <issueLinks>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2211</issueKey>
+                    <summary>Ensure all four SPI lines between the REB FPGA and REB MCU are included in the REB schematic</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2185</issueKey>
+                    <summary>Add an MCU to the REB (replacing the softcore)</summary>
+                </link>
+            </issueLinks>
+        </issue>
+        <issue>
+            <key>ULTRASAT-2211</key>
+            <summary>Ensure all four SPI lines between the REB FPGA and REB MCU are included in the REB schematic</summary>
+            <status>Fertig</status>
+            <created>2024-08-01T14:28:56.000+0200</created>
+            <updated>2024-08-01T15:31:25.000+0200</updated>
+            <description>As described in the figure:
+
+!image-2024-08-01-14-25-41-477.png|thumbnail!
+
+the MCU supports a fourth SPI line, which can be used to switch between master and slave, supporting the two-way communication needed between the REB MCU and REB FPGA ([UC-2400-FG002-01_ProASIC3_tasks|https://syncandshare.desy.de/index.php/f/657948399]).
+
+This ticket is for tracking this topic to ensure that the fourth line is included in the schematic.</description>
+            <priority>Kritisch</priority>
+            <issuetype>Aufgabe</issuetype>
+            <project>ULTRASAT Management</project>
+            <assignee>Marko Kossatz</assignee>
+            <reporter>Jason John Watson</reporter>
+            <labels>UC-2400-FG002-01_ProASIC3_tasks</labels>
+            <components>2300 Electronics design, 2400 Firmware</components>
+            <attachments>
+                <attachment>
+                    <filename>image-2024-08-01-14-25-41-477.png</filename>
+                    <created>2024-08-01T14:25:42.544+0200</created>
+                    <size>588349</size>
+                    <mimeType>image/png</mimeType>
+                    <url>https://agira.desy.de/secure/attachment/66945/image-2024-08-01-14-25-41-477.png</url>
+                </attachment>
+            </attachments>
+            <issueLinks>
+                <link>
+                    <type>Relates</type>
+                    <direction>outward</direction>
+                    <issueKey>ULTRASAT-2212</issueKey>
+                    <summary>How to keep the information on pins used on FPGA in sync between firmware and electronics team?</summary>
+                </link>
+                <link>
+                    <type>Relates</type>
+                    <direction>inward</direction>
+                    <issueKey>ULTRASAT-2185</issueKey>
+                    <summary>Add an MCU to the REB (replacing the softcore)</summary>
+                </link>
+            </issueLinks>
+        </issue>
+    </issues>
+</project>

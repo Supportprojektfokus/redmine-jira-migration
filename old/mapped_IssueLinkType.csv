@@ -1,0 +1,11 @@
+key;linkname
+10100;jira_subtask_link
+10000;Blocks
+10001;Cloners
+10002;Duplicate
+10003;Relates
+10300;Issue split
+10301;End
+10302;"Start -&gt; End [Gantt]"
+10303;"Start -&gt; Start [Gantt]"
+10304;Hierarchy [Gantt]

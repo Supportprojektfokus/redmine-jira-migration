@@ -1,0 +1,14 @@
+ID;Firstname;Name;Username;Email;Assigned Tickets;Reporter;Comment Author
+5;Arooj;Asif;;;1;yes;yes
+2;Merlin;Barschke;;;3;yes;yes
+1;Caroline;Brademann;;;5;yes;yes
+7;Juan Maria Haces;Crespo;;;1;no;yes
+4;Louise;Dittmar;;;2;yes;yes
+11;Gianluca;Giavitto;;;2;no;no
+13;Marko;Kossatz;;;1;no;no
+6;Daniel;Maurer;;;3;yes;no
+8;Gabriel;Olivera;;;0;no;yes
+9;Patrick;Reutter;;;0;yes;yes
+3;Thure Niklas;Wallon;;;0;yes;no
+10;Jason John;Watson;;;2;yes;yes
+12;Francesco;Zappon;;;0;no;yes

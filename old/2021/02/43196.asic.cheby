@@ -1,0 +1,303 @@
+memory-map:
+  bus: axi4-lite-32
+  name: asic_mmio
+  x-hdl:
+    reg-prefix: False
+    iogroup: "asic"
+    busgroup: True
+    pipeline: none
+
+  children:
+  - block:
+      name: confstat
+      description: Configuration and Status
+      children:
+      - reg:
+          name: ctrl_general
+          description: General Control Register
+          address: 0x000
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: controller_enable
+              description: controller enable, active high
+              range: 0
+
+          - field:
+              name: spi_miso_ao
+              description: SPI MISO always driving. When 0, MISO is HiZ when SPI SS is inactive (high)
+              range: 1
+
+          - field:
+              name: spi_miso_off
+              description: SPI MISO always driving. When 0, MISO is HiZ when SPI SS is inactive (high)
+              range: 2
+
+          - field:
+              name: latch_pulse_width
+              description: SPI MISO always driving. When 0, MISO is HiZ when SPI SS is inactive (high)
+              range: 3
+
+      - reg:
+          name: ctrl_decoder1
+          description: Decoder Control Register 1
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: rst_pslew
+              description: adjust RST rising edge
+              range: 1-0
+          - field:
+              name: rst_nslew
+              description: adjust RST falling edge
+              range: 3-2
+          - field:
+              name: tx1_pslew
+              description: adjust TX1 rising edge
+              range: 5-4
+          - field:
+              name: tx1_nslew
+              description: adjust TX1 falling edge
+              range: 7-6
+          - field:
+              name: tx2_pslew
+              description: adjust TX2 rising edge
+              range: 9-8
+          - field:
+              name: tx2_nslew
+              description: adjust TX2 falling edge
+              range: 11-10
+          - field:
+              name: sel_pslew
+              description: adjust SEL rising edge
+              range: 13-12
+          - field:
+              name: sel_nslew
+              description: adjust SEL falling edge
+              range: 15-14
+
+      - reg:
+          name: ctrl_decoder2
+          description: Decoder Control Register 2
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: sen_pslew
+              description: adjust SEN rising edge
+              range: 1-0
+          - field:
+              name: sen_nslew
+              description: adjust SEN falling edge
+              range: 3-2
+          - field:
+              name: bs_dec_kpr_adj
+              description: adjust the bias of the clamper in the decoder
+              range: 5-4
+
+      - reg:
+          name: ctrl_bias_adc1
+          description: Bias ADC Control Register 1
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: bs_adc_cap_adj
+              description: adjust the main ADC current source
+              range: 2-0
+          - field:
+              name: bs_adc_adj
+              description: adjust the ADC's current
+              range: 6-3
+          - field:
+              name: bs_amp_pb_adj
+              description: adjust the amplifier's PMOS current
+              range: 9-7
+          - field:
+              name: bs_amp_nc_adj
+              description: adjust the amplifier's NMOS current
+              range: 12-10
+
+      - reg:
+          name: ctrl_bias_adc2
+          description: Bias ADC Control Register 2
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: bs_col_kpr_adj
+              description: adjust the column clamper bias voltage
+              range: 1-0
+          - field:
+              name: bs_col_adj
+              description: adjust the column bias
+              range: 7-2
+          - field:
+              name: bs_ramp_res_srt
+              description: adjust the ramp current source's bias
+              range: 8
+          - field:
+              name: bs_ramp_adj
+              description: adjust the ramp current
+              range: 12-9
+          - field:
+              name: bs_col_i_adj
+              description:
+              range: 14-13
+
+      - reg:
+          name: atb_ctrl
+          description: ATB Control Register
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: atb_sel
+              description: ATB selector
+              range: 4-0
+
+      - reg:
+          name: set_adc_counters
+          description: ADC Counters Set Register
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: cnt_sel_val
+              description: set counter value
+              range: 14-0
+
+      - reg:
+          name: set_time_base
+          description: Time Base Settings
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: prescaler_fator
+              description: prescaler divider (division factor = 7 + field value)
+              range: 2-0
+              preset: 0x4
+
+      - reg:
+          name: settings_lvds
+          description: LVDS Settings
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: lvds_rx_term_en
+              range: 0
+          - field:
+              name: rx_conf_icomp
+              range: 3-1
+          - field:
+              name: tx_conf_vdiff
+              range: 6-4
+          - field:
+              name: tx_conf_offset
+              range: 9-7
+
+      - reg:
+          name: settings_amplifier
+          description: Amplifier Settings
+          width: 16
+          access: rw
+
+          children:
+            - field:
+                name: amp_gain
+                description: amplifier gain
+                range: 2-0
+
+      - reg:
+          name: digital_ctrl_test
+          description: Digital Test Control Register
+          address: 0x3c
+          width: 16
+          access: rw
+
+          children:
+          - field:
+              name: testctl
+              range: 15-0
+
+  - block:
+      name: cpuregs
+      address: 0xfc0
+
+      children:
+      - reg:
+          name: row_address
+          access: rw
+          width: 16
+          children:
+          - field:
+              name: row_address
+              range: 12-0
+
+      - reg:
+          name: r0
+          access: rw
+          width: 16
+          children:
+          - field:
+              name: r0
+              range: 12-0
+
+      - reg:
+          name: r1
+          access: rw
+          width: 16
+          children:
+          - field:
+              name: r1
+              range: 12-0
+
+      - reg:
+          name: jump_ctrl_select
+          description: Conditional Jump Condition Source Select
+          access: rw
+          width: 16
+          children:
+          - field:
+              name: jmp_ctrl_select0
+              range: 5-0
+          - field:
+              name: jmp_ctrl_select1
+              range: 13-8
+
+      - repeat:
+          name: control_data
+          count: 4
+          children:
+          - reg:
+              name: arr
+              access: rw
+              width: 16
+
+  - block:
+      name: ram
+      address: 0x1000
+
+      children:
+      - memory:
+          name: program
+          description: CPU Program Memory
+          memsize: 1024
+          children:
+            - reg:
+                name: data
+                access: rw
+                width: 32

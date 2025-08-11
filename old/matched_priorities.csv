@@ -1,0 +1,7 @@
+id;sequence;name;description;iconurl;statusColor;new_id
+1;1;Blocker;Blocks;/images/icons/priorities/blocker.png;"#cc0000""/>";1
+2;2;Critical;Crashes,;/images/icons/priorities/critical.png;"#ff0000""/>";2
+3;3;Major;Major;/images/icons/priorities/major.png;"#009900""/>";3
+4;4;Minor;Minor;/images/icons/priorities/minor.png;"#006600""/>";4
+5;5;Trivial;Cosmetic;/images/icons/priorities/trivial.png;"#003300""/>";5
+6;6;Medium;Medium;/images/icons/priority_major.gif;"#009900""/>";6
